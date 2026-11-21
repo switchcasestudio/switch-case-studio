@@ -2,7 +2,7 @@
   {
     "id": 5,
     "slug": "prodani-miami", "indexLine": "Shopify · Dessert brand",
-    "indexMetric": { "value": "−46%", "label": "third-party requests" },
+    "indexMetric": { "value": "−49%", "label": "third-party requests" },
     "type": "Rebuild + SEO",
     "badge": "E-Commerce",
     "featured": true,
@@ -14,24 +14,24 @@
     "longVideo": "/projects/prodani/scroll.mp4",
     "imageAlt": "The Prodani Miami homepage in Macro Bold: seven cakes fanned out in their trays beside the headline 20g protein. 0g added sugar. It's cake.",
     "comparisonsLabel": "Before and after",
-    "comparisonsNote": "The original theme on the left, seen through Shopify's theme preview; today's storefront in Macro Bold, live since 10 November 2026, on the right. Both shot and measured on 20 November 2026 at 1150 × 1000, five interleaved runs per page, cache off, medians reported. The original theme's hero video is no longer on the store, so its homepage weighs less today than it did live: 7.01MB on 14 October.",
+    "comparisonsNote": "The original theme on the left, seen through Shopify's theme preview; today's storefront in Macro Bold, live since 10 November 2026, on the right. Both shot and measured on 21 November 2026 at 1150 × 1000, nine interleaved runs per page, cache off, medians reported. Load timings swung too far between runs to publish; the figures here are the ones that held. The original theme's hero video is no longer on the store, so its homepage weighs less today than it did live: 7.01MB on 14 October.",
     "comparisons": [
-      { "src": "/projects/prodani/compare-home.webp", "caption": "Homepage", "note": "−73% layout shift · −21% third-party requests · 3.3 times taller: the seven-flavor stage and the box builder", "alt": "The Prodani Miami homepage on the original theme and in Macro Bold, both at 1150 pixels wide" },
-      { "src": "/projects/prodani/compare-product.webp", "caption": "Product page", "note": "−46% third-party requests · −18% weight · layout shift up, 0.034 to 0.114, as the photo loads", "alt": "The Personal Carrot Cake product page on the original theme and in Macro Bold, both at 1150 pixels wide" },
-      { "src": "/projects/prodani/compare-baker.webp", "caption": "Meet Your Baker", "note": "−47% DOM elements · −48% third-party requests · paints later: the largest element is now the baker's photo", "alt": "The Prodani Miami Meet Your Baker page on the original theme and in Macro Bold, both at 1150 pixels wide" },
-      { "src": "/projects/prodani/compare-contact.webp", "caption": "Contact", "note": "−42% third-party requests · −13% weight · address, phone, map and a real form side by side", "alt": "The Prodani Miami contact page on the original theme and in Macro Bold, both at 1150 pixels wide" }
+      { "src": "/projects/prodani/compare-home.webp", "caption": "Homepage", "note": "−86% layout shift · −20% third-party requests · 3.3 times taller: the seven-flavor stage and the box builder", "alt": "The Prodani Miami homepage on the original theme and in Macro Bold, both at 1150 pixels wide" },
+      { "src": "/projects/prodani/compare-product.webp", "caption": "Product page", "note": "−84% layout shift · −49% third-party requests · −18% weight", "alt": "The Personal Carrot Cake product page on the original theme and in Macro Bold, both at 1150 pixels wide" },
+      { "src": "/projects/prodani/compare-baker.webp", "caption": "Meet Your Baker", "note": "−44% DOM elements · −47% third-party requests · the largest element is now the baker's photo", "alt": "The Prodani Miami Meet Your Baker page on the original theme and in Macro Bold, both at 1150 pixels wide" },
+      { "src": "/projects/prodani/compare-contact.webp", "caption": "Contact", "note": "−42% third-party requests · −13% weight · address, phone, map and a real form side by side; layout shift up, 0.0066 to 0.0369", "alt": "The Prodani Miami contact page on the original theme and in Macro Bold, both at 1150 pixels wide" }
     ],
     "title": "Prodani Miami",
     "subtitle": "High-Protein Dessert Brand, Miami, Florida",
     "outcome": "",
     "year": "2026",
     "metrics": [
-      { "value": "−46%", "label": "third-party requests to load the product page, 94 to 51" },
-      { "value": "−73%", "label": "homepage layout shift, 0.0196 to 0.0052" },
-      { "value": "−47%", "label": "Meet Your Baker DOM elements, 782 to 416" },
-      { "value": "−18%", "label": "product page weight, 1.68MB to 1.38MB" }
+      { "value": "−49%", "label": "third-party requests to load the product page, 94 to 48" },
+      { "value": "−84%", "label": "product page layout shift, 0.0318 to 0.0051" },
+      { "value": "−44%", "label": "Meet Your Baker DOM elements, 863 to 485" },
+      { "value": "−18%", "label": "product page weight, 1.70MB to 1.39MB" }
     ],
-    "description": "Prodani Miami bakes high-protein cakes in Miami and sells them on Shopify. We rebuilt the store in August and relaunched it in October; on 10 November the whole look changed. Macro Bold is the new identity, logo and storefront, built on one idea: the protein figure is the hero and the cake is the only picture. A 46-page brand book, a motion kit and seven rebuilt nutrition labels came with it. The original theme and today's store went through the same instrument on 20 November (five interleaved runs per page, cache off, headless Chrome at 1150 × 1000).",
+    "description": "Prodani Miami bakes high-protein cakes in Miami and sells them on Shopify. We rebuilt the store in August and relaunched it in October; on 10 November the whole look changed. Macro Bold is the new identity, logo and storefront, built on one idea: the protein figure is the hero and the cake is the only picture. A 46-page brand book, a motion kit and seven rebuilt nutrition labels came with it. The original theme and today's store went through the same instrument on 21 November (nine interleaved runs per page, cache off, headless Chrome at 1150 × 1000).",
     "servicePages": ["web-development-mobile-apps", "graphic-design-brand-identity", "content-social-media"],
     "services": [
       { "label": "#Brand Identity" },
@@ -67,7 +67,7 @@
       },
       {
         "title": "What Got Worse",
-        "summary": "The homepage is 3.3 times taller with 13% more elements, Meet Your Baker paints later behind a bigger photo, and the product page shifts as its photo loads."
+        "summary": "The homepage is 3.3 times taller with 12% more elements, the product page carries 53% more, and the contact page shifts more, still under Google's 0.1 line."
       }
     ],
     "result": "89 automated checks run before every deploy, against staging and again on the live store: every route renders, add-to-cart works end to end, every asset resolves. The figures that moved the wrong way are published with the ones that didn't.",
