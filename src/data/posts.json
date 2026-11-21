@@ -2756,7 +2756,7 @@
         "items": [
           "[Florida Green Improvements](/projects/florida-green-improvements): homepage largest contentful paint on mobile from 11.62s to 3.46s, homepage weight from 29,834 KiB to 1,839 KiB, mobile performance score 59 to 90.",
           "[Renewed Bodyworks](/projects/renewed-bodyworks): homepage largest contentful paint on mobile from 8.48s to 3.19s, and 79% less homepage weight, 9,813 KiB to 2,029 KiB.",
-          "[Prodani Miami](/projects/prodani-miami): largest contentful paint from 768ms to 352ms and product-page layout shift from 0.075 to 0.012, over five interleaved runs per page with the cache disabled.",
+          "[Prodani Miami](/projects/prodani-miami), first rebuild, August 2026: largest contentful paint from 768ms to 352ms and product-page layout shift from 0.075 to 0.012, over five interleaved runs per page with the cache disabled.",
           "[Zahav Medspa](/projects/zahav-medspa): a Lighthouse performance score of 99/100 on desktop with a layout shift of zero, re-runnable by anyone against zahavmedspa.com."
         ]
       },

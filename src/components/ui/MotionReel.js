@@ -14,7 +14,9 @@ import '../../styles/components/motionReel.scss';
    Sound is opt-in through the button, which is a user gesture, so play()
    with sound is allowed. Reduced motion: no autoplay; native controls
    appear instead, so the visitor starts it. */
-const MotionReel = ({ mp4, webm, poster, label }) => {
+/* `silent` (2026-11-20, Prodani's reel has no audio track): no sound
+   button, since a Sound on toggle that plays nothing is a false control. */
+const MotionReel = ({ mp4, webm, poster, label, silent = false }) => {
   const videoRef = useRef(null);
   const [muted, setMuted] = useState(true);
   const reducedMotion = useReducedMotion();
@@ -70,15 +72,17 @@ const MotionReel = ({ mp4, webm, poster, label }) => {
         {webm && <source src={webm} type="video/webm" />}
         <source src={mp4} type="video/mp4" />
       </video>
-      <button
-        type="button"
-        className="motion-reel__sound"
-        onClick={toggleSound}
-        aria-pressed={!muted}
-      >
-        <FontAwesomeIcon icon={muted ? faVolumeXmark : faVolumeHigh} aria-hidden="true" />
-        {muted ? 'Sound off' : 'Sound on'}
-      </button>
+      {!silent && (
+        <button
+          type="button"
+          className="motion-reel__sound"
+          onClick={toggleSound}
+          aria-pressed={!muted}
+        >
+          <FontAwesomeIcon icon={muted ? faVolumeXmark : faVolumeHigh} aria-hidden="true" />
+          {muted ? 'Sound off' : 'Sound on'}
+        </button>
+      )}
     </div>
   );
 };

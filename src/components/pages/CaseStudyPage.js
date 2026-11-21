@@ -815,6 +815,7 @@ const CaseStudyPage = () => {
               webm={motion.webm}
               poster={motion.poster}
               label={motion.alt || `${title}: motion piece`}
+              silent={!!motion.silent}
             />
           </section>
         )}

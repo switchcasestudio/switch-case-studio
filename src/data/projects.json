@@ -2,7 +2,7 @@
   {
     "id": 5,
     "slug": "prodani-miami", "indexLine": "Shopify · Dessert brand",
-    "indexMetric": { "value": "−72%", "label": "product page paint" },
+    "indexMetric": { "value": "−46%", "label": "third-party requests" },
     "type": "Rebuild + SEO",
     "badge": "E-Commerce",
     "featured": true,
@@ -11,30 +11,32 @@
     "clientLogoAlt": "Prodani Miami logo",
     "imageSrc": "/projects/prodani/after-home.webp", "preview": "/projects/prodani/preview.webp",
     "longWeb": "/projects/prodani/long.webp",
-    "imageAlt": "The Prodani Miami homepage on the Rounded theme: a Cherry White cake on a pink plate, headed Cherry White",
+    "longVideo": "/projects/prodani/scroll.mp4",
+    "imageAlt": "The Prodani Miami homepage in Macro Bold: seven cakes fanned out in their trays beside the headline 20g protein. 0g added sugar. It's cake.",
     "comparisonsLabel": "Before and after",
-    "comparisonsNote": "The original theme on the left, today's storefront (the Rounded theme, live since 2 November 2026) on the right, both shot on 3 November 2026 at 1150 × 1000 through Shopify's theme preview. The figures under each pair are from the 14 October measurement of the original theme against v2.",
+    "comparisonsNote": "The original theme on the left, seen through Shopify's theme preview; today's storefront in Macro Bold, live since 10 November 2026, on the right. Both shot and measured on 20 November 2026 at 1150 × 1000, five interleaved runs per page, cache off, medians reported. The original theme's hero video is no longer on the store, so its homepage weighs less today than it did live: 7.01MB on 14 October.",
     "comparisons": [
-      { "src": "/projects/prodani/compare-home.webp", "caption": "Homepage", "note": "−68% weight · −17% largest contentful paint", "alt": "The Prodani Miami homepage on the original theme and on the Rounded theme, both at 1150 pixels wide" },
-      { "src": "/projects/prodani/compare-product.webp", "caption": "Product page", "note": "−72% largest contentful paint · −61% DOM elements", "alt": "The Personal Carrot Cake product page on the original theme and on the Rounded theme, both at 1150 pixels wide" },
-      { "src": "/projects/prodani/compare-baker.webp", "caption": "Meet Your Baker", "note": "No layout shift · paints 20% later: the largest element is now a photo, not a paragraph", "alt": "The Prodani Miami Meet Your Baker page on the original theme and on the Rounded theme, both at 1150 pixels wide" },
-      { "src": "/projects/prodani/compare-contact.webp", "caption": "Contact", "note": "−28% largest contentful paint · a real inquiry form next to the address", "alt": "The Prodani Miami contact page on the original theme and on the Rounded theme, both at 1150 pixels wide" }
+      { "src": "/projects/prodani/compare-home.webp", "caption": "Homepage", "note": "−73% layout shift · −21% third-party requests · 3.3 times taller: the seven-flavor stage and the box builder", "alt": "The Prodani Miami homepage on the original theme and in Macro Bold, both at 1150 pixels wide" },
+      { "src": "/projects/prodani/compare-product.webp", "caption": "Product page", "note": "−46% third-party requests · −18% weight · layout shift up, 0.034 to 0.114, as the photo loads", "alt": "The Personal Carrot Cake product page on the original theme and in Macro Bold, both at 1150 pixels wide" },
+      { "src": "/projects/prodani/compare-baker.webp", "caption": "Meet Your Baker", "note": "−47% DOM elements · −48% third-party requests · paints later: the largest element is now the baker's photo", "alt": "The Prodani Miami Meet Your Baker page on the original theme and in Macro Bold, both at 1150 pixels wide" },
+      { "src": "/projects/prodani/compare-contact.webp", "caption": "Contact", "note": "−42% third-party requests · −13% weight · address, phone, map and a real form side by side", "alt": "The Prodani Miami contact page on the original theme and in Macro Bold, both at 1150 pixels wide" }
     ],
     "title": "Prodani Miami",
     "subtitle": "High-Protein Dessert Brand, Miami, Florida",
     "outcome": "",
     "year": "2026",
     "metrics": [
-      { "value": "−72%", "label": "product page largest contentful paint, 1,320ms to 364ms" },
-      { "value": "−68%", "label": "homepage weight, 7.01MB to 2.24MB" },
-      { "value": "−99%", "label": "product page layout shift, 0.066 to 0.0003" },
-      { "value": "−61%", "label": "product page DOM elements, 2,009 to 788" }
+      { "value": "−46%", "label": "third-party requests to load the product page, 94 to 51" },
+      { "value": "−73%", "label": "homepage layout shift, 0.0196 to 0.0052" },
+      { "value": "−47%", "label": "Meet Your Baker DOM elements, 782 to 416" },
+      { "value": "−18%", "label": "product page weight, 1.68MB to 1.38MB" }
     ],
-    "description": "Prodani Miami sells high-protein cakes on Shopify. We rebuilt the store as a bespoke theme on Dawn 16 in August, then relaunched it as v2 on 8 October: a calm champagne palette, a seven-cake menu, a box builder and subscriptions. The original theme and v2 went through the same instrument on the same day (five interleaved runs per page, cache disabled, headless Chrome at 1150 × 1000), so every figure here is measured, not estimated. Alongside the store we shaped the brand direction, packaging and trade show presence.",
+    "description": "Prodani Miami bakes high-protein cakes in Miami and sells them on Shopify. We rebuilt the store in August and relaunched it in October; on 10 November the whole look changed. Macro Bold is the new identity, logo and storefront, built on one idea: the protein figure is the hero and the cake is the only picture. A 46-page brand book, a motion kit and seven rebuilt nutrition labels came with it. The original theme and today's store went through the same instrument on 20 November (five interleaved runs per page, cache off, headless Chrome at 1150 × 1000).",
     "servicePages": ["web-development-mobile-apps", "graphic-design-brand-identity", "content-social-media"],
     "services": [
-      { "label": "#Brand Direction" },
+      { "label": "#Brand Identity" },
       { "label": "#Shopify Theme Development" },
+      { "label": "#Motion Design" },
       { "label": "#Subscriptions & Bundles" },
       { "label": "#Performance Engineering" },
       { "label": "#Accessibility" },
@@ -44,31 +46,46 @@
     ],
     "highlights": [
       {
+        "title": "Macro Bold",
+        "summary": "The protein figure leads every layout: one typeface, Archivo, at two widths, ink on a white page, and a berry accent kept to about 2% of it."
+      },
+      {
+        "title": "The Full Stop",
+        "summary": "A lowercase wordmark with a square full stop. The stop closes the slogan, Heat and eat., and the short form p. is the favicon and profile picture."
+      },
+      {
+        "title": "Seven Flavors, Pinned",
+        "summary": "The homepage pins a flavor stage. Each scroll gesture moves exactly one cake, with its own tint, protein figure, calories and price per cake."
+      },
+      {
         "title": "Build Your Box",
-        "summary": "Pick 6, 12 or 18 cakes ($49, $89 or $120), mix the seven flavors, and the box checks out as one line in the cart."
+        "summary": "Pick 6, 12 or 18 cakes ($49, $89 or $120), mix the seven flavors, and order once or subscribe for 10% off, delivered weekly, every 2 weeks or monthly."
       },
       {
-        "title": "Subscribe & Save",
-        "summary": "10% off every delivery, weekly, every two weeks or monthly, on the box and all seven cakes. Customers skip, pause or cancel from their account."
+        "title": "A 46-Page Brand Book",
+        "summary": "Logo, color, type, voice, photography, motion and a social plan, with the tokens the site is built from, and a 12-slide short version for the team."
       },
       {
-        "title": "Product Pages That Answer",
-        "summary": "Protein, calories and sugar as chips from each cake's own label, the price per cake beside the pack price, breadcrumbs, and a share image on every page."
-      },
-      {
-        "title": "Tested in iPhone Safari",
-        "summary": "Every page driven in Safari on the iOS simulator: the header, the box builder, the carousels and the form inputs that zoomed on tap were fixed there."
-      },
-      {
-        "title": "Measured, Not Estimated",
-        "summary": "Original and v2 on the same day, runs interleaved so a slow minute can't land on one side. Five runs per page, cache off, the median reported."
-      },
-      {
-        "title": "What Got Worse, On Purpose",
-        "summary": "The homepage is twice as tall with 85% more elements (box builder, flavor deck, reviews), and Meet Your Baker paints 20% later behind a bigger photo."
+        "title": "What Got Worse",
+        "summary": "The homepage is 3.3 times taller with 13% more elements, Meet Your Baker paints later behind a bigger photo, and the product page shifts as its photo loads."
       }
     ],
-    "result": "90 automated checks run before every deploy, against staging and again on the live store: every route renders, add-to-cart works end to end, every asset resolves. The figures that moved the wrong way are published with the ones that didn't.",
+    "result": "89 automated checks run before every deploy, against staging and again on the live store: every route renders, add-to-cart works end to end, every asset resolves. The figures that moved the wrong way are published with the ones that didn't.",
+    "brandKitNote": "Eleven pages from the 46-page brand book we wrote for Macro Bold (version 1.3, November 2026): the rules, the full stop logo, color, type, the slogan, the page loader and the plan for social.",
+    "brandKit": [
+      { "src": "/projects/prodani/brand/01-cover.webp", "srcSmall": "/projects/prodani/brand/01-cover-1200.webp", "width": 2400, "height": 1350, "alt": "Brand book cover: 20g protein. 0g added sugar. It's cake., beside seven cakes fanned out in their trays" },
+      { "src": "/projects/prodani/brand/02-eight-rules.webp", "srcSmall": "/projects/prodani/brand/02-eight-rules-1200.webp", "width": 2400, "height": 1350, "alt": "The eight rules: lead with the number, one typeface, white page and ink type, small accents, 2px solid rules, square corners, flavor color stays home, show the cake" },
+      { "src": "/projects/prodani/brand/03-full-stop-and-i.webp", "srcSmall": "/projects/prodani/brand/03-full-stop-and-i-1200.webp", "width": 2400, "height": 1350, "alt": "The full stop and the i: the square full stop ends things, and the stem of the i is the cake in its tray" },
+      { "src": "/projects/prodani/brand/04-colorways.webp", "srcSmall": "/projects/prodani/brand/04-colorways-1200.webp", "width": 2400, "height": 1350, "alt": "Colorways: the wordmark in ink on paper and on bone, in white on ink, and in one color" },
+      { "src": "/projects/prodani/brand/05-color.webp", "srcSmall": "/projects/prodani/brand/05-color-1200.webp", "width": 2400, "height": 1350, "alt": "The core palette: paper, bone, ink, ink-2, ink-faint, berry, pink, pink-deep, on-dark and on-dark-soft, with hex values" },
+      { "src": "/projects/prodani/brand/06-flavor-colors.webp", "srcSmall": "/projects/prodani/brand/06-flavor-colors-1200.webp", "width": 2400, "height": 1350, "alt": "Flavor colors: each of the seven cakes on its own tint behind a ghost protein number, with its hex pair" },
+      { "src": "/projects/prodani/brand/07-typography.webp", "srcSmall": "/projects/prodani/brand/07-typography-1200.webp", "width": 2400, "height": 1350, "alt": "Typography: Archivo at two widths, 20g cake. as the display sample, with the settings for display, labels and text" },
+      { "src": "/projects/prodani/brand/08-slogan.webp", "srcSmall": "/projects/prodani/brand/08-slogan-1200.webp", "width": 2400, "height": 1350, "alt": "The slogan, Heat and eat., in display type on ink, with its rules and the heating line" },
+      { "src": "/projects/prodani/brand/09-page-loader.webp", "srcSmall": "/projects/prodani/brand/09-page-loader-1200.webp", "width": 2400, "height": 1350, "alt": "The page loader: HEAT AND EAT. on ink, its timing, and three moves for video, Rise, The i is the cake and The stop lands" },
+      { "src": "/projects/prodani/brand/10-website.webp", "srcSmall": "/projects/prodani/brand/10-website-1200.webp", "width": 2400, "height": 1350, "alt": "In use, the website: the Chocolate Fudge flavor spotlight and the Personal Cherry White Cake product page" },
+      { "src": "/projects/prodani/brand/11-feed-posts.webp", "srcSmall": "/projects/prodani/brand/11-feed-posts-1200.webp", "width": 2400, "height": 1350, "alt": "Feed posts: four Instagram templates, the number, flavor of the week, a review, and heat and eat" }
+    ],
+    "motion": { "mp4": "/projects/prodani/reel.mp4", "poster": "/projects/prodani/reel-poster.webp", "silent": true, "alt": "Prodani motion reel: the i of the logo becomes the cake tray, then two takes on the heating line, 5 to 10 seconds in the microwave", "caption": "Three pieces from the brand's motion kit, cut into one 23-second reel: the i becomes the cake, then the heating line twice.", "note": "Made in Remotion from the same tokens file that drives the site's page transition, in the 9:16 Reels format. No sound: the brand book's reels are made to be watched muted." },
     "kicker": "In depth on",
     "ctaLabel": "View Live",
     "ctaUrl": "https://www.prodanimiami.com",

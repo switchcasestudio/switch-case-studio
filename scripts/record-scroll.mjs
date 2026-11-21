@@ -46,11 +46,18 @@ await send("Page.startScreencast", { format: "jpeg", quality: 92, everyNthFrame:
 await sleep(300); recording = true;
 await sleep(1500);
 const STEP = Number(process.env.STEP || 24), TICK = 50; // ~480px/s
-let last = -1, still = 0;
-while (still < 12) {
+// A section that steps one panel per wheel gesture (Prodani's flavor spotlight) swallows a steady
+// stream of ticks as one endless gesture. When the page stops moving short of the bottom, pause like
+// a hand lifting off the wheel (HOLD ms), then flick again; stop only at the real bottom.
+const HOLD = Number(process.env.HOLD || 1200);
+const bottom = () => ev("Math.round(document.documentElement.scrollHeight - innerHeight)");
+let last = -1, still = 0, holds = 0;
+while (true) {
   await wheel(STEP); await sleep(TICK);
   const y = await ev("Math.round(scrollY)");
   still = y === last ? still + 1 : 0; last = y;
+  if (still >= 6 && y >= (await bottom()) - 2) break;
+  if (still >= 6) { if (++holds > 60) break; await sleep(HOLD); still = 0; }
 }
 await sleep(2000);
 recording = false;
