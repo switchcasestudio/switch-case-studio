@@ -6,6 +6,8 @@ Last reviewed: 2026-09-25.
 ## UNHURRIED-1.2 — the site after the theme rebuild
 **Logged 2026-11-25.** The public gets free 1.1.1 and Pro 1.3.0. Free 1.2.0 / Pro 1.4.0 are tagged, not released; 1.2.1 / 1.4.1 are local and under review. Drafted patches: `~/Desktop/unhurried/_perfection/site-repo-proposals/` (README there has the release order). Done 11-25: three stale facts and `/unhurried/` (patch 02, corrected).
 
+**Owner, 2026-11-25: "lets wait for the final release, and then we can update all the directories / posts / Switch Case Studio website / unhurried website".** Nothing below starts before the final release. He bought `unhurried.skin` the same day for a real example site of the theme, credited to Switch Case Studio. After the release, one pass covers: the directories (the WordPress.org listing, the Google Business Profile products, any other listing that names the theme), the journal posts, this site (items 4 to 8) and the example site (item 9).
+
 **Owner first:**
 1. Word the no-refund line (decided 11-25: no refunds on Pro). Until then the sales page, thank-you page, guide and Pro `readme.txt` promise 14 days. Patches 07a and 07b are dropped.
 2. Freeze the themes, release free on WordPress.org, then Pro on GitHub (asset named `unhurried-pro-<version>.zip`).
@@ -17,6 +19,7 @@ Last reviewed: 2026-09-25.
 6. Content for the new versions, figures from the released tags: case study (metrics, highlights, all nine images; the theme's `Theme URI` points here), `/shop` cards and both images, the guide (counts, minimum WordPress, patch 01's carry-over sentence), `/unhurried/` (minimum WordPress), the 2026-09-29 post (an `updated` rewrite), `content/SOCIAL-KIT.md`.
 7. Last: `update.json` (patch 08, with the released version number). This is when WordPress offers the update to Pro sites.
 8. One real purchase end to end. None has ever gone through.
+9. `unhurried.skin`: a real example site. It runs WordPress (and WooCommerce for the Pro side), so it needs a WordPress host; this repo's Netlify site cannot serve it. Open: where it is hosted, whether free and Pro each get a demo, real words or the theme's Lorem ipsum. Its footer credit links the studio. Pro's download and update addresses stay on switchcasestudio.com (the updater trusts only that origin). Once it is live: link it from `/unhurried/`, the sales page and the WordPress.org listing.
 
 ## LAUNCH-UNHURRIED — themes, shop and office hours follow-through
 **Logged 2026-09-25.** Everything below is live; these are the checks and waits that remain. System handoff: `switchcasestudio/unhurried-pro` → `HANDOFF.md`.
