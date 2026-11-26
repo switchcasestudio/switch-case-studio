@@ -5,10 +5,14 @@
 // Netlify environment variables (set in the Netlify UI, never in git):
 //   STRIPE_SECRET_KEY  restricted key, permission: Checkout Sessions = Read
 //   GITHUB_TOKEN       fine-grained token, repo switchcasestudio/unhurried-pro, Contents = Read
-// Both Pro payment links. The second (2026-11-26) has Stripe Managed Payments on:
-// Stripe is the seller of record and handles sales tax and VAT. The first stays
-// listed so a purchase made through it can still download.
-const PAYMENT_LINKS = ['plink_1UJTLbI7JsbjSmdg8ssdGIN3', 'plink_1UfyHBI7JsbjSmdgbeRZgWnk'];
+// The Pro payment links. The last two (2026-11-26) have Stripe Managed Payments
+// on: Stripe is the seller of record and handles sales tax and VAT. The first
+// stays listed so a purchase made through it can still download.
+const PAYMENT_LINKS = [
+  'plink_1UJTLbI7JsbjSmdg8ssdGIN3', // $49, one site, before Managed Payments
+  'plink_1UfyHBI7JsbjSmdgbeRZgWnk', // $49, one site
+  'plink_1UfyPTI7JsbjSmdgRKJG2xlC', // $129, unlimited sites
+];
 const REPO = 'switchcasestudio/unhurried-pro';
 const TAG = 'v1.3.0';
 const ASSET = 'unhurried-pro-1.3.0.zip';
