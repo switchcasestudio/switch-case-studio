@@ -1,5 +1,133 @@
 [
   {
+    "slug": "how-to-track-website-conversions-small-business",
+    "title": "How to Track Website Conversions for a Small Business",
+    "excerpt": "A practical conversion tracking plan for forms, calls, bookings, and sales, without turning your website into a dashboard science project.",
+    "kicker": "SEO & Growth",
+    "category": "SEO & Growth",
+    "author": "Moses Atia Poston",
+    "authorRole": "Founder",
+    "date": "2026-11-26",
+    "readingTime": "4 min read",
+    "coverImage": "/images/journal/how-to-track-website-conversions-small-business.webp",
+    "imageAlt": "An open lined notebook beside pens, pencils, a ruler, and a small plant.",
+    "tags": [
+      "Conversion Tracking",
+      "Analytics",
+      "Small Business"
+    ],
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A website conversion is not whatever makes an analytics chart move. It is an action that matters to the business: a qualified form submission, a booked appointment, a phone call, a purchase, or a useful download. Small businesses usually need a short, reliable measurement plan more than they need another dashboard."
+      },
+      {
+        "type": "paragraph",
+        "text": "The job is to connect three things: the action a visitor takes, the source that brought them in, and the business result that follows. If those three pieces are not connected, more traffic can still leave you guessing."
+      },
+      {
+        "type": "heading",
+        "text": "Start with the business outcome"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before opening Google Analytics, write down the action that creates value. For a service business, that may be a consultation request. For a clinic, it may be a booking click. For an online store, it is usually a purchase, with checkout activity as a useful supporting signal. The wording matters because a button click and a completed transaction are not equally valuable."
+      },
+      {
+        "type": "paragraph",
+        "text": "Choose one primary conversion for each main customer journey, then add only the supporting actions you will actually use. A sensible lead-generation plan might include:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Primary: a successfully submitted inquiry form or confirmed appointment.",
+          "Secondary: a phone-link click, email-link click, or calendar start.",
+          "Diagnostic: the landing page, service page, and traffic source connected to that action."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Treat page views, scroll depth, and time on page as context. They may help explain behavior, but they do not prove that the website produced a lead or sale."
+      },
+      {
+        "type": "heading",
+        "text": "Track completions, not hopeful clicks"
+      },
+      {
+        "type": "paragraph",
+        "text": "A click on the Submit button is a weak conversion signal because validation can fail, the network can time out, or a spam filter can reject the message. Track the successful state instead. That might be a dedicated thank-you page, a confirmed form-success event, a booking confirmation, or the completed purchase event from the commerce platform."
+      },
+      {
+        "type": "paragraph",
+        "text": "In Google Analytics 4, an event that matters to the business can be marked as a key event. [Google distinguishes a key event used for behavior and channel reporting from a conversion used to measure and optimize advertising](https://support.google.com/analytics/answer/13965727). The distinction is useful: not every useful site signal should become an advertising goal."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use clear event names such as generate_lead, book_appointment, or purchase. Add parameters only when they answer a real question, such as form_name, service, or location. A tidy naming sheet is more valuable than a container full of tags nobody can explain six months later."
+      },
+      {
+        "type": "heading",
+        "text": "Keep source data consistent"
+      },
+      {
+        "type": "paragraph",
+        "text": "Analytics can usually identify search, referral, and direct traffic, but campaign links need consistent labels. [Google recommends using utm_source, utm_medium, and utm_campaign together](https://support.google.com/analytics/answer/10917952). Decide on lowercase names before links are distributed. If one newsletter uses email, another uses Email, and a third uses newsletter, one channel becomes three rows."
+      },
+      {
+        "type": "paragraph",
+        "text": "Use tagged links for email campaigns, paid placements, partner campaigns, QR codes, and social profiles when the platform does not already supply dependable attribution. Do not add UTM parameters to internal website links. That can overwrite the visitor's original source and make the reports less trustworthy."
+      },
+      {
+        "type": "heading",
+        "text": "Respect consent and collect less"
+      },
+      {
+        "type": "paragraph",
+        "text": "Conversion tracking is not permission to collect everything. Avoid sending names, email addresses, phone numbers, form messages, or other personal details as analytics event data. Configure the site's consent behavior for the places and tools that apply to the business. [Google's consent guidance says the site must obtain the user's choice, communicate it, and ensure tags respect it](https://developers.google.com/tag-platform/security/concepts/consent-mode). This is an implementation concern and a policy concern, not a decorative cookie banner task."
+      },
+      {
+        "type": "heading",
+        "text": "Test the whole path"
+      },
+      {
+        "type": "paragraph",
+        "text": "A tag firing in preview mode is only the first check. Submit the form, make a test booking, or complete a test order. Confirm that the business receives it, the success state appears, the event reaches the analytics platform, and the source information survives the journey. Test on mobile, with consent granted and denied where relevant, and after any redesign or form change."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Run one test from each important form or booking path.",
+          "Check that one action creates one event, not duplicates.",
+          "Verify campaign parameters appear under the expected source and medium.",
+          "Record the event names, triggers, owner, and last test date.",
+          "Review lead quality against the CRM, inbox, booking system, or store orders."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Build a report someone can use"
+      },
+      {
+        "type": "paragraph",
+        "text": "A useful monthly report can be small: primary conversions, qualified outcomes, conversion rate by landing page, and source or campaign. Compare it with the system where the outcome becomes real. Analytics may show that a form was submitted; the inbox or CRM shows whether it was a good lead. The store records revenue. The calendar records attended appointments."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is also why measurement belongs inside [SEO and AI search work](/services/seo-ai-search), not as an afterthought. In our [Zahav Medspa case study](/projects/zahav-medspa), booking-click data sits beside Search Console and Google Business Profile evidence. No single metric has to carry the whole argument."
+      },
+      {
+        "type": "quote",
+        "text": "Measure the action the business can follow up on, then keep the path to that action simple enough to trust.",
+        "cite": "Switch Case Studio"
+      },
+      {
+        "type": "paragraph",
+        "text": "Good conversion tracking is deliberately boring. The event fires once, the source stays intact, the customer's choices are respected, and the owner can tell which work is producing useful inquiries or sales. That is enough to make better decisions. The rest is dashboard furniture."
+      }
+    ]
+  },
+  {
     "slug": "what-small-business-homepage-should-include",
     "title": "What Should a Small Business Homepage Include?",
     "excerpt": "A practical homepage checklist for small businesses: explain the offer, earn trust, show the next step, and remove what gets in the way.",
