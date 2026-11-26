@@ -126,6 +126,9 @@ const urls = [
     lastmod: projectDates.get(p.slug) || TODAY,
     priority: '0.6',
   })),
+  // The free theme's home and its setup guide: static pages in public/unhurried/.
+  { loc: '/unhurried/', lastmod: lastmodOf('public/unhurried/index.html'), priority: '0.6' },
+  { loc: '/unhurried/guide/', lastmod: lastmodOf('public/unhurried/guide/index.html'), priority: '0.5' },
   { loc: '/privacy', lastmod: page('Privacy.js', 'src/data/legal.js'), priority: '0.3' },
   { loc: '/terms', lastmod: page('Terms.js', 'src/data/legal.js'), priority: '0.3' },
   { loc: '/accessibility', lastmod: page('Accessibility.js'), priority: '0.3' },

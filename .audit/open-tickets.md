@@ -3,6 +3,21 @@
 Live list. Close a ticket by deleting its block and logging the outcome in `summary.md`.
 Last reviewed: 2026-09-25.
 
+## UNHURRIED-1.2 — the site after the theme rebuild
+**Logged 2026-11-25.** The public gets free 1.1.1 and Pro 1.3.0. Free 1.2.0 / Pro 1.4.0 are tagged, not released; 1.2.1 / 1.4.1 are local and under review. Drafted patches: `~/Desktop/unhurried/_perfection/site-repo-proposals/` (README there has the release order). Done 11-25: three stale facts and `/unhurried/` (patch 02, corrected).
+
+**Owner first:**
+1. Word the no-refund line (decided 11-25: no refunds on Pro). Until then the sales page, thank-you page, guide and Pro `readme.txt` promise 14 days. Patches 07a and 07b are dropped.
+2. Freeze the themes, release free on WordPress.org, then Pro on GitHub (asset named `unhurried-pro-<version>.zip`).
+3. Decide: pictures with the theme's Lorem ipsum text or with a dressed demo.
+
+**Then here, in this order:**
+4. Selling code: patches 05 and 06 (download errors as a page; the function serves the newest release). Ship the new pages (item 5) in the same deploy or earlier: Pro 1.4's admin screen links to `/unhurried-pro/guide/`.
+5. Sales pages (patch 03): rebuild and re-shoot first. Its captures predate the black-and-white photos and the mega menu, its pages say "not released yet", and it is 42 MB against a 41 MB `public/`. Check the thank-you page's two h1s. Baseline rises by four pages.
+6. Content for the new versions, figures from the released tags: case study (metrics, highlights, all nine images; the theme's `Theme URI` points here), `/shop` cards and both images, the guide (counts, minimum WordPress, patch 01's carry-over sentence), `/unhurried/` (minimum WordPress), the 2026-09-29 post (an `updated` rewrite), `content/SOCIAL-KIT.md`.
+7. Last: `update.json` (patch 08, with the released version number). This is when WordPress offers the update to Pro sites.
+8. One real purchase end to end. None has ever gone through.
+
 ## LAUNCH-UNHURRIED — themes, shop and office hours follow-through
 **Logged 2026-09-25.** Everything below is live; these are the checks and waits that remain. System handoff: `switchcasestudio/unhurried-pro` → `HANDOFF.md`.
 

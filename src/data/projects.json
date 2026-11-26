@@ -114,11 +114,11 @@
     "year": "2026",
     "metrics": [
       { "value": "36", "label": "block patterns in the free theme" },
-      { "value": "3", "label": "style variations: default, Nocturne, Linen" },
+      { "value": "20", "label": "looks: the default and 19 style variations" },
       { "value": "8", "label": "shop and store templates in Pro" },
       { "value": "320–1440", "label": "px tested with no sideways scroll" }
     ],
-    "description": "Unhurried is a calm, editorial WordPress block theme for studios, spas, clinics and makers, made for the web-builder community. The free theme has full-page patterns, a blog and three style variations, all edited in the Site Editor. It is GPL and submitted to WordPress.org. Unhurried Pro is a $49 child theme on top of it that styles the WooCommerce shop, from shelf to checkout. Buyers pay through Stripe, download through a verified link and get updates with a license key.",
+    "description": "Unhurried is a calm, editorial WordPress block theme for studios, spas, clinics and makers, made for the web-builder community. The free theme has full-page patterns, a blog and 20 looks, all edited in the Site Editor. It is GPL and in the WordPress.org theme directory. Unhurried Pro is a $49 child theme on top of it that styles the WooCommerce shop, from shelf to checkout. Buyers pay through Stripe, download through a verified link and get updates with a license key.",
     "servicePages": ["web-development-mobile-apps"],
     "services": [
       { "label": "#Theme Design" },
@@ -130,9 +130,9 @@
     ],
     "highlights": [
       { "title": "Built for builders", "summary": "Made for the web-builder community: install it, set up a homepage in about two minutes and edit every page in the Site Editor." },
-      { "title": "Patterns, no page builder", "summary": "27 patterns: full pages, heroes, an accordion, price list, membership tiers and FAQ. Plain WordPress blocks, nothing proprietary to get locked into." },
-      { "title": "Three moods, one theme", "summary": "Default, Nocturne (dark) and Linen (warm) variations, plus section styles like Panel, Ink and Glass that any Group block can wear." },
-      { "title": "Checked before shipping", "summary": "Theme Check clean, every pattern and template block-valid on WordPress 7.1.2, no sideways scroll from 320 to 1440 px. Submitted to WordPress.org." },
+      { "title": "Patterns, no page builder", "summary": "36 patterns: full pages, heroes, an accordion, price list, membership tiers and FAQ. Plain WordPress blocks, nothing proprietary to get locked into." },
+      { "title": "Twenty looks, one theme", "summary": "The default, eight color themes, ten tinted papers and Folio with serif italic headings, plus section styles like Panel, Ink and Glass that any Group block can wear." },
+      { "title": "Checked before shipping", "summary": "Theme Check clean, every pattern and template block-valid on WordPress 7.1.2, no sideways scroll from 320 to 1440 px. Passed the WordPress.org theme review." },
       { "title": "Pro styles the shop", "summary": "A child theme adding WooCommerce shop, product, cart and checkout templates, a Coming soon page, a Shop shelf and a lead-story blog layout." },
       { "title": "Sold without a storefront", "summary": "A Stripe link, a server check that the payment is real before the zip streams from a private release, and updates keyed to the purchase." }
     ],
