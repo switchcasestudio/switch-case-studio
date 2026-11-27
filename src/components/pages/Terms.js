@@ -51,6 +51,16 @@ const Terms = () => {
         terms, milestones, and cancellation policies are outlined strictly in
         your individual client contract/proposal.
       </p>
+      <p>
+        <strong>Digital products:</strong> Themes and other digital downloads
+        sold on this site, including Unhurried Pro, are delivered as soon as
+        you pay. For that reason all sales are final and we do not offer
+        refunds, except where the law requires one. The free Unhurried theme
+        shows the same design, so you can try it on your own site before you
+        buy. If a download does not work as described, write to{' '}
+        <a href="mailto:hello@switchcasestudio.com">hello@switchcasestudio.com</a>{' '}
+        and we will gladly help put it right.
+      </p>
 
       <h2>4. Limitation of Liability</h2>
       <p>

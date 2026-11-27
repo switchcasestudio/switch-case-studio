@@ -4,5 +4,5 @@
 // submission record, so a record always names the exact policy text the
 // sender agreed to. Bump a date in the same commit that changes its page.
 export const PRIVACY_UPDATED = 'October 15, 2026';
-export const TERMS_UPDATED = 'January 8, 2026';
+export const TERMS_UPDATED = 'November 26, 2026';
 export const CONSENT_TEXT = 'I agree to the Terms of Use and the Privacy Policy';
