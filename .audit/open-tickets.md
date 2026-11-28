@@ -8,7 +8,7 @@ Last reviewed: 2026-09-25.
 
 **Done 11-27 on `main`:** the case study, worded so it is true today (figures labeled version 1.2, pictures from the live demos, five boards, both demo links). Owner: the agency site's case study does not wait for the release.
 
-**Held on branch `unhurried-1.2.1-case-study` (local):** the pages that tell a buyer or an installer what they get that day: the `/shop` cards and their two pictures, `/unhurried/`, the setup guide, the Pro sales page with the $129 Unlimited tier and new pictures, the share image, the 2026-09-29 post (`updated`, new cover), the kit's facts, and the release-day case study (the `unhurried.skin` link, a sixth board, the plain "48 patterns" labels).
+**Held in the local tag `held-unhurried-1.2.1-pages`** (two commits on top of `3db42d3`; it was branch `unhurried-1.2.1-case-study` until the owner asked for `main` as the only branch, 2026-11-27; bring it back with `git cherry-pick` or `git checkout held-unhurried-1.2.1-pages -- <path>`, and delete the tag when its pages have shipped)**:** the pages that tell a buyer or an installer what they get that day: the `/shop` cards and their two pictures, `/unhurried/`, the setup guide, the Pro sales page with the $129 Unlimited tier and new pictures, the share image, the 2026-09-29 post (`updated`, new cover), the kit's facts, and the release-day case study (the `unhurried.skin` link, a sixth board, the plain "48 patterns" labels).
 
 **The three conditions, as of 2026-11-27 23:20 PST:**
 1. `https://unhurried.skin/` answers: DONE (live since about 21:16 on 11-27).
