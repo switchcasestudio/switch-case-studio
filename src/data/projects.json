@@ -152,7 +152,7 @@
     "kicker": "In depth on",
     "ctaLabel": "Get it in the Shop",
     "ctaUrl": "/shop",
-    "links": [{ "label": "Free demo", "url": "https://wp.unhurried.skin/" }, { "label": "Pro demo", "url": "https://pro.unhurried.skin/" }, { "label": "See Unhurried Pro", "url": "/unhurried-pro/" }],
+    "links": [{ "label": "Free demo", "url": "https://wp.unhurried.skin/" }, { "label": "Pro demo", "url": "https://pro.unhurried.skin/" }],
     "repos": [{ "label": "Free theme", "url": "https://github.com/switchcasestudio/unhurried" }]
   },
   {
