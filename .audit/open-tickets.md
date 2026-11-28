@@ -10,10 +10,12 @@ Last reviewed: 2026-09-25.
 
 **Held on branch `unhurried-1.2.1-case-study` (local):** the pages that tell a buyer or an installer what they get that day: the `/shop` cards and their two pictures, `/unhurried/`, the setup guide, the Pro sales page with the $129 Unlimited tier and new pictures, the share image, the 2026-09-29 post (`updated`, new cover), the kit's facts, and the release-day case study (the `unhurried.skin` link, a sixth board, the plain "48 patterns" labels).
 
-**Merge the branch only when all three are true:**
-1. `https://unhurried.skin/` answers.
-2. Unhurried 1.2.1 is live on WordPress.org.
-3. Pro `v1.4.1` is a published GitHub release with `unhurried-pro-1.4.1.zip`.
+**The three conditions, as of 2026-11-27 23:20 PST:**
+1. `https://unhurried.skin/` answers: DONE (live since about 21:16 on 11-27).
+2. Unhurried 1.2.1 live on WordPress.org: uploaded 11-27 23:16, ticket #302111, approved, marked live about 6 hours later. Check `api.wordpress.org/themes/info/1.2/?action=theme_information&request[slug]=unhurried` for `1.2.1`.
+3. Pro `v1.4.1` published on GitHub with `unhurried-pro-1.4.1.zip`: NOT yet; the Unhurried session tells this session when it is.
+
+Once 2 holds, the free-theme pages can ship (the `/shop` free card's counts, `/unhurried/`, the guide, the 09-29 post, the plain "48 patterns" case study with the `unhurried.skin` link). What describes Pro 1.4.1 waits for 3.
 
 **Then, in this order:**
 4. Merge (the branch's `projects.json` wins), re-read the WordPress.org counts that day, bump the post's `updated` date if the day changed, build, push on the owner's word.
