@@ -21,7 +21,7 @@ Last reviewed: 2026-09-25.
 6. One real purchase end to end. None has ever gone through.
 7. Outside this repo, after the release: the WordPress.org listing text, the Google Business Profile products, the social posts, and the directories in `~/Desktop/unhurried/DISTRIBUTION-PLAN.md`. Nothing is submitted until the owner says so.
 
-**Open for the owner:** the sales page will exist twice (`/unhurried-pro/` here and `unhurried.skin/pro/`); decide whether this one stays a full page or points there (the thank-you page, the download and `update.json` stay on switchcasestudio.com either way). The $129 wording on the branch is taken from unhurried.skin and not yet read by him here. The accessibility-ready tag needs WordPress.org's review before it is added (`~/Desktop/unhurried/A11Y-READY-CHECK.md`).
+**Owner, 2026-11-27: `/unhurried-pro/` "is irrelevent anymore".** The case study and the `/shop` card no longer link it (the card buys straight from Stripe). The page itself stays until `https://unhurried.skin/pro/` answers; then: delete `public/unhurried-pro/index.html`, 301 `/unhurried-pro/` to `https://unhurried.skin/pro/` in `netlify.toml`, repoint the three posts, `/unhurried/`, the guide and the `/shop` card, drop its sitemap line, and keep `thanks/`, the download function, `update.json`, `visit.js` and `img/`. The rewritten sales page on the branch is dropped at that point. Still open: the accessibility-ready tag needs WordPress.org's review before it is added (`~/Desktop/unhurried/A11Y-READY-CHECK.md`).
 
 ## LAUNCH-UNHURRIED — themes, shop and office hours follow-through
 **Logged 2026-09-25.** Everything below is live; these are the checks and waits that remain. System handoff: `switchcasestudio/unhurried-pro` → `HANDOFF.md`.

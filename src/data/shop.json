@@ -6,23 +6,23 @@
       "kind": "WordPress theme",
       "name": "Unhurried",
       "price": "Free",
-      "blurb": "A calm, editorial WordPress block theme for studios, spas and makers. 36 patterns, a blog and 20 looks, all edited in the Site Editor. Install it from inside WordPress.",
+      "blurb": "A calm, editorial WordPress block theme for studios, clinics, spas and makers. Whole-page patterns, a journal and 20 looks, all edited in the Site Editor. Install it from inside WordPress.",
       "cta": "Get it free on WordPress.org",
       "url": "https://wordpress.org/themes/unhurried/",
       "external": true,
-      "image": "/unhurried-pro/img/free.webp"
+      "image": "/images/shop/unhurried.webp"
     },
     {
       "slug": "unhurried-pro",
       "kind": "WordPress theme",
       "name": "Unhurried Pro",
       "price": "$49",
-      "blurb": "Adds a styled WooCommerce shop to Unhurried: shop, product, cart and a quiet checkout, plus a lead-story blog layout. One payment.",
-      "cta": "See Unhurried Pro",
-      "url": "/unhurried-pro/",
-      "external": false,
-      "static": true,
-      "image": "/unhurried-pro/img/product.webp"
+      "priceNote": "plus tax where it applies",
+      "blurb": "Adds a styled WooCommerce shop to Unhurried: shop, product, cart and a quiet checkout, plus a lead-story blog layout. Needs the free Unhurried theme. One payment, and all sales are final.",
+      "cta": "Buy Unhurried Pro, $49",
+      "url": "https://buy.stripe.com/28E8wPdMG9Z6akfe1f33W05",
+      "external": true,
+      "image": "/images/shop/unhurried-pro.webp"
     },
     {
       "slug": "directcut",
