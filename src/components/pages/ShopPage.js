@@ -89,7 +89,16 @@ const ShopPage = () => (
                     </span>
                   </div>
                   <p>{item.blurb}</p>
-                  <ItemLink item={item} />
+                  <div className="shop-card__actions">
+                    <ItemLink item={item} />
+                    {/* The theme running on a real site, so a buyer sees what
+                        they get before the button (owner, 2026-11-27). */}
+                    {item.demo && (
+                      <a className="shop-card__demo" href={item.demo.url} target="_blank" rel="noopener noreferrer">
+                        {item.demo.label}
+                      </a>
+                    )}
+                  </div>
                 </div>
               </li>
             ))}

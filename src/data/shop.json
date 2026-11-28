@@ -10,7 +10,8 @@
       "cta": "Get it free on WordPress.org",
       "url": "https://wordpress.org/themes/unhurried/",
       "external": true,
-      "image": "/images/shop/unhurried.webp"
+      "image": "/images/shop/unhurried.webp",
+      "demo": { "label": "See the live demo", "url": "https://wp.unhurried.skin/" }
     },
     {
       "slug": "unhurried-pro",
@@ -22,7 +23,8 @@
       "cta": "Buy Unhurried Pro, $49",
       "url": "https://buy.stripe.com/28E8wPdMG9Z6akfe1f33W05",
       "external": true,
-      "image": "/images/shop/unhurried-pro.webp"
+      "image": "/images/shop/unhurried-pro.webp",
+      "demo": { "label": "See the live demo", "url": "https://pro.unhurried.skin/" }
     },
     {
       "slug": "directcut",

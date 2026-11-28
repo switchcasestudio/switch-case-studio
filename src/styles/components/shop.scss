@@ -175,9 +175,35 @@
     border-radius: 24px;
   }
 
-  &__cta {
+  // The button and, on a theme, the link to its live demo.
+  &__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 24px;
     margin-top: auto;
-    align-self: flex-start;
+  }
+
+  // Sits above the stretched link, or the whole card would swallow its click.
+  &__demo {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    transition: color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: $orange-color;
+    }
+  }
+
+  &__cta {
     color: #000;
     background: #fff;
     border-radius: 999px;

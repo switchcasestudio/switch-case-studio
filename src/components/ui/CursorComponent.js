@@ -68,7 +68,10 @@ const padsFor = (box) => {
 // button wraps its whole card, so the ring keeps the card's 1rem corners and
 // stays around the item when it opens (owner, 2026-09-11: square ring on a
 // rounded card; ring around the question only once the answer showed).
-const WRAP_BOX = '.faq__item';
+// A shop card is one stretched link: the pointer is over the card but the
+// link's own box is the small button, so the wrap let go at once and never
+// came back (owner, 2026-11-27: the hover "is not applying" on /shop).
+const WRAP_BOX = '.faq__item, .shop-card';
 
 const CursorComponent = () => {
   const dotRef = useRef(null);
