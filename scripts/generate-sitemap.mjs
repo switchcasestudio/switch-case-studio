@@ -110,7 +110,6 @@ const urls = [
   { loc: '/contact', lastmod: page('ContactPage.js', 'src/components/sections/Contact.js'), priority: '0.7' },
   { loc: '/blog', lastmod: newestPost, priority: '0.7' },
   { loc: '/shop', lastmod: page('ShopPage.js', 'src/data/shop.json'), priority: '0.7' },
-  { loc: '/unhurried-pro/', lastmod: lastmodOf('public/unhurried-pro/index.html'), priority: '0.6' },
   ...posts.map((p) => ({
     loc: `/blog/${p.slug}`,
     lastmod: max(p.date, p.updated) || newestPost,
@@ -126,8 +125,8 @@ const urls = [
     lastmod: projectDates.get(p.slug) || TODAY,
     priority: '0.6',
   })),
-  // The free theme's home and its setup guide: static pages in public/unhurried/.
-  { loc: '/unhurried/', lastmod: lastmodOf('public/unhurried/index.html'), priority: '0.6' },
+  // The free theme's setup guide, a static page in public/unhurried/guide/. The
+  // theme's home and the Pro sales page are on unhurried.skin (2026-11-27).
   { loc: '/unhurried/guide/', lastmod: lastmodOf('public/unhurried/guide/index.html'), priority: '0.5' },
   { loc: '/privacy', lastmod: page('Privacy.js', 'src/data/legal.js'), priority: '0.3' },
   { loc: '/terms', lastmod: page('Terms.js', 'src/data/legal.js'), priority: '0.3' },

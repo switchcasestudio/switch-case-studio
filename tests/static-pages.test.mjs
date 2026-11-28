@@ -20,7 +20,9 @@ const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/
 const pages = walk(pub).filter((f) => f.endsWith('.html'));
 
 test('public/ has static pages to check', () => {
-  assert.ok(pages.length >= 4, `found ${pages.length}`);
+  // Two since 2026-11-27: the setup guide and the thank-you page. The theme's
+  // home and the Pro sales page moved to unhurried.skin.
+  assert.ok(pages.length >= 2, `found ${pages.length}`);
 });
 
 for (const file of pages) {

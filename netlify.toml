@@ -109,7 +109,7 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
-# Unhurried Pro (2026-09-25). The sales page is static (public/unhurried-pro/).
+# Unhurried Pro (2026-09-25). The sales page moved to unhurried.skin/pro/ on 2026-11-27 (redirect below).
 # The thank-you page is reached only from Stripe's post-payment redirect, so keep
 # it out of search; the download itself is a Netlify function
 # (netlify/functions/unhurried-pro-download.mjs) that verifies the Stripe session.
@@ -126,6 +126,33 @@
   from = "/testimonials"
   to = "/reviews"
   status = 301
+
+# Unhurried has its own website since 2026-11-27, https://unhurried.skin, so
+# the theme's home and the Pro sales page that lived here send people there
+# (owner: the studio pages and unhurried.skin sent him round in a loop).
+# Exact paths only, never a splat: /unhurried/guide/ is still a page here,
+# and /unhurried-pro/update.json, /unhurried-pro/download and
+# /unhurried-pro/thanks/ must keep answering on this origin (Pro's updater
+# trusts no other, and both Stripe links land on the thank-you page).
+# The free theme's Pro notices (1.1.1 and 1.2.1) link /unhurried-pro/, and
+# Pro 1.3.0's admin screen links /unhurried-pro/guide/, which never existed.
+[[redirects]]
+  from = "/unhurried"
+  to = "https://unhurried.skin/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/unhurried-pro"
+  to = "https://unhurried.skin/pro/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/unhurried-pro/guide"
+  to = "https://unhurried.skin/pro/guide/"
+  status = 301
+  force = true
 
 # /agents was removed 2026-09-02 (owner decision, refresh branch). It had been
 # live, indexed and in the sitemap, so a hard 404 would strand inbound links
