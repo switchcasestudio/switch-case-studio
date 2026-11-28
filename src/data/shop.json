@@ -27,6 +27,17 @@
       "demo": { "label": "See the live demo", "url": "https://pro.unhurried.skin/" }
     },
     {
+      "slug": "unhurried-shopify",
+      "kind": "Shopify theme",
+      "name": "Unhurried for Shopify",
+      "price": "Coming soon",
+      "blurb": "The same calm design, written from scratch as a Shopify theme. It is in development, with no date and no price yet.",
+      "cta": "See the Shopify work",
+      "url": "https://unhurried.skin/shopify/",
+      "external": true,
+      "image": "/images/shop/unhurried-shopify.webp"
+    },
+    {
       "slug": "directcut",
       "kind": "Open source",
       "name": "Directcut",

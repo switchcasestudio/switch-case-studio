@@ -64,10 +64,11 @@
       grid-template-columns: 1fr;
     }
 
-    // One item in a group fills the row (UX audit, 2026-11-10): half an
+    // An item alone on its row fills it (UX audit, 2026-11-10): half an
     // empty row looked like something had failed to load. With a picture,
-    // the picture keeps its half and the copy takes the other.
-    > li:only-child {
+    // the picture keeps its half and the copy takes the other. That is a
+    // lone item, and the last of an odd count (three themes, 2026-11-27).
+    > li:last-child:nth-child(odd) {
       grid-column: 1 / -1;
 
       @media (min-width: 761px) {

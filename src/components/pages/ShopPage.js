@@ -34,7 +34,7 @@ const ItemLink = ({ item }) => {
 };
 
 const GROUPS = [
-  { title: 'Themes', kind: 'WordPress theme', note: 'Built by the studio, released for everyone.' },
+  { title: 'Themes', kind: 'WordPress theme', also: ['Shopify theme'], note: 'Built by the studio, released for everyone.' },
   { title: 'Open source', kind: 'Open source', note: 'Free software from the studio. Run it yourself.' },
   {
     title: 'Office hours',
@@ -66,7 +66,7 @@ const ShopPage = () => (
         </div>
         <ul className="shop__grid">
           {shop.items
-            .filter((item) => item.kind === group.kind)
+            .filter((item) => item.kind === group.kind || (group.also || []).includes(item.kind))
             .map((item) => (
               <li className={`shop-card ${item.image ? 'has-image' : ''}`} key={item.slug}>
                 {item.image && (
