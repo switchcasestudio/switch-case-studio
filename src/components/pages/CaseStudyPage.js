@@ -257,6 +257,9 @@ const CaseStudyPage = () => {
     // shown whole at its own ratio (never a cropped tile). Absent → no section.
     brandKit = [],
     brandKitNote,
+    // The band's heading when the boards are not a brand identity (Unhurried's
+    // are the theme's looks, patterns and shop pages). Absent → "Brand kit".
+    brandKitLabel,
     // Optional motion piece: { mp4, webm?, poster, alt, caption?, note? }.
     motion,
     // Optional source behind the Results (a client's analytics report):
@@ -757,9 +760,9 @@ const CaseStudyPage = () => {
         {brandKit.length > 0 && (
           <section
             className="project-page__kit reveal"
-            aria-label="Brand kit"
+            aria-label={brandKitLabel || 'Brand kit'}
           >
-            <h2 className="project-page__section-label">Brand kit</h2>
+            <h2 className="project-page__section-label">{brandKitLabel || 'Brand kit'}</h2>
             {brandKitNote && (
               <p className="project-page__compare-note">{brandKitNote}</p>
             )}

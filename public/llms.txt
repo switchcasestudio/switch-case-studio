@@ -39,7 +39,7 @@ Reading this site: every page is available as Markdown. Request any page URL wit
 ## Case studies
 
 - [Prodani Miami](https://switchcasestudio.com/projects/prodani-miami): High-Protein Dessert Brand, Miami, Florida. −49% third-party requests
-- [Unhurried](https://switchcasestudio.com/projects/unhurried): A free WordPress block theme for studios, spas and makers, and a $49 Pro add-on that styles the shop. Studio project. 36 block patterns in the free theme
+- [Unhurried](https://switchcasestudio.com/projects/unhurried): A free WordPress block theme for studios, clinics, spas and makers, a Pro add-on that styles the shop, and a Shopify version in the works. Studio project. 48 block patterns in the free theme, version 1.2
 - [My Challah Dealer](https://switchcasestudio.com/projects/my-challah-dealer): Home Bakery · Portland, Oregon. 100 Lighthouse accessibility, best practices and SEO
 - [Renewed Bodyworks](https://switchcasestudio.com/projects/renewed-bodyworks): Massage Therapy · Eugene and Portland, Oregon. −79% homepage weight on mobile
 - [Directcut](https://switchcasestudio.com/projects/directcut): A free, self-hosted app for AI video and images. Bring your own OpenRouter key and pay the model price, not a platform's markup. Studio project. 14 video and image models, one key

@@ -4,22 +4,24 @@ Live list. Close a ticket by deleting its block and logging the outcome in `summ
 Last reviewed: 2026-09-25.
 
 ## UNHURRIED-1.2 — the site after the theme rebuild
-**Logged 2026-11-25.** The public gets free 1.1.1 and Pro 1.3.0. Free 1.2.0 / Pro 1.4.0 are tagged, not released; 1.2.1 / 1.4.1 are local and under review. Drafted patches: `~/Desktop/unhurried/_perfection/site-repo-proposals/` (README there has the release order). Done 11-25: three stale facts and `/unhurried/` (patch 02, corrected).
+**Logged 2026-11-25, rewritten 2026-11-27.** The public still gets free 1.1.1 (WordPress.org, 60 active installs, 452 downloads on 11-27) and Pro 1.3.0. Free 1.2.1 and Pro 1.4.1 are judged release candidates, not uploaded. `unhurried.skin` is built and a test copy sits on the host, but the name has no DNS record; the two demos (`wp.` and `pro.unhurried.skin`) answer.
 
-**Owner, 2026-11-25: "lets wait for the final release, and then we can update all the directories / posts / Switch Case Studio website / unhurried website".** Nothing below starts before the final release. He bought `unhurried.skin` the same day for a real example site of the theme, credited to Switch Case Studio. After the release, one pass covers: the directories (the WordPress.org listing, the Google Business Profile products, any other listing that names the theme), the journal posts, this site (items 4 to 8) and the example site (item 9).
+**Done 11-27 on `main`:** the case study, worded so it is true today (figures labeled version 1.2, pictures from the live demos, five boards, both demo links). Owner: the agency site's case study does not wait for the release.
 
-**Owner first:**
-1. Word the no-refund line (decided 11-25: no refunds on Pro). Until then the sales page, thank-you page, guide and Pro `readme.txt` promise 14 days. Patches 07a and 07b are dropped.
-2. Freeze the themes, release free on WordPress.org, then Pro on GitHub (asset named `unhurried-pro-<version>.zip`).
-3. Decide: pictures with the theme's Lorem ipsum text or with a dressed demo.
+**Held on branch `unhurried-1.2.1-case-study` (local):** the pages that tell a buyer or an installer what they get that day: the `/shop` cards and their two pictures, `/unhurried/`, the setup guide, the Pro sales page with the $129 Unlimited tier and new pictures, the share image, the 2026-09-29 post (`updated`, new cover), the kit's facts, and the release-day case study (the `unhurried.skin` link, a sixth board, the plain "48 patterns" labels).
 
-**Then here, in this order:**
-4. Selling code: patches 05 and 06 (download errors as a page; the function serves the newest release). Ship the new pages (item 5) in the same deploy or earlier: Pro 1.4's admin screen links to `/unhurried-pro/guide/`.
-5. Sales pages (patch 03): rebuild and re-shoot first. Its captures predate the black-and-white photos and the mega menu, its pages say "not released yet", and it is 42 MB against a 41 MB `public/`. Check the thank-you page's two h1s. Baseline rises by four pages.
-6. Content for the new versions, figures from the released tags: case study (metrics, highlights, all nine images; the theme's `Theme URI` points here), `/shop` cards and both images, the guide (counts, minimum WordPress, patch 01's carry-over sentence), `/unhurried/` (minimum WordPress), the 2026-09-29 post (an `updated` rewrite), `content/SOCIAL-KIT.md`.
-7. Last: `update.json` (patch 08, with the released version number). This is when WordPress offers the update to Pro sites.
-8. One real purchase end to end. None has ever gone through.
-9. `unhurried.skin`: a real example site. It runs WordPress (and WooCommerce for the Pro side), so it needs a WordPress host; this repo's Netlify site cannot serve it. Open: where it is hosted, whether free and Pro each get a demo, real words or the theme's Lorem ipsum. Its footer credit links the studio. Pro's download and update addresses stay on switchcasestudio.com (the updater trusts only that origin). Once it is live: link it from `/unhurried/`, the sales page and the WordPress.org listing.
+**Merge the branch only when all three are true:**
+1. `https://unhurried.skin/` answers.
+2. Unhurried 1.2.1 is live on WordPress.org.
+3. Pro `v1.4.1` is a published GitHub release with `unhurried-pro-1.4.1.zip`.
+
+**Then, in this order:**
+4. Merge (the branch's `projects.json` wins), re-read the WordPress.org counts that day, bump the post's `updated` date if the day changed, build, push on the owner's word.
+5. Patch 10 from `~/Desktop/unhurried/_perfection/site-repo-proposals/` (download function serves `v1.4.1`; `update.json` announces 1.4.1). Last: this is when WordPress offers the update to Pro sites. Patches 01 to 03 are stale (they carry the 14-day promise): do not apply them. 05 and 06 are still worth applying, checked on a deploy preview.
+6. One real purchase end to end. None has ever gone through.
+7. Outside this repo, after the release: the WordPress.org listing text, the Google Business Profile products, the social posts, and the directories in `~/Desktop/unhurried/DISTRIBUTION-PLAN.md`. Nothing is submitted until the owner says so.
+
+**Open for the owner:** the sales page will exist twice (`/unhurried-pro/` here and `unhurried.skin/pro/`); decide whether this one stays a full page or points there (the thank-you page, the download and `update.json` stay on switchcasestudio.com either way). The $129 wording on the branch is taken from unhurried.skin and not yet read by him here. The accessibility-ready tag needs WordPress.org's review before it is added (`~/Desktop/unhurried/A11Y-READY-CHECK.md`).
 
 ## LAUNCH-UNHURRIED — themes, shop and office hours follow-through
 **Logged 2026-09-25.** Everything below is live; these are the checks and waits that remain. System handoff: `switchcasestudio/unhurried-pro` → `HANDOFF.md`.
