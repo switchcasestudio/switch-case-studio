@@ -13,13 +13,13 @@ Last reviewed: 2026-09-25.
 **The three conditions, as of 2026-11-27 23:20 PST:**
 1. `https://unhurried.skin/` answers: DONE (live since about 21:16 on 11-27).
 2. Unhurried 1.2.1 live on WordPress.org: uploaded 11-27 23:16, ticket #302111, approved, marked live about 6 hours later. Check `api.wordpress.org/themes/info/1.2/?action=theme_information&request[slug]=unhurried` for `1.2.1`.
-3. Pro `v1.4.1` published on GitHub with `unhurried-pro-1.4.1.zip`: NOT yet; the Unhurried session tells this session when it is.
+3. Pro `v1.4.1` published on GitHub with `unhurried-pro-1.4.1.zip`: DONE (published 2026-11-28 13:26 UTC; condition 2 holds since 05:25 PST the same day).
 
 Once 2 holds, the free-theme pages can ship (the `/shop` free card's counts, `/unhurried/`, the guide, the 09-29 post, the plain "48 patterns" case study with the `unhurried.skin` link). What describes Pro 1.4.1 waits for 3.
 
 **Then, in this order:**
 4. Merge (the branch's `projects.json` wins), re-read the WordPress.org counts that day, bump the post's `updated` date if the day changed, build, push on the owner's word.
-5. Patch 10 from `~/Desktop/unhurried/_perfection/site-repo-proposals/` (download function serves `v1.4.1`; `update.json` announces 1.4.1). Last: this is when WordPress offers the update to Pro sites. Patches 01 to 03 are stale (they carry the 14-day promise): do not apply them. 05 and 06 are still worth applying, checked on a deploy preview.
+5. Patch 10 (download function serves `v1.4.1`; `update.json` announces 1.4.1): DONE 2026-11-28, applied by the Unhurried session on the owner's word, ahead of step 4. Patches 01 to 03 are stale (they carry the 14-day promise): do not apply them. 05 and 06 are still worth applying, checked on a deploy preview.
 6. One real purchase end to end. None has ever gone through.
 7. Outside this repo, after the release: the WordPress.org listing text, the Google Business Profile products, the social posts, and the directories in `~/Desktop/unhurried/DISTRIBUTION-PLAN.md`. Nothing is submitted until the owner says so.
 

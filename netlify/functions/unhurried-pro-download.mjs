@@ -14,8 +14,8 @@ const PAYMENT_LINKS = [
   'plink_1UfyPTI7JsbjSmdgRKJG2xlC', // $129, unlimited sites
 ];
 const REPO = 'switchcasestudio/unhurried-pro';
-const TAG = 'v1.3.0';
-const ASSET = 'unhurried-pro-1.3.0.zip';
+const TAG = 'v1.4.1';
+const ASSET = 'unhurried-pro-1.4.1.zip';
 
 const fail = (status, message) =>
   new Response(message, { status, headers: { 'content-type': 'text/plain; charset=utf-8', 'cache-control': 'no-store' } });
