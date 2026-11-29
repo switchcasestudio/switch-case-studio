@@ -125,9 +125,6 @@ const urls = [
     lastmod: projectDates.get(p.slug) || TODAY,
     priority: '0.6',
   })),
-  // The free theme's setup guide, a static page in public/unhurried/guide/. The
-  // theme's home and the Pro sales page are on unhurried.skin (2026-11-27).
-  { loc: '/unhurried/guide/', lastmod: lastmodOf('public/unhurried/guide/index.html'), priority: '0.5' },
   { loc: '/privacy', lastmod: page('Privacy.js', 'src/data/legal.js'), priority: '0.3' },
   { loc: '/terms', lastmod: page('Terms.js', 'src/data/legal.js'), priority: '0.3' },
   { loc: '/accessibility', lastmod: page('Accessibility.js'), priority: '0.3' },

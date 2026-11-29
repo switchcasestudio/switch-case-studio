@@ -2079,9 +2079,10 @@
     "author": "Moses Atia Poston",
     "authorRole": "Founder",
     "date": "2026-09-29",
+    "updated": "2026-11-28",
     "readingTime": "3 min read",
     "coverImage": "/images/journal/unhurried-free-wordpress-theme.webp",
-    "imageAlt": "Unhurried Pro WordPress theme: a product page with a large photo and a floating summary panel",
+    "imageAlt": "The Unhurried homepage: a floating header above a black-and-white photograph of Michelangelo's David, with a large placeholder headline",
     "tags": [
       "WordPress",
       "Block Theme",
@@ -2113,11 +2114,12 @@
       {
         "type": "list",
         "items": [
-          "27 patterns, including complete Homepage, About, Services and Contact pages you can drop into a new page and edit.",
-          "A blog with a staggered stories grid, category and tag archives, and single posts with comments.",
+          "48 patterns: 11 whole pages (home, about, services, pricing, work, a visit page, contact and more) and 37 sections you can add to any page.",
+          "A setup checklist under Appearance, About Unhurried, that makes ten of those pages for you, one button each.",
+          "A journal with breadcrumbs, topic chips, reading time and related posts, plus category and tag archives and single posts with comments.",
           "Section styles for any group (Panel, Card, Ink, Ground and Glass) and small touches like an eyebrow label, a statement paragraph and an arched image style.",
-          "Two extra color schemes: Nocturne (dark) and Linen (warm, with a sage accent).",
-          "A gentle scroll reveal you switch on per block, which stays still for visitors who prefer reduced motion."
+          "20 looks: the default, eight color themes, ten tinted papers and Folio. Six are dark, and every text color pair passes WCAG AA contrast in all of them.",
+          "Gentle motion as sections scroll into view, which stays still for visitors who prefer reduced motion."
         ]
       },
       {
@@ -2131,21 +2133,21 @@
       {
         "type": "list",
         "items": [
-          "Download unhurried.zip from the link below.",
-          "In WordPress, go to Appearance, Themes, Add New, Upload Theme, choose the zip and activate it.",
-          "Create a page, pick the Ground artboard template, and choose the Homepage pattern when WordPress offers page patterns.",
-          "Set that page as your homepage under Settings, Reading."
+          "In WordPress, go to Appearance, Themes, Add New and search for Unhurried.",
+          "Click Install, then Activate.",
+          "Open Appearance, About Unhurried. Its setup checklist shows what is done and what is left.",
+          "Click Create the homepage, change the words and photos, publish it and pick it as your homepage under Settings, Reading."
         ]
       },
       {
         "type": "link",
-        "url": "https://github.com/switchcasestudio/unhurried/releases/latest/download/unhurried.zip",
-        "label": "Download Unhurried (free)",
-        "note": "unhurried.zip, WordPress 6.6 or newer"
+        "url": "https://wordpress.org/themes/unhurried/",
+        "label": "Get Unhurried on WordPress.org",
+        "note": "Free, WordPress 7.0 or newer"
       },
       {
         "type": "paragraph",
-        "text": "We have also submitted Unhurried to the official WordPress.org theme directory. Once it is approved you will be able to install it by searching for Unhurried inside WordPress."
+        "text": "Unhurried has been in the official WordPress.org theme directory since October 9, 2026. It also has its own website, [unhurried.skin](https://unhurried.skin/), with a live demo you can click through."
       },
       {
         "type": "heading",
@@ -2153,27 +2155,27 @@
       },
       {
         "type": "paragraph",
-        "text": "If you sell products, Unhurried Pro adds the pages a small shop needs, drawn in the same hand. It installs on top of the free theme, so your content and settings carry over and the free theme keeps updating underneath it."
+        "text": "If you sell products, Unhurried Pro adds the pages a small shop needs, drawn in the same hand. It installs on top of the free theme and copies your look and your Site Editor changes when you switch it on, and the free theme keeps updating underneath it."
       },
       {
         "type": "list",
         "items": [
           "WooCommerce shop, category, tag and search pages with tall product photos and quiet Add to cart buttons.",
-          "A product page whose summary panel stays in view as the reader scrolls.",
+          "A product page whose summary panel stays in view as the reader scrolls, with a slim buy bar on phones.",
           "A styled cart and a checkout with a minimal header, so nothing pulls a buyer away.",
-          "A Coming soon page that works with WooCommerce's own Coming soon switch, for the whole site or only the shop.",
-          "A Shop shelf pattern and a lead-story blog layout."
+          "Patterns that sell from any page: a gift card, treatment packages, membership tiers and a shelf of your newest products.",
+          "A mega menu, a Coming soon page for WooCommerce's own Coming soon switch, and a lead-story blog layout."
         ]
       },
       {
         "type": "paragraph",
-        "text": "Pro is a one-time payment of 49 US dollars. WooCommerce is optional; without it, Pro still adds the story layout."
+        "text": "Unhurried Pro is a one-time payment: 49 US dollars for one site, or 129 US dollars for any number of sites. WooCommerce is optional; without it, Pro still adds the story layout."
       },
       {
         "type": "link",
         "url": "https://unhurried.skin/pro/",
         "label": "See Unhurried Pro",
-        "note": "49 US dollars, one payment"
+        "note": "From 49 US dollars, one payment"
       },
       {
         "type": "heading",

@@ -96,7 +96,7 @@
   {
     "id": 12,
     "slug": "unhurried", "indexLine": "WordPress · Block theme",
-    "indexMetric": { "value": "48", "label": "block patterns in the free theme, version 1.2" },
+    "indexMetric": { "value": "48", "label": "block patterns in the free theme" },
     "studioProject": true,
     "type": "WordPress Theme",
     "badge": "Free + Pro Theme",
@@ -114,12 +114,12 @@
     "outcome": "",
     "year": "2026",
     "metrics": [
-      { "value": "48", "label": "block patterns in the free theme, version 1.2" },
+      { "value": "48", "label": "block patterns in the free theme" },
       { "value": "20", "label": "looks: the default and 19 style variations" },
-      { "value": "100%", "label": "of text color pairs pass WCAG AA contrast in all 20 looks, version 1.2" },
-      { "value": "60+", "label": "active installs on WordPress.org, 452 downloads by November 27, 2026" }
+      { "value": "100%", "label": "of text color pairs pass WCAG AA contrast, in all 20 looks" },
+      { "value": "60+", "label": "active installs on WordPress.org, 493 downloads by November 28, 2026" }
     ],
-    "description": "Unhurried is a calm, editorial WordPress block theme for studios, clinics, spas and makers who sell care rather than speed. It is free, GPL and in the WordPress.org theme directory. Version 1.2, shown here and running on the live demos, is the next release: 48 patterns, 11 of them whole pages, 20 looks, and a setup checklist that makes the pages, one button each. Unhurried Pro is a $49 child theme that styles a WooCommerce shop from shelf to checkout. A Shopify version is in development.",
+    "description": "Unhurried is a calm, editorial WordPress block theme for studios, clinics, spas and makers who sell care rather than speed. The free theme has 48 patterns, 11 of them whole pages, and 20 looks, all edited in the Site Editor. A setup checklist makes the pages, one button each. It is GPL and in the WordPress.org theme directory. Unhurried Pro is a child theme that styles a WooCommerce shop from shelf to checkout: $49 for one site, $129 for any number. The theme has its own website, unhurried.skin, with a live demo of each, and a Shopify version is in development.",
     "servicePages": ["web-development-mobile-apps"],
     "services": [
       { "label": "#Theme Design" },
@@ -127,27 +127,28 @@
       { "label": "#WooCommerce Templates" },
       { "label": "#Accessibility (WCAG 2.2 AA)" },
       { "label": "#Stripe Sales + Licensed Updates" },
-      { "label": "#Live Demos" },
+      { "label": "#Product Website + Live Demos" },
       { "label": "#Shopify Theme (in development)" },
       { "label": "#WordPress.org Submission" }
     ],
     "highlights": [
-      { "title": "Built for builders", "summary": "Install it from inside WordPress and edit every page in the Site Editor. In version 1.2 a setup checklist makes ten pages, each with its layout and template: you change the words and photos, then publish." },
-      { "title": "Patterns, no page builder", "summary": "Version 1.2 has 48 patterns: 11 whole pages and 37 sections, from eight heroes on black-and-white photographs to a price list, a journal and a policy page. Plain WordPress blocks, nothing proprietary." },
+      { "title": "Built for builders", "summary": "Install it and open the setup checklist: it makes ten pages, each with its layout and template. You change the words and photos in the Site Editor, then publish." },
+      { "title": "Patterns, no page builder", "summary": "48 patterns: 11 whole pages and 37 sections, from eight heroes on black-and-white photographs to a price list, a journal and a policy page. Plain WordPress blocks, nothing proprietary." },
       { "title": "Twenty looks, one theme", "summary": "Eight color themes and ten tinted papers each change the theme's seven colors, six of them dark. Folio keeps the colors and sets headings in serif italic. Section styles like Panel, Ink and Glass fit any Group block." },
-      { "title": "Readable in every look", "summary": "In version 1.2 every text color pair passes WCAG AA contrast in all 20 looks. The keyboard gets a focus ring on every stop, nothing moves for visitors who ask for reduced motion, and the theme ships its own accessibility statement." },
-      { "title": "Pro styles the shop", "summary": "A child theme with WooCommerce shop, product, cart, checkout and account pages. Version 1.4, on the Pro demo now and next to ship, adds a mega menu, gift cards, treatment packages, memberships and a buy bar on phones." },
-      { "title": "Sold without a storefront", "summary": "Stripe is the seller of record, so sales tax is handled. A server checks that the payment is real before the zip streams from a private release, and updates are keyed to the purchase." }
+      { "title": "Readable in every look", "summary": "Every text color pair passes WCAG AA contrast in all 20 looks. The keyboard gets a focus ring on every stop, nothing moves for visitors who ask for reduced motion, and the theme ships its own accessibility statement." },
+      { "title": "Pro styles the shop", "summary": "A child theme with WooCommerce shop, product, cart, checkout and account pages, a mega menu, gift cards, treatment packages, memberships and a buy bar on phones. Switching it on keeps your look and your Site Editor changes." },
+      { "title": "Its own site, sold through Stripe", "summary": "unhurried.skin is built by one script that reads every count from the theme files and stops when a claim no longer matches the code. Stripe is the seller of record, and the zip streams only after a server check of the payment." }
     ],
-    "result": "One design, three products: a free theme anyone can use, a paid add-on for the sites that need a shop, and a Shopify version in development. In the WordPress.org directory since October 9, 2026: 60+ active installs and 452 downloads by November 27.",
+    "result": "One design, three products: a free theme anyone can use, a paid add-on for the sites that need a shop, and a Shopify version in development. In the WordPress.org directory since October 9, 2026: 60+ active installs and 493 downloads by November 28.",
     "brandKitLabel": "Inside the theme",
-    "brandKitNote": "Five boards: the 20 looks with their seven colors, 12 of the 48 patterns, Unhurried Pro's shop pages, both themes on a phone, and the Shopify sections built so far. The pictures are from version 1.2 of the free theme and 1.4 of Unhurried Pro, with the placeholder text the theme ships with.",
+    "brandKitNote": "Six boards: the 20 looks with their seven colors, 12 of the free theme's 48 patterns, Unhurried Pro's shop pages, both themes on a phone, the Shopify sections built so far, and the theme's own website. The pictures show the placeholder text the theme ships with.",
     "brandKit": [
       { "src": "/projects/unhurried/boards/looks.webp", "srcSmall": "/projects/unhurried/boards/looks-1200.webp", "width": 2400, "height": 1875, "alt": "All 20 looks of Unhurried on one board: the About page in each look with its seven colors under it, from Default and Orchard to Nocturne, Plum and Folio" },
       { "src": "/projects/unhurried/boards/free.webp", "srcSmall": "/projects/unhurried/boards/free-1200.webp", "width": 2400, "height": 2436, "alt": "Twelve of the free theme's 48 patterns: three heroes, the services accordion, the staggered gallery, the process panel, pricing tiers, a testimonial, journal notes, the map, the team feature and the wordmark footer" },
       { "src": "/projects/unhurried/boards/pro.webp", "srcSmall": "/projects/unhurried/boards/pro-1200.webp", "width": 2400, "height": 1909, "alt": "Unhurried Pro's WooCommerce pages: shop, product page, cart, checkout, gift card, mega menu, memberships, treatment packages and order confirmation" },
       { "src": "/projects/unhurried/boards/phones.webp", "srcSmall": "/projects/unhurried/boards/phones-1200.webp", "width": 2400, "height": 1129, "alt": "Six phone screens: the free homepage in the Default and Nocturne looks, the phone menu, and Unhurried Pro's shop, buy bar and checkout" },
-      { "src": "/projects/unhurried/boards/shopify.webp", "srcSmall": "/projects/unhurried/boards/shopify-1200.webp", "width": 2400, "height": 1382, "alt": "Six sections of the Shopify version in development: hero, collection, product, cart, journal and footer" }
+      { "src": "/projects/unhurried/boards/shopify.webp", "srcSmall": "/projects/unhurried/boards/shopify-1200.webp", "width": 2400, "height": 1382, "alt": "Six sections of the Shopify version in development: hero, collection, product, cart, journal and footer" },
+      { "src": "/projects/unhurried/boards/site.webp", "srcSmall": "/projects/unhurried/boards/site-1200.webp", "width": 2400, "height": 1382, "alt": "Six pages of unhurried.skin, the theme's own website: Home, WordPress, Unhurried Pro, Components, Looks and Shopify" }
     ],
     "kicker": "In depth on",
     "ctaLabel": "Get it in the Shop",

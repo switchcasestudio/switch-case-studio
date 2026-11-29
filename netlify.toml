@@ -130,8 +130,9 @@
 # Unhurried has its own website since 2026-11-27, https://unhurried.skin, so
 # the theme's home and the Pro sales page that lived here send people there
 # (owner: the studio pages and unhurried.skin sent him round in a loop).
-# Exact paths only, never a splat: /unhurried/guide/ is still a page here,
-# and /unhurried-pro/update.json, /unhurried-pro/download and
+# The free theme's setup guide followed on 2026-11-28, once
+# unhurried.skin/wordpress/guide/ answered (the theme links /unhurried/guide/).
+# Exact paths only, never a splat: /unhurried-pro/update.json, /unhurried-pro/download and
 # /unhurried-pro/thanks/ must keep answering on this origin (Pro's updater
 # trusts no other, and both Stripe links land on the thank-you page).
 # The free theme's Pro notices (1.1.1 and 1.2.1) link /unhurried-pro/, and
@@ -139,6 +140,12 @@
 [[redirects]]
   from = "/unhurried"
   to = "https://unhurried.skin/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/unhurried/guide"
+  to = "https://unhurried.skin/wordpress/guide/"
   status = 301
   force = true
 
