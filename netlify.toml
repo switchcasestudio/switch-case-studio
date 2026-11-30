@@ -118,6 +118,32 @@
   [headers.values]
     X-Robots-Tag = "noindex, nofollow"
 
+# Admit One ticket links (2026-11-30). A paper ticket prints a short address
+# on this domain and its NFC tag opens /for/<name>. The deck behind them is a
+# separate, private app on its own Netlify site (locked by the business name
+# and the ticket number); these three rules pass its paths through with a 200,
+# so the address bar keeps this domain. The short three-character addresses
+# are handled by netlify/edge-functions/admit-one.js, by shape: this repo is
+# public and must never list a shop's link ending or name. Checked on a draft
+# deploy, 2026-11-30: a page proxied by these rules also gets this file's "/*"
+# headers (the CSP above, which the app passes: everything it loads is
+# same-origin), and keeps the app's own X-Robots-Tag (noindex, nofollow,
+# noarchive). The edge function's pages carry only the headers it sets.
+[[redirects]]
+  from = "/for/*"
+  to = "https://scs-admit-one.netlify.app/for/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/api/admit-one/*"
+  to = "https://scs-admit-one.netlify.app/api/admit-one/:splat"
+  status = 200
+
+[[redirects]]
+  from = "/admit-one-assets/*"
+  to = "https://scs-admit-one.netlify.app/admit-one-assets/:splat"
+  status = 200
+
 # The page is /reviews, the word the nav uses (2026-11-13). It lived at
 # /testimonials until then (indexed and in the sitemap), so the old URL
 # 301s here in one hop. Before that, /reviews was itself a 301 to

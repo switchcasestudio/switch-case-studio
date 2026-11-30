@@ -95,5 +95,7 @@ export const config = {
     '/assets/*', '/images/*', '/fonts/*', '/photos/*', '/polaroids/*',
     '/stickers/*', '/clients/*', '/downloads/*', '/ident/*', '/social/*',
     '/brand/*', '/api/*', '/.netlify/*',
+    // The Admit One deck app, proxied from another site (netlify.toml): not a page of this one.
+    '/for/*', '/admit-one-assets/*',
   ],
 };
