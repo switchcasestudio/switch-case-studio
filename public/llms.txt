@@ -67,6 +67,7 @@ Reading this site: every page is available as Markdown. Request any page URL wit
 
 ## Journal
 
+- [Small Business Automation: Start Here](https://switchcasestudio.com/blog/what-to-automate-first-small-business): A practical way to choose your first automation, score the risk, and keep human judgment where it still belongs
 - [How to Track Website Conversions for a Small Business](https://switchcasestudio.com/blog/how-to-track-website-conversions-small-business): A practical conversion tracking plan for forms, calls, bookings, and sales, without turning your website into a dashboard science project
 - [What Should a Small Business Homepage Include?](https://switchcasestudio.com/blog/what-small-business-homepage-should-include): A practical homepage checklist for small businesses: explain the offer, earn trust, show the next step, and remove what gets in the way
 - [Which Logo File Formats Does Your Business Need?](https://switchcasestudio.com/blog/logo-file-formats-small-business): A practical guide to SVG, PNG, JPG, PDF, and source files, including what to request so your logo works on websites, signs, print, and social media

@@ -1,5 +1,129 @@
 [
   {
+    "slug": "what-to-automate-first-small-business",
+    "title": "Small Business Automation: Start Here",
+    "excerpt": "A practical way to choose your first automation, score the risk, and keep human judgment where it still belongs.",
+    "kicker": "AI & Automation",
+    "category": "AI & Automation",
+    "author": "Moses Atia Poston",
+    "authorRole": "Founder",
+    "date": "2026-12-03",
+    "readingTime": "5 min read",
+    "coverImage": "/images/journal/what-to-automate-first-small-business.webp",
+    "imageAlt": "Two white light switches on a wall in warm morning sunlight.",
+    "tags": [
+      "Small Business Automation",
+      "Workflow Design",
+      "Practical AI"
+    ],
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Most small businesses approach automation by shopping for a tool. That is usually backwards. The useful question is not which platform can do the most. It is which repeated piece of work is clear enough, stable enough, and safe enough to hand off."
+      },
+      {
+        "type": "paragraph",
+        "text": "Your first automation should probably be boring. A form copies clean data into the right record. A confirmed booking sends the right reminder. A new inquiry reaches the right person with enough context to act. These jobs do not make dramatic demos, but they remove small delays and prevent work from disappearing between systems."
+      },
+      {
+        "type": "heading",
+        "text": "Map the work before automating it"
+      },
+      {
+        "type": "paragraph",
+        "text": "Choose one workflow and write down what actually happens today. Start with the trigger, follow every handoff, and stop at the business outcome. Include the awkward branches. If a new lead arrives after hours, who sees it? If a booking is canceled, which reminder should stop? If an address is incomplete, where does the record wait?"
+      },
+      {
+        "type": "paragraph",
+        "text": "This map exposes whether the problem is repetitive work or an undecided process. Automation can move information through a rule. It cannot settle a rule the business has never agreed on. If two people handle the same request differently, make that decision explicit before wiring anything together. Otherwise the automation simply makes inconsistency faster."
+      },
+      {
+        "type": "heading",
+        "text": "Score the candidate, not the software"
+      },
+      {
+        "type": "paragraph",
+        "text": "A good first candidate performs well on five tests:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Frequency: the task happens often enough that removing it will matter.",
+          "Clarity: the trigger, inputs, rules, and finished state can be described plainly.",
+          "Data quality: the information arrives in a consistent format or can be validated.",
+          "Reversibility: a mistake can be caught and corrected without serious harm.",
+          "Exception cost: unusual cases can be sent to a person instead of forced through the normal path."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A high-frequency task is still a poor first project if each case requires sensitive judgment. A low-risk task may be safe but not worth building if it happens twice a year. The best starting point sits in the middle: common, rule-based, easy to observe, and easy to undo."
+      },
+      {
+        "type": "heading",
+        "text": "Use rules first, then add AI where it earns a role"
+      },
+      {
+        "type": "paragraph",
+        "text": "Many useful automations do not need AI. If an inquiry selects \"Brand identity\" from a controlled field, a rule can route it to the right pipeline. If a paid invoice changes status, a rule can create the next task. Deterministic steps are easier to test because the same valid input should produce the same expected result."
+      },
+      {
+        "type": "paragraph",
+        "text": "AI becomes useful when the input is messy or the output benefits from language judgment. It can classify a free-form message, summarize a call, extract fields from a document, or draft a response for review. It should not quietly become the final authority for refunds, contracts, health guidance, hiring decisions, or any other consequential action just because the integration makes that possible."
+      },
+      {
+        "type": "paragraph",
+        "text": "[NIST's AI Risk Management Framework says the task, context, risks, and process for human oversight should be defined](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/) before an AI system is trusted in operation. [Its generative AI profile treats confident false output as a known risk](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf), not a rare surprise. That is a practical design constraint: let AI propose, sort, or summarize when a person can verify the result."
+      },
+      {
+        "type": "heading",
+        "text": "Build one bounded handoff"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not begin by automating the whole business. Pick one handoff with one owner. A sensible first build might take a qualified website inquiry, validate the required fields, add the record to the working system, notify the responsible person, and record whether the handoff succeeded. The customer still gets a clear confirmation, and an exception still has somewhere to go."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is the same principle behind our [Scout project](/projects/scout). Code handles defined factors such as geography, size, and use type. AI-supported factors can add context and plain-English explanations, but the result lives in a client pipeline where a person can review it. The value is not an autonomous oracle. It is a better organized decision."
+      },
+      {
+        "type": "heading",
+        "text": "Design the failure path before launch"
+      },
+      {
+        "type": "paragraph",
+        "text": "A workflow is not finished when the happy path works. Decide what happens when a service is unavailable, a field is missing, a duplicate arrives, or an AI output fails validation. Keep a useful log. Name the person who owns exceptions. Make retries safe so the same event does not create two records or send two messages. Give the owner a manual way to complete or reverse the action."
+      },
+      {
+        "type": "paragraph",
+        "text": "Then test with ordinary cases, edge cases, and deliberately bad inputs. A polished demo with perfect sample data tells you very little. The useful test is whether the workflow behaves sensibly when a real customer misspells a name, skips a field, replies out of order, or changes their mind."
+      },
+      {
+        "type": "heading",
+        "text": "Measure relief, not activity"
+      },
+      {
+        "type": "paragraph",
+        "text": "After launch, measure the business result. Did the handoff complete more reliably? Did response time improve? How many cases needed correction? How long did those corrections take? A workflow that runs thousands of times is not successful if it creates a quiet pile of exceptions nobody checks."
+      },
+      {
+        "type": "paragraph",
+        "text": "Good [AI and automation work](/services/ai-automation) begins with the operating problem, not the model menu. Start with one repeated handoff. Define the rules, preserve human judgment, make failure visible, and expand only after the first piece is dependable."
+      },
+      {
+        "type": "quote",
+        "text": "Automate the repeatable part. Keep judgment where judgment is still the job.",
+        "cite": "Switch Case Studio"
+      },
+      {
+        "type": "paragraph",
+        "text": "The goal is not to remove every human touch. It is to stop spending human attention on work that a clear system can carry safely. That leaves more attention for the conversations, exceptions, and decisions that actually need it."
+      }
+    ]
+  },
+  {
     "slug": "how-to-track-website-conversions-small-business",
     "title": "How to Track Website Conversions for a Small Business",
     "excerpt": "A practical conversion tracking plan for forms, calls, bookings, and sales, without turning your website into a dashboard science project.",
