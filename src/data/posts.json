@@ -1,5 +1,128 @@
 [
   {
+    "slug": "how-to-choose-a-cms-small-business",
+    "title": "How to Choose a CMS for a Small Business Website",
+    "excerpt": "Choose a CMS by the work your team needs to do, not by the longest feature list. Here is a practical way to narrow the field.",
+    "kicker": "Web Development",
+    "category": "Web Development",
+    "author": "Moses Atia Poston",
+    "authorRole": "Founder",
+    "date": "2026-12-10",
+    "readingTime": "4 min read",
+    "coverImage": "/images/journal/how-to-choose-a-cms-small-business.webp",
+    "imageAlt": "An open black toolbox filled with specialized metal tools on a workshop table.",
+    "tags": [
+      "CMS",
+      "Website Planning",
+      "Small Business"
+    ],
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "A content management system is easy to treat like a design choice. It is not. It is an operating choice. The right CMS makes routine work boring: update a service, publish an article, replace a photo, add a product. The wrong one turns every small change into a ticket, a workaround, or a plugin hunt."
+      },
+      {
+        "type": "paragraph",
+        "text": "There is no universal winner. A five-page service site, a busy online store, and a publication with several editors need different things. Start with the work the website must support after launch. The platform should fit that work with the least unnecessary machinery."
+      },
+      {
+        "type": "heading",
+        "text": "Start with the publishing job"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before comparing platforms, write down what people will actually change. Be specific. \"We need to edit the website\" is vague. \"Our office manager updates staff profiles, our founder publishes two articles a month, and our developer maintains integrations\" is useful."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Who will publish, and how comfortable are they with website tools?",
+          "Which content changes weekly, monthly, or almost never?",
+          "Do pages share repeatable fields, such as team bios, locations, services, events, or products?",
+          "Does the site need approvals, scheduled publishing, revisions, or different user roles?",
+          "Does it handle payments, inventory, bookings, memberships, or private customer data?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "These answers define the CMS better than a feature comparison does. If one person updates three pages twice a year, a simple hosted editor may be enough. If several people manage structured content every week, the editing model deserves as much scrutiny as the front-end design."
+      },
+      {
+        "type": "heading",
+        "text": "Match the platform to the hard part"
+      },
+      {
+        "type": "paragraph",
+        "text": "For a content-led site, look at content structure, roles, revisions, and portability. [WordPress documents built-in publishing tools, user roles, revisions, custom content types, themes, and plugins](https://wordpress.org/about/features/). That flexibility is useful when a site has many kinds of content or needs room to evolve. It also means someone must make disciplined choices about hosting, updates, plugins, and maintenance. Flexibility is a capability, not a maintenance plan."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a store, commerce is usually the hard part. Products, variants, stock, payments, fulfillment, refunds, and customer communication are not side features. [Shopify's product documentation](https://help.shopify.com/en/manual/products) covers catalog fields, variants, collections, bulk editing, and sales channels, while its [inventory documentation](https://help.shopify.com/en/manual/inventory-and-locations) covers quantities, locations, transfers, and purchase orders. If those operations run the business, evaluate them before judging the theme gallery."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a small brochure site, the hard part may simply be keeping the editor understandable. A managed website builder can reduce technical upkeep by narrowing the choices. That trade can be sensible. Just confirm that the platform can create the page types you need, control titles and descriptions, manage redirects, produce accessible markup, and export enough content to make a future move realistic."
+      },
+      {
+        "type": "heading",
+        "text": "Do not buy flexibility you will not maintain"
+      },
+      {
+        "type": "paragraph",
+        "text": "A long feature list feels safe during sales. In practice, every extension, integration, and custom field adds another decision the business must own. More capability can mean more update paths, more permissions to review, and more ways for editors to create inconsistent pages. The goal is not the most powerful CMS. It is the smallest system that handles the real work without boxing the business in."
+      },
+      {
+        "type": "quote",
+        "text": "Choose the CMS for the Tuesday afternoon update, not the launch-day demo.",
+        "cite": "Switch Case Studio"
+      },
+      {
+        "type": "heading",
+        "text": "Test the boring tasks before you commit"
+      },
+      {
+        "type": "paragraph",
+        "text": "A polished demo can hide a clumsy daily workflow. Ask to perform ordinary tasks in a real editor. Use representative content, not placeholder text. The person who will maintain the site should be in the room."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Create a service page from the approved structure.",
+          "Replace an image and write useful alternative text.",
+          "Preview a draft on a phone before publishing.",
+          "Change a URL and add a redirect from the old one.",
+          "Give an editor access without giving them control of billing, plugins, or site settings.",
+          "Export the content and identify what the export leaves behind."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Watch for friction, but also watch for too much freedom. An editor that lets every user invent new colors, spacing, and page structures can quietly dismantle a design system. Good content management gives people control over content while keeping important design decisions consistent."
+      },
+      {
+        "type": "heading",
+        "text": "Plan the exit before the entry"
+      },
+      {
+        "type": "paragraph",
+        "text": "Platform lock-in is not binary. Every website carries some migration cost. You can still keep that cost legible. Confirm who controls the domain, where media files live, which data can be exported, how URLs are formed, and which features depend on proprietary apps or templates. Keep a list of integrations and renewal dates. If the relationship with a vendor ended tomorrow, you should know what you could take with you."
+      },
+      {
+        "type": "heading",
+        "text": "Our practical rule"
+      },
+      {
+        "type": "paragraph",
+        "text": "We choose the content model before the interface. What is a service? What belongs to a team profile? Which fields repeat? Who can change them? Once those decisions are clear, the platform comparison gets much shorter. Our [Unhurried project](/projects/unhurried) is one example: the editing experience uses WordPress blocks and reusable patterns so the visual system can stay coherent while the owner changes real content."
+      },
+      {
+        "type": "paragraph",
+        "text": "If you are planning a rebuild, our [Web Development & Mobile Apps service](/services/web-development-mobile-apps) includes the architecture work that should happen before a CMS is installed. A good build does not begin with \"Which platform is popular?\" It begins with \"What must this business be able to do next week, next year, and without calling a developer every time?\""
+      }
+    ]
+  },
+  {
     "slug": "what-to-automate-first-small-business",
     "title": "Small Business Automation: Start Here",
     "excerpt": "A practical way to choose your first automation, score the risk, and keep human judgment where it still belongs.",
