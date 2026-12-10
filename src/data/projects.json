@@ -153,7 +153,7 @@
     "kicker": "In depth on",
     "ctaLabel": "Get it in the Shop",
     "ctaUrl": "/shop",
-    "links": [{ "label": "Visit unhurried.skin", "url": "https://unhurried.skin/" }, { "label": "Free demo", "url": "https://wp.unhurried.skin/" }, { "label": "Pro demo", "url": "https://pro.unhurried.skin/" }],
+    "links": [{ "label": "Visit unhurried.skin", "url": "https://unhurried.skin/" }, { "label": "Free live demo", "url": "https://wp.unhurried.skin/" }, { "label": "Pro live demo", "url": "https://pro.unhurried.skin/" }, { "label": "View on WordPress.org", "url": "https://wordpress.org/themes/unhurried/" }],
     "repos": [{ "label": "Free theme", "url": "https://github.com/switchcasestudio/unhurried" }]
   },
   {

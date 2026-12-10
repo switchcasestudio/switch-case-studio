@@ -234,3 +234,8 @@ Moved out of CLAUDE.md on 2026-10-20 (150k-char limit). CLAUDE.md keeps a one-li
 **Baseline:** 71 HTML, 69 Markdown since 2026-11-28 (the guide gone too); `tests/static-pages.test.mjs` expects at least one static page (the thank-you page).
 **Check after the deploy:** `curl -sI` on `/unhurried/`, `/unhurried`, `/unhurried/guide/`, `/unhurried-pro/`, `/unhurried-pro/guide/` shows 301 and the right `location`; `/unhurried-pro/thanks/` and `/unhurried-pro/update.json` answer 200; `/unhurried-pro/download` answers 400 with no reference.
 
+
+## A case study's head is the back link, the title block, a hashtag list and its live links (owner, 2026-12-09)
+**What happened:** the owner marked up `/projects/unhurried`: the top bar's "Service: Web Development & Mobile Apps" link, the pill-shaped service tags, and the "Next: My Challah Dealer" button in the hero all read as clutter; the demo buttons said "Free demo" / "Pro demo" (owner: "we are missing the live") and the theme had no WordPress.org link.
+**Rule:** the top bar holds only "All case studies". `services` render as a plain hashtag list (`#Label`, no border, no caps, `__tags` / `__tag` in `projectPage.scss`); no "+N more" toggle. The hero's action row is the project's links and code, left-aligned; the next case study lives only in the closing band. The service link (SEO fix 7, `servicePages`) moved to the closing band under the call, it did not vanish (house rule: a head link moves down the page). A demo button says "live demo"; a theme listed on WordPress.org links its listing in `links`.
+**Check:** the built case study has no `Next: ` in the hero, one `project-page__services` block after `project-page__close-actions`, and `.project-page__tag` has a 0px border.

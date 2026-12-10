@@ -9,7 +9,6 @@ import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import {
   faArrowUpRightFromSquare,
   faArrowLeft,
-  faArrowRight,
 } from '@fortawesome/free-solid-svg-icons';
 import { faGithub } from '@fortawesome/free-brands-svg-icons';
 
@@ -94,7 +93,6 @@ const ScrollFrame = ({ hint, label, onZoom, children }) => {
   );
 };
 
-const TAGS_SHOWN = 4;
 
 const CaseStudyPage = () => {
   const { slug } = useParams();
@@ -104,20 +102,10 @@ const CaseStudyPage = () => {
   // null = closed. Holds the src of the image being zoomed (any media tile).
   const [zoomSrc, setZoomSrc] = useState(null);
 
-  // Phones show the first TAGS_SHOWN service tags and a "+N more" button
-  // (design test, 2026-11-05: nine pills pushed the buttons off the screen).
-  const [tagsOpen, setTagsOpen] = useState(false);
-  useEffect(() => setTagsOpen(false), [slug]);
-
-  // Find project + compute neighbor for "View next →"
-  const { project, nextProject } = useMemo(() => {
-    const idx = projectsData.findIndex((p) => p.slug === slug);
-    if (idx === -1) return { project: null, nextProject: null };
-    return {
-      project: projectsData[idx],
-      nextProject: projectsData[(idx + 1) % projectsData.length],
-    };
-  }, [slug]);
+  const project = useMemo(
+    () => projectsData.find((p) => p.slug === slug) || null,
+    [slug]
+  );
 
   const publicLongWeb = project?.longWeb ? project.longWeb : null;
   // A 700px-wide sibling (`long-700.webp`) for phones (SEO audit fix 12): the
@@ -436,25 +424,6 @@ const CaseStudyPage = () => {
             <FontAwesomeIcon icon={faArrowLeft} aria-hidden="true" />
             <span>All case studies</span>
           </Link>
-          {servicePageLinks.length > 0 && (
-            <p className="project-page__services">
-              <span className="project-page__services-label">
-                {servicePageLinks.length > 1 ? 'Services' : 'Service'}
-              </span>
-              {servicePageLinks.map((s) => (
-                <Link
-                  key={s.slug}
-                  // The service's own page (its pricing page until it has
-                  // one): the label says "Services", so it no longer lands
-                  // on a price board.
-                  to={servicePath(s.slug)}
-                  className="project-page__service-link"
-                >
-                  {s.title}
-                </Link>
-              ))}
-            </p>
-          )}
         </nav>
 
         {/* ── Hero ── */}
@@ -488,38 +457,20 @@ const CaseStudyPage = () => {
             </p>
           )}
 
+          {/* A hashtag list, not pills (owner, 2026-12-09). */}
           {services.length > 0 && (
-            <ul
-              className="project-page__tags"
-              aria-label="Services delivered"
-              data-open={tagsOpen || undefined}
-            >
-              {services.map((s, i) => (
-                <li
-                  key={s.label}
-                  className={`project-page__tag${i >= TAGS_SHOWN ? ' project-page__tag--extra' : ''}`}
-                >
-                  {s.label.replace(/^#/, '')}
+            <ul className="project-page__tags" aria-label="Services delivered">
+              {services.map((s) => (
+                <li key={s.label} className="project-page__tag">
+                  #{s.label.replace(/^#/, '')}
                 </li>
               ))}
-              {services.length > TAGS_SHOWN && !tagsOpen && (
-                <li className="project-page__tag-more-item">
-                  <button
-                    type="button"
-                    className="project-page__tag project-page__tag--more"
-                    onClick={() => setTagsOpen(true)}
-                  >
-                    +{services.length - TAGS_SHOWN} more
-                  </button>
-                </li>
-              )}
             </ul>
           )}
 
           {(ctaUrl ||
             repos.length > 0 ||
-            links.length > 0 ||
-            (nextProject && nextProject.slug !== slug)) && (
+            links.length > 0) && (
             <div className="project-page__hero-actions">
               {ctaUrl && (
                 <MagneticButton>
@@ -573,16 +524,6 @@ const CaseStudyPage = () => {
                     : `Code: ${repo.label}`}
                 </a>
               ))}
-
-              {nextProject && nextProject.slug !== slug && (
-                <Link
-                  to={`/projects/${nextProject.slug}`}
-                  className="project-page__cta-button project-page__cta-button--secondary"
-                >
-                  Next: {nextProject.title}{' '}
-                  <FontAwesomeIcon icon={faArrowRight} aria-hidden="true" />
-                </Link>
-              )}
             </div>
           )}
         </header>
@@ -900,6 +841,24 @@ const CaseStudyPage = () => {
               </Link>
             )}
           </div>
+          {/* The service this work was sold under (SEO fix 7). It left the
+              top bar (owner, 2026-12-09) and closes the page instead. */}
+          {servicePageLinks.length > 0 && (
+            <p className="project-page__services">
+              <span className="project-page__services-label">
+                {servicePageLinks.length > 1 ? 'Services' : 'Service'}
+              </span>
+              {servicePageLinks.map((s) => (
+                <Link
+                  key={s.slug}
+                  to={servicePath(s.slug)}
+                  className="project-page__service-link"
+                >
+                  {s.title}
+                </Link>
+              ))}
+            </p>
+          )}
         </section>
 
         {/* ── Lightbox (any zoomable tile) ── */}
