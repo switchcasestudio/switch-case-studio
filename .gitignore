@@ -68,3 +68,6 @@ ADS/
 
 # Written by the Netlify CLI when it bundles edge functions locally
 deno.lock
+
+# Studio sample orders (paper, stickers, signage, Cricut...) — planning notes, not site code
+studio-samples/
