@@ -142,6 +142,7 @@ function ServiceItem({ service, index, delay = 0 }) {
       <Link
         to={servicePath(service.slug)}
         className="services__link cursor-black"
+        data-cursor="Open"
         aria-label={service.title}
         onMouseEnter={handleMouseEnter}
       >

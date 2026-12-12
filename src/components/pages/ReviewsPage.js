@@ -176,7 +176,7 @@ const ReviewsPage = () => {
                   {(shot || metric) && (
                     <div className="rv__proof">
                       {shot && (
-                        <Link to={`/projects/${project.slug}`} className="rv__shot" aria-label={`${project.title} case study`}>
+                        <Link to={`/projects/${project.slug}`} className="rv__shot" data-cursor="View" aria-label={`${project.title} case study`}>
                           <img
                             src={small(shot)}
                             srcSet={`${small(shot)} 600w, ${shot} 1200w`}

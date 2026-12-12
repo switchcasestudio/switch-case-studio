@@ -191,6 +191,7 @@ const JournalReader = ({ post, isIndex = false }) => {
                 <Link
                   to={`/blog/${p.slug}`}
                   className={`journal__item${active ? ' is-active' : ''}`}
+                  data-cursor="Read"
                   aria-current={active ? 'page' : undefined}
                 >
                   <span className="journal__item-title" title={p.title}>
@@ -344,7 +345,7 @@ const JournalReader = ({ post, isIndex = false }) => {
               more on it; the call comes third (UX audit, 2026-11-10: the end
               was a sales call and a post picked by date). */}
           {service && (
-            <Link to={servicePath(service.slug)} className="journal__next journal__next--service">
+            <Link to={servicePath(service.slug)} className="journal__next journal__next--service" data-cursor="Open">
               <span className="journal__next-label">The service behind this article</span>
               <span className="journal__next-title">{service.title} &rarr;</span>
             </Link>
@@ -364,7 +365,7 @@ const JournalReader = ({ post, isIndex = false }) => {
           <p className="journal__cta-line">Like how we think? Let's build something together.</p>
           <BookCallCta className="journal__cta" />
           {nextPost && nextPost.slug !== post.slug && (
-            <Link to={`/blog/${nextPost.slug}`} className="journal__next">
+            <Link to={`/blog/${nextPost.slug}`} className="journal__next" data-cursor="Read">
               <span className="journal__next-label">Next article</span>
               <span className="journal__next-title">{nextPost.title} &rarr;</span>
             </Link>

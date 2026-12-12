@@ -170,7 +170,6 @@ function HoverCard() {
   return (
     <div
       className={`bw-grid__demo bw-grid__demo--hover${on ? ' is-on' : ''}`}
-      data-cursor-color="#ff834a"
       onPointerDown={(e) => {
         if (e.pointerType === 'mouse') return;
         place(e);
@@ -210,7 +209,7 @@ function DragCard() {
   }, []);
   return (
     <div ref={boxRef} className="bw-grid__demo bw-grid__demo--drag">
-      <div ref={stickerRef} className="bw-grid__sticker" data-cursor-color="#dab8ff">
+      <div ref={stickerRef} className="bw-grid__sticker" data-cursor="Drag">
         <Sticker />
       </div>
     </div>

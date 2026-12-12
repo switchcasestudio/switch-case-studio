@@ -74,7 +74,7 @@ export default function ClientRow({ id, title, items, more = 'All case studies' 
         <ul className="bw-row__list">
           {items.map((p) => (
             <li key={p.slug} className="bw-row__cell">
-              <Link to={`/projects/${p.slug}`} className="bw-row__card" aria-label={`${p.title} case study`}>
+              <Link to={`/projects/${p.slug}`} className="bw-row__card" data-cursor="View" aria-label={`${p.title} case study`}>
                 <span className="bw-row__pill">{p.title}</span>
                 <span className={`bw-row__tile${p.logo ? ' bw-row__tile--logo' : ''}`}>
                   {p.logo ? (

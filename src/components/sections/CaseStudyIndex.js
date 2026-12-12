@@ -159,6 +159,7 @@ const CaseStudyIndex = () => {
               key={p.slug}
               to={`/projects/${p.slug}`}
               className={`csi__entry${p.slug === active ? ' is-active' : ''}`}
+              data-cursor="View"
               onMouseEnter={() => setActive(p.slug)}
               onFocus={() => setActive(p.slug)}
             >

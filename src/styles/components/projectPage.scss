@@ -6,7 +6,10 @@
 // No CSS opacity/transform here — single source of truth.
 
 $pp-max: 1200px;
-$pp-gap: 1rem;
+$pp-tile-gap: 0.5rem; // between media tiles in the right half
+$pp-split: 1024px; // the page splits in two from here up
+$pp-top: 78px; // the sticky header's height on 1024px and up
+$pp-pad: clamp(1.25rem, 3vw, 1.5rem); // side padding in one column
 $pp-radius: 16px;
 $pp-border: 1px solid rgba(255, 255, 255, 0.12);
 $pp-tile-bg: rgba(255, 255, 255, 0.02);
@@ -235,19 +238,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
     border-radius: $pp-radius;
     background: $pp-tile-bg;
     overflow: hidden;
-
-    &--text {
-      padding: 1.75rem;
-
-      @media (max-width: 600px) {
-        padding: 1.25rem;
-      }
-
-      .project-page__section-label {
-        margin-bottom: 1.25rem;
-      }
-    }
-
     // Media tiles let the image fill edge-to-edge.
     &--media {
       display: block;
@@ -316,13 +306,7 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // narrow screens the frame scrolls sideways at a legible min-width rather
   // than scaling the labels down to unreadable.
   &__diagram {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 1rem 1.5rem 0;
-
-    @media (max-width: 960px) {
-      padding: 1rem 1.25rem 0;
-    }
+    min-width: 0;
   }
 
   &__diagram-frame {
@@ -407,13 +391,7 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // side-by-side must be read, not cropped), so the frame scrolls sideways
   // below a legible min-width instead of scaling the two panels down.
   &__compare {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 1rem 1.5rem 0;
-
-    @media (max-width: 960px) {
-      padding: 1rem 1.25rem 0;
-    }
+    min-width: 0;
   }
 
   &__compare-note {
@@ -463,13 +441,7 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // A client's report shown whole at its own ratio, the source of the
   // Results above it. Large enough to read at 760px; a tap zooms it.
   &__evidence {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 1rem 1.5rem 0;
-
-    @media (max-width: 960px) {
-      padding: 1rem 1.25rem 0;
-    }
+    min-width: 0;
   }
 
   &__evidence-item {
@@ -499,19 +471,13 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // and designed to read at column width, so no min-width scroll here (the
   // lightbox is the zoom). width/height attrs reserve the space: no CLS.
   &__kit {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 2.5rem 1.5rem 0;
-
-    @media (max-width: 960px) {
-      padding: 2rem 1.25rem 0;
-    }
+    min-width: 0;
   }
 
   &__kit-stack {
     display: flex;
     flex-direction: column;
-    gap: 0.75rem;
+    gap: $pp-tile-gap;
   }
 
   &__kit-board {
@@ -544,9 +510,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // A 9:16 reel beside its text on desktop, stacked on phones. Height is
   // capped by the viewport so the whole frame fits on one screen.
   &__motion {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 3rem 1.5rem 0;
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     gap: 2.5rem;
@@ -554,7 +517,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
 
     @media (max-width: 760px) {
       grid-template-columns: minmax(0, 1fr);
-      padding: 2.5rem 1.25rem 0;
     }
   }
 
@@ -566,28 +528,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
     color: $g7;
     max-width: 24ch;
   }
-
-  &__summary {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 1rem 1.5rem 2rem;
-    display: grid;
-    grid-template-columns: 1.5fr 1fr;
-    gap: $pp-gap;
-    align-items: start;
-
-    @media (max-width: 960px) {
-      grid-template-columns: 1fr;
-      padding: 1rem 1.25rem 2rem;
-    }
-  }
-
-  &__col {
-    display: grid;
-    gap: $pp-gap;
-    align-content: start;
-  }
-
   &__desc {
     font-size: 1rem;
     line-height: 1.7;
@@ -639,34 +579,24 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // ── Results sub-bento (metrics + small media tiles) ──
   &__results-grid {
     display: grid;
-    grid-template-columns: repeat(2, 1fr);
-    gap: $pp-gap;
-    grid-auto-rows: minmax(118px, auto);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 1.5rem;
 
     @media (max-width: 380px) {
-      grid-template-columns: 1fr;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
-
-  // A media tile fills its row: an aspect-ratio grid item is not stretched
-  // by default, so the 4:3 image ended short of the taller metric card
-  // beside it (Sha by about 65pt, iOS 27 simulator pass, 2026-10-26).
-  // Alone in a row it keeps its 4:3.
-  &__results-grid > &__tile--media {
-    align-self: stretch;
-  }
-
   // Content sits at the top, so the numbers of a row line up whatever the
   // length of their labels (centered, Sha's 100 and 97 sat 12pt apart).
   &__metric {
     display: flex;
     flex-direction: column;
     justify-content: flex-start;
-    padding: 1.5rem;
-    background: $pp-tile-bg;
+    padding: 0.875rem 0 1rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
 
-    // First metric leads — spans the full width of the results grid.
-    &--lead {
+    // An odd one out fills its row.
+    &:last-child:nth-child(odd) {
       grid-column: 1 / -1;
     }
   }
@@ -701,14 +631,31 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
 
   // ── Closing band: client line, the call, the next case study ──
   &__close {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 2.5rem 1.5rem 4rem;
+    margin-top: 4rem;
+    padding: 2.5rem $pp-pad 3rem;
     display: grid;
     gap: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
 
-    @media (max-width: 768px) {
-      padding: 2rem 1.25rem 3rem;
+    // The split's two halves again: the client's line left, the ask right.
+    @media (min-width: $pp-split) {
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: clamp(1.5rem, 3vw, 4rem);
+      align-items: start;
+      padding: 3rem $edge-pad 4rem;
+
+      > * {
+        grid-column: 2;
+      }
+
+      > .project-page__close-quote {
+        grid-column: 1;
+        grid-row: 1 / span 2;
+      }
+
+      &--solo > * {
+        grid-column: 1;
+      }
     }
   }
 
@@ -737,8 +684,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
     flex-wrap: wrap;
     align-items: center;
     gap: 1.25rem 2.5rem;
-    padding-top: 2rem;
-    border-top: 1px solid rgba(255, 255, 255, 0.12);
   }
 
   &__close-next {
@@ -770,18 +715,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
     font-weight: 600;
     transition: color 0.2s ease;
   }
-
-  // ── Result quote band ────────────────────────────────
-  &__result {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 1.5rem 1.5rem 2.5rem;
-
-    @media (max-width: 768px) {
-      padding: 1rem 1.25rem 2rem;
-    }
-  }
-
   &__result-text {
     font-family: $font-text;
     font-size: clamp(1.25rem, 2.2vw, 1.85rem);
@@ -798,13 +731,7 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   // The real, working site leads the page. Orange-accented + glowing so it
   // outranks the neutral metric/scope tiles. Hosts the frameless ScrollingShot.
   &__live {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 0.5rem 1.5rem 2.5rem;
-
-    @media (max-width: 768px) {
-      padding: 0.25rem 1.25rem 2rem;
-    }
+    min-width: 0;
   }
 
   &__live-tile {
@@ -854,28 +781,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
       animation: none;
     }
   }
-
-  // ── Media gallery (supporting shots: copy/offer, CTA/form) ───
-  &__gallery {
-    max-width: $pp-max;
-    margin: 0 auto;
-    padding: 0 1.5rem;
-    display: grid;
-    gap: $pp-gap;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-
-    @media (max-width: 768px) {
-      padding: 0 1.25rem;
-      grid-template-columns: 1fr;
-    }
-
-    // A lone supporting shot stays contained + centered rather than huge.
-    &[data-count='1'] {
-      grid-template-columns: minmax(0, 680px);
-      justify-content: center;
-    }
-  }
-
   // ── CTA footer bar ───────────────────────────────────
   // ── CTA buttons (live in the hero via __hero-actions) ──
   &__cta-button {
@@ -951,6 +856,351 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
       }
     }
   }
+
+  // ── Split layout (owner's reference, 2026-12-11) ─────
+  // From $pp-split up the page is two halves: the project's facts hold still
+  // on the left (sticky under the header) while the media scrolls on the
+  // right. Under it the two wrappers are `display: contents` and the four
+  // blocks run in one column, ordered head, live site, text, media, so a
+  // phone still gets the working site right under the title.
+  &__split {
+    display: flex;
+    flex-direction: column;
+
+    @media (min-width: $pp-split) {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+      column-gap: clamp(1.5rem, 3vw, 4rem);
+      align-items: start;
+      padding-inline: $edge-pad;
+    }
+  }
+
+  &__panel,
+  &__media {
+    display: contents;
+  }
+
+  &__head {
+    order: 1;
+  }
+
+  &__live {
+    order: 2;
+    padding: 0.25rem $pp-pad 2rem;
+  }
+
+  &__info {
+    order: 3;
+    display: grid;
+    gap: 2.5rem;
+    padding: 0.5rem $pp-pad 3rem;
+  }
+
+  &__stack {
+    order: 4;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    padding: 0 $pp-pad;
+    min-width: 0;
+  }
+
+  // One column: no tabs, every pane shows under its own heading.
+  &__tabs,
+  &__count {
+    display: none;
+  }
+
+  // First screen: a rise by keyframe from first paint, translate only (an
+  // opacity fade on first-screen text holds the largest paint back).
+  &__head,
+  &__info,
+  &__live-tile {
+    animation: pp-rise 0.7s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+
+    @media (prefers-reduced-motion: reduce) {
+      animation: none;
+    }
+  }
+
+  &__info {
+    animation-delay: 0.08s;
+  }
+
+  // ── Stills: the hero whole, the supporting shots two to a row ──
+  &__shots {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: $pp-tile-gap;
+
+    @media (max-width: 600px) {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+
+  // The hero shot is 1150 × 1000 on every project: the tile takes that
+  // ratio, so `cover` crops nothing and the box is reserved before it loads.
+  &__tile--whole {
+    grid-column: 1 / -1;
+    aspect-ratio: 1150 / 1000;
+  }
+
+  // A supporting shot alone on its row fills the row.
+  &__tile--wide {
+    grid-column: 1 / -1;
+    aspect-ratio: 16 / 10;
+  }
+
+  @media (min-width: $pp-split) {
+    &__panel {
+      display: flex;
+      flex-direction: column;
+      position: sticky;
+      top: $pp-top;
+      height: calc(100vh - #{$pp-top});
+      height: calc(100svh - #{$pp-top});
+      // 10px of room on each side: on a short screen this box scrolls, so
+      // it clips, and a focus ring stands 6px off its control and is 2px wide.
+      padding: 1.25rem 10px 1.5rem;
+      margin-inline: -10px;
+    }
+
+    // The head never moves. The open pane takes the height that is left and
+    // scrolls inside it when its text is longer (Scope on a 900px screen).
+    &__head {
+      flex: 0 0 auto;
+    }
+
+    &__media {
+      display: flex;
+      flex-direction: column;
+      gap: 3rem;
+      min-width: 0;
+      padding-top: 1.25rem;
+    }
+
+    &__head,
+    &__live,
+    &__info,
+    &__stack {
+      order: 0;
+      padding: 0;
+    }
+
+    &__topbar,
+    &__hero {
+      max-width: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    &__hero {
+      margin-top: 1.25rem;
+    }
+
+    // Half a screen wide: the title steps down so two-word names hold a line.
+    &__title {
+      font-size: clamp(2rem, 3.5vw, 5.5rem);
+      margin-bottom: 1rem;
+    }
+
+    &__lede {
+      font-size: clamp(1rem, 1.25vw, 1.25rem);
+      margin-bottom: 1.25rem;
+    }
+
+    &__lead-figure {
+      margin: -0.25rem 0 1.25rem;
+    }
+
+    &__tags {
+      max-width: 44rem;
+      gap: 0.15rem 1.1rem;
+    }
+
+    &__tag {
+      font-size: 0.875rem;
+    }
+
+    &__hero-actions {
+      margin-top: 1.25rem;
+    }
+
+    &__info {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto;
+      gap: 0; // the one-column gap between panes; here one pane shows
+      min-height: 0;
+      max-width: 44rem;
+      margin-top: 1.5rem;
+    }
+
+    &__tabs {
+      display: flex;
+      flex-wrap: wrap;
+      flex: 0 0 auto;
+      gap: 0 1.75rem;
+      margin-bottom: 1rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    &__pane {
+      display: none;
+
+      &.is-active {
+        display: block;
+        flex: 1 1 auto;
+        min-height: 0;
+        overflow-y: auto;
+        // 10px all round, taken back by the margin: the focus ring is drawn
+        // inside this box and stands 6px off the text.
+        padding: 10px 0.75rem 10px 10px;
+        margin: -10px 0 -10px -10px;
+        scrollbar-width: thin;
+        scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
+        animation: pp-pane 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
+
+        // Drawn inside: the pane clips.
+        &:focus-visible {
+          outline: 2px solid $g6;
+          outline-offset: -2px;
+          border-radius: 4px;
+        }
+
+        @media (prefers-reduced-motion: reduce) {
+          animation: none;
+        }
+      }
+    }
+
+    // The tab is the pane's visible label; the heading stays for the outline.
+    &__pane-label {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      margin: -1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+      white-space: nowrap;
+    }
+
+    &__count {
+      display: block;
+      margin: 0;
+      font-family: $font-text;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      font-variant-numeric: tabular-nums;
+      color: rgba(255, 255, 255, 0.5);
+    }
+
+    &__count-now {
+      color: $g6;
+    }
+
+    &__live-tile {
+      height: clamp(380px, 36vw, calc(100svh - #{$pp-top} - 3rem));
+
+      // A recorded scroll is 2:1, and `cover` cut its sides off in a taller
+      // tile: the tile takes the video's ratio plus the 34px window bar
+      // (the shot inside is absolute, so the ratio holds in WebKit too).
+      &--video {
+        box-sizing: content-box;
+        height: auto;
+        aspect-ratio: 2 / 1;
+        padding-top: 34px;
+      }
+    }
+
+    &__metric-value {
+      font-size: clamp(1.6rem, 2.3vw, 2.25rem);
+    }
+
+    // A screen too short for the head plus a readable pane: the whole panel
+    // scrolls instead (the journal's side column does the same).
+    @media (max-height: 779px) {
+      &__panel {
+        overflow-y: auto;
+        scrollbar-width: none;
+
+        &::-webkit-scrollbar {
+          display: none;
+        }
+      }
+
+      &__info {
+        flex: 0 0 auto;
+      }
+
+      &__pane.is-active {
+        overflow: visible;
+      }
+    }
+
+    // The column is the frame: a comparison or a diagram fits it and a click
+    // opens it full size (no sideways scroll inside half a screen).
+    &__compare-img,
+    &__diagram-img {
+      min-width: 0;
+    }
+
+    &__motion {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1.5rem;
+    }
+
+    &__result-text {
+      font-size: clamp(1.1rem, 1.5vw, 1.4rem);
+    }
+  }
+
+  &__tab {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding: 0;
+    border: 0;
+    background: none;
+    font-family: $font-text;
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.55);
+    cursor: pointer;
+    transition: color 0.2s ease;
+
+    &::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -1px;
+      height: 2px;
+      background: $g6;
+      transform: scaleX(0);
+      transform-origin: 0 50%;
+      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    &:hover,
+    &:focus-visible,
+    &.is-active {
+      color: $white-color;
+    }
+
+    &.is-active::after {
+      transform: scaleX(1);
+    }
+
+    &:focus-visible {
+      outline: 2px solid $g6;
+      outline-offset: $ring-gap;
+      border-radius: 2px;
+    }
+  }
 }
 
 // Pulsing ring on the LIVE badge dot — signals a real, breathing site.
@@ -963,5 +1213,17 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
   }
   100% {
     box-shadow: 0 0 0 0 rgba($g6, 0);
+  }
+}
+
+@keyframes pp-rise {
+  from {
+    transform: translateY(18px);
+  }
+}
+
+@keyframes pp-pane {
+  from {
+    transform: translateY(8px);
   }
 }

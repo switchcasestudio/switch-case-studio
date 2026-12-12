@@ -378,6 +378,7 @@ const Polaroids = ({ children }) => {
         <div
           key={p.name}
           className="polaroid"
+          data-cursor="Drag"
           aria-hidden="true"
           style={{
             left: p.left,

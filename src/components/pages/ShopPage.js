@@ -14,20 +14,20 @@ import '../../styles/components/shop.scss';
 const ItemLink = ({ item }) => {
   if (item.external) {
     return (
-      <a className="shop-card__cta" href={item.url} target="_blank" rel="noopener noreferrer">
+      <a className="shop-card__cta" data-cursor="View" href={item.url} target="_blank" rel="noopener noreferrer">
         {item.cta}
       </a>
     );
   }
   if (item.static) {
     return (
-      <a className="shop-card__cta" href={item.url}>
+      <a className="shop-card__cta" data-cursor="View" href={item.url}>
         {item.cta}
       </a>
     );
   }
   return (
-    <Link className="shop-card__cta" to={item.url}>
+    <Link className="shop-card__cta" data-cursor="View" to={item.url}>
       {item.cta}
     </Link>
   );
@@ -94,7 +94,7 @@ const ShopPage = () => (
                     {/* The theme running on a real site, so a buyer sees what
                         they get before the button (owner, 2026-11-27). */}
                     {item.demo && (
-                      <a className="shop-card__demo" href={item.demo.url} target="_blank" rel="noopener noreferrer">
+                      <a className="shop-card__demo" data-cursor="Visit" href={item.demo.url} target="_blank" rel="noopener noreferrer">
                         {item.demo.label}
                       </a>
                     )}

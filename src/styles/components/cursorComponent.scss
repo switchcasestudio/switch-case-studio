@@ -10,13 +10,16 @@ body.has-custom-cursor * {
   cursor: none !important;
 }
 
-/* default: solid circle in difference mode (owner, 2026-09-10: the circle
-   reads better than the old square; JS resets to 50% after every wrap).
+/* One look everywhere (owner, 2026-12-11: "make it consistent. I love the
+   bolder cursor"): at rest a white circle in difference mode; over anything
+   that can be clicked, solid lavender with dark words in it. With a
+   data-cursor word that is a disc; without one it is a highlight the size
+   of the element, and the element's own text is the dark words.
    GEOMETRY (width/height/transform) IS OWNED BY JS — CursorComponent drives
-   position and size with GSAP quickTo, including the element-wrap morph and
-   the VE-12 press tighten. Do not add width/height rules or transitions here:
-   a CSS transition re-animates every per-frame GSAP write and the morph
-   turns to mush (same conflict class as the transform-owner rule). */
+   position and size with GSAP. Do not add width/height rules or transitions
+   here: a CSS transition re-animates every per-frame GSAP write and the
+   size change turns to mush (same conflict class as the transform-owner
+   rule). */
 #cursor-dot {
   width: 25px;
   height: 25px;
@@ -29,30 +32,76 @@ body.has-custom-cursor * {
   pointer-events: none;
   z-index: 2147483647;
   mix-blend-mode: difference;
-  border: 2px solid transparent;
   transition:
-    background-color 0.25s ease,
-    border-color 0.25s ease,
+    background-color 0.2s ease,
     opacity 0.2s ease;
   will-change: transform, width, height;
 }
 
-/* VE-12: invisible until the first real mousemove — no white square
+/* VE-12: invisible until the first real mousemove — no white circle
    parked at 0,0 on load (the old P2 capture artifact). */
 #cursor-dot.is-parked {
   opacity: 0;
 }
 
-/* hover: the cursor becomes the hovered element's border — a hollow
-   outline wrapped around it (geometry from JS; here only the paint). */
+/* hover: a lavender highlight over a link or a control. It is drawn ABOVE
+   the element, so it is blended, not painted: on a dark surface difference
+   leaves lavender where the page is black and turns light text dark; on a
+   light surface (is-on-light, set from the element's own background)
+   multiply tints the surface lavender and leaves dark text dark. Either
+   way it reads like the word disc: dark words on lavender. */
 #cursor-dot.is-hovering {
-  mix-blend-mode: normal;
-  background-color: transparent;
-  border: 2px solid var(--cursor-color, $orange-color);
+  background-color: $g6;
 }
 
-/* Hide while the testimonial carousel is hovered — the "Next" pill cursor
-   takes over inside that zone. Toggled from Testimonials.js. */
-body.is-carousel-hover #cursor-dot {
+#cursor-dot.is-hovering.is-on-light {
+  mix-blend-mode: multiply;
+}
+
+/* label: an element with data-cursor="Zoom" turns the circle into a
+   lavender disc with that word in it. No blending, so the word reads. */
+#cursor-dot.is-labeled {
+  mix-blend-mode: normal;
+  background-color: $g6;
+}
+
+.cursor-dot__label {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  font-family: $font-text;
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: #000;
   opacity: 0;
+  transform: translate(-50%, 40%);
+  transition:
+    opacity 0.12s ease,
+    transform 0.12s ease;
+}
+
+/* The word rises into the disc a beat after the disc starts to grow. */
+#cursor-dot.is-labeled .cursor-dot__label {
+  opacity: 1;
+  transform: translate(-50%, -50%);
+  transition:
+    opacity 0.2s ease 0.08s,
+    transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1) 0.08s;
+}
+
+/* away: the pointer left the window or is inside an iframe. */
+#cursor-dot.is-away {
+  opacity: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor-dot__label,
+  #cursor-dot.is-labeled .cursor-dot__label {
+    transform: translate(-50%, -50%);
+    transition: opacity 0.15s ease;
+  }
 }

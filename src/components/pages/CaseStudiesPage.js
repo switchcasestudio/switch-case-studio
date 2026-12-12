@@ -97,6 +97,7 @@ const CaseStudiesPage = () => {
                       key={p.slug}
                       to={`/projects/${p.slug}`}
                       className={`pt__card${role(i, g.projects.length)}`}
+                      data-cursor="View"
                       /* The card's visible text runs together for a screen
                          reader (meta, title, blurb, figure with no spaces),
                          so the link's name is spelled out. */

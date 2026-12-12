@@ -53,6 +53,7 @@ function FaqItem({ question, answer }) {
         type="button"
         onClick={() => setIsOpen((prev) => !prev)}
         className="faq__button"
+        data-cursor={isOpen ? "Close" : "Open"}
         aria-expanded={isOpen}
       >
         <span className="faq__question">{question}</span>

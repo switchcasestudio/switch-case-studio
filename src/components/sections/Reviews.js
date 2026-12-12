@@ -1,12 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react';
 import { Link } from 'react-router-dom';
-import {
-  motion,
-  AnimatePresence,
-  useMotionValue,
-  useSpring,
-  useReducedMotion,
-} from 'motion/react';
+import { motion, AnimatePresence, useReducedMotion } from 'motion/react';
 
 import gsap from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
@@ -27,7 +21,6 @@ gsap.registerPlugin(ScrollTrigger);
 import '../../styles/components/testimonials.scss';
 
 const AUTO_ADVANCE_MS = 10000;
-const CURSOR_HIDE_CLASS = 'is-carousel-hover';
 
 const Reviews = () => {
   const [current, setCurrent] = useState(0);
@@ -41,33 +34,16 @@ const Reviews = () => {
   const total = testimonialsData.length;
   const prefersReducedMotion = useReducedMotion();
 
-  /* ── Cursor follow (spring-smoothed) ── */
-  const mouseX = useMotionValue(0);
-  const mouseY = useMotionValue(0);
-
-  const springConfig = { damping: 20, stiffness: 300, mass: 0.5 };
-  const cursorX = useSpring(mouseX, springConfig);
-  const cursorY = useSpring(mouseY, springConfig);
-
-  /* Which half the pointer is over decides the pill label AND the click:
-     left half = previous, right half = next. */
+  /* Which half the pointer is over decides the word on the cursor AND the
+     click: left half = previous, right half = next. The word is the site
+     cursor's own disc (`data-cursor`); this carousel drew a pill of its own
+     until 2026-12-11 (owner: one cursor behavior across the whole site). */
   const [side, setSide] = useState('next');
 
-  const trackPointer = (e, jump = false) => {
+  const trackPointer = (e) => {
     if (!containerRef.current) return;
     const rect = containerRef.current.getBoundingClientRect();
-    const x = e.clientX - rect.left;
-    const y = e.clientY - rect.top;
-    mouseX.set(x);
-    mouseY.set(y);
-    // On entry, snap the springs to the pointer: without this the pill
-    // springs in from wherever it last was (0,0 on first hover) while the
-    // global cursor has already faded out, which read as a blink.
-    if (jump) {
-      cursorX.jump(x);
-      cursorY.jump(y);
-    }
-    setSide(x < rect.width / 2 ? 'prev' : 'next');
+    setSide(e.clientX - rect.left < rect.width / 2 ? 'prev' : 'next');
   };
 
   const handleMouseMove = (e) => trackPointer(e);
@@ -155,25 +131,13 @@ const Reviews = () => {
     return () => ctx.revert();
   }, [prefersReducedMotion]);
 
-  /* ── Hide global cursor while hovering the carousel ── */
+  /* ── Hover holds the autoplay ── */
   const handleMouseEnter = (e) => {
-    trackPointer(e, true);
+    trackPointer(e);
     setIsHovering(true);
-    document.body.classList.add(CURSOR_HIDE_CLASS);
   };
 
-  const handleMouseLeave = () => {
-    setIsHovering(false);
-    document.body.classList.remove(CURSOR_HIDE_CLASS);
-  };
-
-  // Belt-and-suspenders: ensure the class never sticks if the component
-  // unmounts mid-hover (route change, etc.)
-  useEffect(() => {
-    return () => {
-      document.body.classList.remove(CURSOR_HIDE_CLASS);
-    };
-  }, []);
+  const handleMouseLeave = () => setIsHovering(false);
 
   const item = testimonialsData[current];
 
@@ -187,6 +151,7 @@ const Reviews = () => {
         <div
           ref={containerRef}
           className="testimonial-carousel"
+          data-cursor={side === 'prev' ? 'Prev' : 'Next'}
           onClick={side === 'prev' ? prev : next}
           onMouseEnter={handleMouseEnter}
           onMouseLeave={handleMouseLeave}
@@ -213,28 +178,6 @@ const Reviews = () => {
             if (e.key === 'ArrowLeft') prev();
           }}
         >
-          {/* Floating Prev/Next cursor. Always mounted (no remount flash);
-              visibility is animated, position is snapped on entry. */}
-          <motion.div
-            className="next-pill"
-            aria-hidden="true"
-            initial={false}
-            animate={
-              isHovering
-                ? { opacity: 1, scale: 1 }
-                : { opacity: 0, scale: 0.6 }
-            }
-            transition={{ duration: 0.18, ease: 'easeOut' }}
-            style={{
-              translateX: cursorX,
-              translateY: cursorY,
-            }}
-          >
-            <span className="next-pill-label">
-              {side === 'prev' ? 'Previous' : 'Next'}
-            </span>
-          </motion.div>
-
           <div className="testimonial-row">
             {/* Image column */}
             <div className="testimonial-image-col">

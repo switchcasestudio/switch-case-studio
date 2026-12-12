@@ -79,7 +79,7 @@ function PricingCard({ service, description, price, priced, index, count }) {
   const explore = !priced && SERVICE_PAGES.includes(service.slug);
   return (
     <li ref={itemRef} className={`svi-card${shape(index, count)}`} style={{ '--i': index }}>
-      <Link to={to} className="svi-card__link">
+      <Link to={to} className="svi-card__link" data-cursor="Open">
         <span className="svi-card__meta">
           <span className="svi-card__kicker">{service.kicker}</span>
           {/* A narrow text column has room for the verb only (the CSS hides

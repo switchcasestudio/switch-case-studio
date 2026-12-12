@@ -42,8 +42,8 @@
 
   // --------------------------------------------------------------------
   // CAROUSEL: image left, quote right. Click anywhere to advance.
-  // Hides global cursor on hover via body.is-carousel-hover (rule lives
-  // in cursorComponent.scss). The "Next" pill takes over visually.
+  // The site cursor shows "Prev" or "Next" over it (data-cursor on the
+  // carousel, set from the half the pointer is in).
   // --------------------------------------------------------------------
   .testimonial-carousel {
     position: relative;
@@ -58,40 +58,8 @@
     }
 
     // Touch / coarse pointer: restore default pointer behavior
-    // (the "Next" pill is hidden via its own JS hover state)
     @media (hover: none), (pointer: coarse) {
       cursor: pointer;
-    }
-  }
-
-  // The floating "Next" cursor pill. Motion owns translateX/translateY.
-  // CSS only handles base styling and positioning anchor.
-  .next-pill {
-    position: absolute;
-    top: -20px;
-    left: -40px;
-    z-index: 50;
-    pointer-events: none;
-
-    .next-pill-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.5rem 1.25rem;
-      background-color: $white-color;
-      color: $black-color;
-      border-radius: 999px;
-      font-family: $font-text;
-      font-size: 0.875rem;
-      font-weight: 500;
-      letter-spacing: 0.02em;
-      white-space: nowrap;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
-    }
-
-    // Hide on coarse-pointer devices — no hover state to drive it
-    @media (hover: none), (pointer: coarse) {
-      display: none;
     }
   }
 
