@@ -40,6 +40,9 @@ const LAB = [
       { label: 'Source', url: 'https://github.com/switchcasestudio/birth-of-venus' },
     ],
   },
+  // Owner, 2026-12-11: "scout is in the lab". No public site or repo to
+  // link, so the card opens its case study and nothing else.
+  { slug: 'scout' },
 ];
 
 export const LAB_PROJECTS = LAB.map((entry) => {

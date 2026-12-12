@@ -18,7 +18,7 @@ const LabPage = () => (
   <div className="lab">
     <Seo
       title="Lab | Switch Case Studio"
-      description="The studio's own projects: Directcut, an open-source AI video app, the Unhurried themes, an interactive Birth of Venus and the Jelly Belly Wiki API."
+      description="The studio's own projects: the Jelly Belly Wiki API, the Unhurried themes, Directcut for AI video, an interactive Birth of Venus and Scout, a lease board."
       path="/lab"
     />
     <header className="lab__head">

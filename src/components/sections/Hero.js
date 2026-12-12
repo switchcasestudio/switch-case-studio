@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Link } from "react-router-dom";
 import { HashLink } from "react-router-hash-link";
-import BookCallCta from "../ui/BookCallCta";
 import { HERO_LINKS } from "../../data/navigation";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -45,7 +44,7 @@ const Hero = () => {
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return undefined;
-    const items = gsap.utils.toArray(".hero-top, .hero-nav, .hero-note, .hero-cta, .hero-scroll", root);
+    const items = gsap.utils.toArray(".hero-top, .hero-nav, .hero-note, .hero-scroll", root);
     if (reducedMotion) {
       gsap.set(items, { clearProps: "all" });
       return undefined;
@@ -70,7 +69,7 @@ const Hero = () => {
 
       const scrub = { trigger: root, start: "top top", end: "bottom top", scrub: true };
       gsap.to(gsap.utils.toArray(".hero-top, .hero-nav", root), { y: -60, ease: "none", scrollTrigger: scrub });
-      gsap.to(gsap.utils.toArray(".hero-note, .hero-cta, .hero-scroll", root), {
+      gsap.to(gsap.utils.toArray(".hero-note, .hero-scroll", root), {
         y: 60,
         ease: "none",
         scrollTrigger: { ...scrub },
@@ -210,14 +209,9 @@ const Hero = () => {
           pages.
         </p>
 
-        {/* The site's one goal gets the primary button (design test,
-            2026-11-05: as a plain link it read like "Shop"). Bottom right,
-            under the proof line, since 2026-12-11 (owner's markup); on a
-            phone it stays under the link row (hero.scss, `order`). The div
-            is what GSAP moves; the link keeps its own hover. */}
-        <div className="hero-cta">
-          <BookCallCta className="hero-cta__link" />
-        </div>
+        {/* No booking button in the hero (owner, 2026-12-11: "remove 'book a
+            call' completely from the home hero"). The header carries it once
+            the hero scrolls away, and the page closes on it. */}
       </div>
     </section>
   );
