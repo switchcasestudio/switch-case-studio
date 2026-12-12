@@ -1,0 +1,205 @@
+@import '../_variables.scss';
+@import '../_page-head.scss';
+
+/* /lab: the studio's own projects (2026-12-11). Dark page on the site's
+   black system, head = the page-head pattern, everything $font-text. The
+   accent is lavender ($g6), the cursor's color; the Shop keeps orange. */
+.lab {
+  max-width: $max-width;
+  margin-inline: auto;
+  padding: clamp(96px, 14vw, 160px) 24px 120px;
+  color: #fff;
+  font-family: $font-text;
+
+  &__head {
+    margin-bottom: clamp(56px, 8vw, 96px);
+
+    h1 {
+      @include page-title;
+    }
+  }
+
+  &__kicker {
+    @include page-kicker;
+  }
+
+  &__grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px;
+
+    @media (max-width: 760px) {
+      grid-template-columns: 1fr;
+    }
+
+    // A card alone on its row fills it, picture on one half and words on
+    // the other (the next project will make the count odd).
+    > li:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+
+      @media (min-width: 761px) {
+        flex-direction: row;
+
+        .lab-card__image {
+          width: 50%;
+        }
+      }
+    }
+  }
+
+  &__more {
+    margin: clamp(40px, 6vw, 72px) 0 0;
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.8);
+  }
+
+  &__more-link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: $g6;
+    font-weight: 600;
+    text-underline-offset: 0.2em;
+  }
+}
+
+.lab-card {
+  // Hosts the stretched title link: the whole card opens the case study.
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  background: #111;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 24px;
+  overflow: hidden;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+
+  &:hover {
+    border-color: $g6;
+    box-shadow: 0 0 0 1px $g6;
+  }
+
+  // The previews are device mockups on black, 1200 x 750.
+  &__image {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    background: #000;
+  }
+
+  &__body {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    padding: 28px;
+    flex: 1;
+
+    h2 {
+      margin: 0;
+      font-size: clamp(24px, 3vw, 32px);
+      font-weight: 700;
+      line-height: 1.1;
+    }
+
+    p {
+      margin: 0;
+    }
+  }
+
+  &__meta {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.7);
+  }
+
+  &__no {
+    color: $g6;
+  }
+
+  &__link {
+    color: inherit;
+    font-weight: inherit; // the site's `a` is 300
+    text-decoration: none;
+
+    // The stretched link.
+    &::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border-radius: 24px;
+    }
+
+    // Keyboard focus rings the whole card, since the whole card is the
+    // link. Drawn inside: the card clips, so an outer ring would be cut.
+    &:focus-visible {
+      outline: none;
+
+      &::after {
+        outline: 2px solid $g6;
+        outline-offset: -6px;
+        border-radius: 24px;
+      }
+    }
+  }
+
+  &__line {
+    line-height: 1.55;
+    color: rgba(255, 255, 255, 0.75);
+  }
+
+  &__figure {
+    color: rgba(255, 255, 255, 0.75);
+
+    strong {
+      margin-right: 0.35em;
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: $g6;
+    }
+  }
+
+  &__actions {
+    list-style: none;
+    margin: auto 0 0;
+    padding: 6px 0 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 24px;
+  }
+
+  // Sits above the stretched link, or the card would swallow its click.
+  &__out {
+    position: relative;
+    z-index: 1;
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: underline;
+    text-underline-offset: 0.2em;
+    transition: color 0.2s ease;
+
+    &:hover,
+    &:focus-visible {
+      color: $g6;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lab-card,
+  .lab-card__out {
+    transition: none;
+  }
+}

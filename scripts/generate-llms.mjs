@@ -106,6 +106,7 @@ ${[
   link('AI and automation service', '/services/ai-automation', 'What an assistant, an agent and a workflow from the studio do, shown running'),
   link('Client reviews', '/reviews'),
   link('Shop', '/shop', 'WordPress themes and one-to-one office hours'),
+  link('Lab', '/lab', "The studio's own projects: an open-source AI video app, the Unhurried themes, an interactive art history site and a public API"),
   link('Contact', '/contact', 'Book a free discovery call or send a message'),
 ].join('\n')}
 

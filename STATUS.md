@@ -4,6 +4,8 @@ updated 2026-12-11 (Sha case study refresh pushed to `main`; case-study split la
 Sources: [S date] = `.audit/summary.md` entry (dated `###` entries, newest at the bottom; older sections in `.audit/history/summary-2026-05-to-2026-10-09.md`); [git] = repo checked 2026-10-27; (unverified) = no later entry confirms it.
 
 ## Current state
+- 2026-12-11, late: case-study head tightened for laptop windows and the home hero changed from the owner's marked screenshot (no "Case Studies" in the stack, highlighted "Every case study", booking button bottom right). Pushed to main with the Lab [S 2026-12-11].
+- 2026-12-11, late: `/lab` (the studio's own projects: Directcut, Birth of Venus, Jelly Belly Wiki, Unhurried) is its own page, opening with Jelly Belly Wiki and Unhurried (owner's order), and the Shop is cut down to themes and office hours. Pushed to main 2026-12-11. A Chrome extension is to join it later (owner) [S 2026-12-11].
 - 2026-12-11, night: Zahav's Analytics figure rolled to November ("1 in 8", tile, description and review) and Scott's review photo made black and white; pushed to `main`. Florida Energy Assistance's figures were read again and wait on the owner (applicants to confirm, new report picture) [S 2026-12-11].
 - 2026-12-11, night: the Sha case study refresh is LIVE (`da9f1e1`, checked on production) [S 2026-12-11].
 - 2026-12-11, evening: Sha Design Studio case study refreshed and pushed to `main` on the owner's word ("log commit push to main"): ten brand book boards, text for the animated site, new scroll video and long shot, Lighthouse re-run (accessibility 100, SEO now 92 on a Cloudflare `robots.txt` line, 851KB). Safari and a real phone not checked [S 2026-12-11].

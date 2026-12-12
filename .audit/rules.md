@@ -291,3 +291,29 @@ Owner: "update the Sha Design Studio case study - we created a whole brand guide
 - Review photos are black-and-white files (`public/images/<name>.*`). Scott Hartzell's was the one color file: gray on `/reviews` and About through a CSS filter, color on the home carousel. Convert the file (`ffmpeg -vf format=gray`, then `cwebp`), do not lean on a filter.
 **Check:** `grep -o '1 in [0-9]*' build/projects/zahav-medspa.html build/reviews.html` gives one value; the built description names the same month.
 
+## The Shop sells and books; the Lab shows the studio's own projects (owner, 2026-12-11)
+
+Owner: "lets seperate the shop into shop and a new page 'lab' in the lab we can put the self projects like Directcut, Birth of Venus, Jelly Belly Wiki, Unhurried (and next will have a chrome extestion)".
+- `/shop` keeps what has a price, a download or a booking: the three Unhurried theme cards and the two office hours. Its "Open source" group is gone; Directcut's card moved to `/lab`, and its case study's button goes to GitHub ("Download free on GitHub"), no longer to the Shop.
+- `/lab` (`LabPage.js`, `lab.scss`) is four cards in the owner's order from `src/data/lab.js`: Jelly Belly Wiki, Unhurried, Directcut, Birth of Venus (his second word the same day: "set Jelly Belly Wiki and Unhurried as the first two"). Everything a card prints comes from the project's record in `projects.json` (title, type, year, subtitle, `indexMetric`, `preview` with its 600w sibling); `lab.js` adds the order, an optional `line` and the links that leave the site. A slug missing from `projects.json` throws at build. A new lab project is a case study first, then one entry there; an odd card alone on its row fills it.
+- A card opens its case study as a whole: the title is the stretched link and carries `data-cursor="View"`; the outbound links sit above it (`position: relative; z-index: 1`), 44px tall. Keyboard focus on the title rings the whole card, drawn 6px inside it on the stretched `::after` (the card clips, so an outer ring would be cut); `ring-audit` lists the link under `noOutline` for that reason. Lavender is the Lab's accent; the Shop keeps orange.
+- A new top-level page is these places: the route record, `Header.js`, `StaggeredMenu.js`, `HERO_LINKS` (`wideOnly`, the phone row stays four), `generate-sitemap.mjs`, `generate-llms.mjs`, and the route baseline (74 HTML, 72 Markdown). The header was measured with nine links: 78px and one row at 1024, 1100, 1280 and 1440.
+- The site's `a` is weight 300: a heading that is a link sets `font-weight: inherit` on the link (the card titles drew light).
+- Scout is a studio project too and is not in the Lab: the owner did not name it.
+**Check:** `build/lab.html` and `build/lab.md` exist; headless at 1440 four cards, each image loaded, `elementFromPoint` on an outbound link returns that link and on the picture returns `.lab-card__link`; at `--phone` no sideways scroll; `/shop` lists Themes and Office hours only.
+
+## A case study's head leaves the text room on a laptop, and the home hero's button sits under the proof line (owner, 2026-12-11)
+
+Owner, with a screenshot of `/projects/unhurried` at 1254 x 765: "lets fix this sizing issue". The head (eight hashtags, six buttons in three rows) took 560 of the panel's 687px; the `max-height: 779px` switch then scrolled the whole panel with no scrollbar, so the Overview showed one line, cut, and at the end of the page the head slid under the header.
+- In the split layout the head is tighter: buttons 36px tall at 0.75rem (44px on a coarse pointer), hashtags 0.8125rem, smaller margins. Unhurried's head went 560 to 426px at 1254 wide; six buttons hold two rows.
+- The `max-height: 779px` switch is gone. `__info` is `flex: 1 1 0; min-height: 15rem`: the pane fills what the head leaves and never drops under about six lines; only when the head leaves less does the panel scroll the difference (39px on Unhurried and Jelly Belly Wiki at 1254 x 765, nothing on the other twelve). The panel carries `scroll-padding-block: 12px` so a focused control scrolls in with its ring.
+- The open pane fades out over its last 1.5rem (`mask-image`), with the same bottom padding so the last line clears the fade at the end: a clipped line reads as "more below".
+- A page with a sticky panel is measured at a laptop window (1254 x 765), not only 1440 x 900: head height, each tab's pane height against its scroll height, on every case study.
+**Check:** headless at 1254 x 765, 1024 x 700 and 1440 x 900 on all 14 case studies: every tab's pane is at least 199px tall; `ring-audit` on `/projects/unhurried` at 1254x765 reports no clips.
+
+The same message carried a marked screenshot of the home hero (three numbered marks):
+- "Case Studies" left the hero's link stack (`HERO_LINKS`: Services, Pricing, About, then Shop and Lab on wide screens; a phone row is three). The header, the menu and the footer keep it.
+- The proof line's link is the hero's way to the work: "Every case study" is lavender, weight 600, underlined and `white-space: nowrap` (owner: "highlight CASE STUDY, make sure 'case study' are not breaking between"). Text color and weight, no plate.
+- "Book a free discovery call" moved from under the link stack to the bottom right, under the proof line (`.hero-cta`, its own element after the note; the note's `bottom` adds the button's 48px and a 1rem gap; both step clear of the cookie banner by `--consent-h`). GSAP moves the `div`, the link keeps its hover. On a phone the button stays under the link row by `order: 1`, because the bottom of a first visit belongs to the cookie banner.
+**Check:** headless at 1440, 1254, 1024 and 900 wide: the button's center hits the button, the link is one line (`getClientRects().length` 1), no sideways scroll; `--phone`: links, button, intro, proof in that order.
+

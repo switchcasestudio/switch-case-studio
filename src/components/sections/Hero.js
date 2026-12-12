@@ -45,7 +45,7 @@ const Hero = () => {
   useEffect(() => {
     const root = rootRef.current;
     if (!root) return undefined;
-    const items = gsap.utils.toArray(".hero-top, .hero-nav, .hero-note, .hero-scroll", root);
+    const items = gsap.utils.toArray(".hero-top, .hero-nav, .hero-note, .hero-cta, .hero-scroll", root);
     if (reducedMotion) {
       gsap.set(items, { clearProps: "all" });
       return undefined;
@@ -70,7 +70,7 @@ const Hero = () => {
 
       const scrub = { trigger: root, start: "top top", end: "bottom top", scrub: true };
       gsap.to(gsap.utils.toArray(".hero-top, .hero-nav", root), { y: -60, ease: "none", scrollTrigger: scrub });
-      gsap.to(gsap.utils.toArray(".hero-note, .hero-scroll", root), {
+      gsap.to(gsap.utils.toArray(".hero-note, .hero-cta, .hero-scroll", root), {
         y: 60,
         ease: "none",
         scrollTrigger: { ...scrub },
@@ -156,11 +156,6 @@ const Hero = () => {
                 </Link>
               </li>
             ))}
-            <li className="hero-nav__cta-item">
-              {/* The site's one goal gets the primary button (design test,
-                  2026-11-05: as a plain link it read like "Shop"). */}
-              <BookCallCta className="hero-nav__link hero-nav__cta" />
-            </li>
           </ul>
         </nav>
 
@@ -214,6 +209,15 @@ const Hero = () => {
           below puts the old site next to ours, with page weight and load time measured on the live
           pages.
         </p>
+
+        {/* The site's one goal gets the primary button (design test,
+            2026-11-05: as a plain link it read like "Shop"). Bottom right,
+            under the proof line, since 2026-12-11 (owner's markup); on a
+            phone it stays under the link row (hero.scss, `order`). The div
+            is what GSAP moves; the link keeps its own hover. */}
+        <div className="hero-cta">
+          <BookCallCta className="hero-cta__link" />
+        </div>
       </div>
     </section>
   );

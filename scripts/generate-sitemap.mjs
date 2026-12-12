@@ -110,6 +110,7 @@ const urls = [
   { loc: '/contact', lastmod: page('ContactPage.js', 'src/components/sections/Contact.js'), priority: '0.7' },
   { loc: '/blog', lastmod: newestPost, priority: '0.7' },
   { loc: '/shop', lastmod: page('ShopPage.js', 'src/data/shop.json'), priority: '0.7' },
+  { loc: '/lab', lastmod: page('LabPage.js', 'src/data/lab.js'), priority: '0.7' },
   ...posts.map((p) => ({
     loc: `/blog/${p.slug}`,
     lastmod: max(p.date, p.updated) || newestPost,

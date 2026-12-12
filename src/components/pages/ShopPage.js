@@ -6,8 +6,10 @@ import { BOOK_CALL_LENGTH } from '../../data/cta';
 import '../../styles/components/shop.scss';
 
 /**
- * /shop: things you can take home (themes, open-source tools) and time you
- * can book (office hours). Items live in src/data/shop.json. Static items (the Unhurried Pro
+ * /shop: things you can take home (themes) and time you can book (office
+ * hours). The studio's own projects, the open-source ones included, moved
+ * to /lab on 2026-12-11 (owner: "separate the shop into shop and a new page
+ * 'lab'"). Items live in src/data/shop.json. Static items (the Unhurried Pro
  * sales page is a plain HTML file in public/) use <a>, not <Link>, so the
  * router does a full page load instead of looking for a React route.
  */
@@ -35,7 +37,6 @@ const ItemLink = ({ item }) => {
 
 const GROUPS = [
   { title: 'Themes', kind: 'WordPress theme', also: ['Shopify theme'], note: 'Built by the studio, released for everyone.' },
-  { title: 'Open source', kind: 'Open source', note: 'Free software from the studio. Run it yourself.' },
   {
     title: 'Office hours',
     kind: 'Office hours',
@@ -50,7 +51,7 @@ const ShopPage = () => (
   <div className="shop">
     <Seo
       title="Shop | Switch Case Studio"
-      description="WordPress themes and open-source tools by Switch Case Studio, and one-to-one office hours on SEO, design and code. Free student hours every month."
+      description="WordPress themes by Switch Case Studio, and one-to-one office hours on SEO, design and code. Free student hours every month."
       path="/shop"
     />
     <header className="shop__head">
@@ -111,6 +112,14 @@ const ShopPage = () => (
         )}
       </section>
     ))}
+
+    <p className="shop__project">
+      The projects we built for ourselves, the open-source ones included, are in the{' '}
+      <Link className="shop__project-link" to="/lab">
+        Lab
+      </Link>
+      .
+    </p>
   </div>
 );
 

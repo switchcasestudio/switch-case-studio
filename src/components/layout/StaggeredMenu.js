@@ -479,6 +479,17 @@ const StaggeredMenu = ({
 
             <li className="sm-panel-itemWrap">
               <Link
+                to="/lab"
+                className="sm-panel-item"
+                aria-current={current('/lab')}
+                onClick={handleNavClick('/lab')}
+              >
+                <span className="sm-panel-itemLabel">Lab</span>
+              </Link>
+            </li>
+
+            <li className="sm-panel-itemWrap">
+              <Link
                 to="/contact"
                 className="sm-panel-item"
                 aria-current={current('/contact')}

@@ -1,5 +1,5 @@
 {
-  "_note": "Shop items for /shop. Office and student hours link to Google Calendar appointment schedules (owner account).",
+  "_note": "Shop items for /shop. The studio's own projects (Directcut and the rest) are on /lab, src/data/lab.js. Office and student hours link to Google Calendar appointment schedules (owner account).",
   "items": [
     {
       "slug": "unhurried",
@@ -36,17 +36,6 @@
       "url": "https://unhurried.skin/shopify/",
       "external": true,
       "image": "/images/shop/unhurried-shopify.webp"
-    },
-    {
-      "slug": "directcut",
-      "kind": "Open source",
-      "name": "Directcut",
-      "price": "Free",
-      "blurb": "AI video and images on your own computer, with your own OpenRouter key. 14 models, from Seedance to Veo, at the model price: no subscription, no credits. MIT licensed.",
-      "cta": "Download free on GitHub",
-      "url": "https://github.com/switchcasestudio/directcut",
-      "external": true,
-      "image": "/projects/directcut/app.webp"
     },
     {
       "slug": "office-hour",

@@ -393,6 +393,15 @@ const Header = () => {
               </li>
               <li className="nav_item">
                 <Link
+                  to="/lab"
+                  className={`nav_link ${isActive("/lab") ? "is-active" : ""}`}
+                  aria-current={isActive("/lab") ? "page" : undefined}
+                >
+                  Lab
+                </Link>
+              </li>
+              <li className="nav_item">
+                <Link
                   to="/contact"
                   className={`nav_link ${isActive("/contact") ? "is-active" : ""}`}
                   aria-current={isActive("/contact") ? "page" : undefined}

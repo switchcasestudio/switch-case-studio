@@ -77,12 +77,15 @@ export const EXPLORE_LINKS = [
 // a price, and "can I afford this?" is a cold visitor's first question.
 export const HERO_LINKS = [
   { label: 'Services', to: '/services' },
-  { label: 'Case Studies', to: '/projects' },
+  // No "Case Studies" here (owner, 2026-12-11): the proof line at the bottom
+  // right carries that link, highlighted.
   { label: 'Pricing', to: '/pricing' },
   { label: 'About', to: '/about' },
   // Five links wrap to a second row on a phone, which pushes the intro into
   // the ident; the phone row keeps four (Shop stays in the menu and footer).
   { label: 'Shop', to: '/shop', wideOnly: true },
+  // The studio's own projects (2026-12-11), wide screens only like Shop.
+  { label: 'Lab', to: '/lab', wideOnly: true },
 ];
 
 export const LEGAL_LINKS = [

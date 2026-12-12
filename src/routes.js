@@ -250,6 +250,9 @@ export const routes = [
       // Shop: themes + office hours (items in src/data/shop.json)
       { path: 'shop', lazy: page(() => import('./components/pages/ShopPage')) },
 
+      // Lab: the studio's own projects (order and links in src/data/lab.js)
+      { path: 'lab', lazy: page(() => import('./components/pages/LabPage')) },
+
       // Standalone section pages
       {
         path: 'reviews',

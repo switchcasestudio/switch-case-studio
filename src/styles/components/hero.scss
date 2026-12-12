@@ -134,25 +134,43 @@ $hero-pad-y: 1.5rem;
       outline-offset: $ring-gap;
     }
 
-    // The booking link as the site's primary button (header.scss
-    // .headingCTA): square, lavender border, fills lavender on hover.
-    &__cta-item {
-      margin-top: 0.75rem;
-    }
-    &__cta {
+  }
+
+  // The booking link as the site's primary button (header.scss
+  // .headingCTA): square, lavender border, fills lavender on hover. Bottom
+  // right, under the proof line (owner's markup, 2026-12-11; it sat under
+  // the link stack). It steps clear of the cookie banner with the note.
+  .hero-cta {
+    --hero-cta-h: 48px;
+    position: absolute;
+    right: $hero-pad-x;
+    bottom: calc(#{$hero-pad-y} + var(--hero-tail) + var(--consent-h, 0px));
+    z-index: 2;
+
+    &__link {
       display: inline-flex;
       align-items: center;
-      min-height: 48px;
+      min-height: var(--hero-cta-h);
       padding: 0.7rem 1.4rem;
       border: 2px solid $g6;
       background: #000;
+      font-family: $font-text;
       font-size: clamp(1rem, 1.2vw, 1.15rem);
+      font-weight: 400;
+      letter-spacing: -0.01em;
+      color: $hero-ink;
+      text-decoration: none;
       transition: background-color $dur-fast $ease-out, color $dur-fast $ease-out;
 
       &:hover,
       &:focus-visible {
         background: $g6;
         color: #000;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $g6;
+        outline-offset: $ring-gap;
       }
     }
   }
@@ -202,12 +220,18 @@ $hero-pad-y: 1.5rem;
       // ConsentBanner.js; 0 otherwise). `bottom`, not `translate`: GSAP
       // writes `translate: none` inline on everything it transforms. Phones
       // lay the note out in flow, where `bottom` does nothing.
-      bottom: calc(#{$hero-pad-y} + var(--hero-tail) + var(--consent-h, 0px));
+      // The button sits under it: its 48px and a 1rem gap.
+      bottom: calc(#{$hero-pad-y} + var(--hero-tail) + var(--consent-h, 0px) + 48px + 1rem);
     }
 
-    // "Every case study" → /projects; the underline says it's a link.
+    // "Every case study" → /projects, the hero's one link to the work since
+    // "Case Studies" left the stack (owner, 2026-12-11: "highlight CASE
+    // STUDY, make sure 'case study' are not breaking"): lavender, heavier,
+    // underlined, and the three words never split across lines.
     &__link {
-      color: inherit;
+      color: $g6;
+      font-weight: 600;
+      white-space: nowrap;
       text-underline-offset: 0.2em;
 
       // Inline padding grows the tap box to 44px without moving a line.
@@ -216,7 +240,7 @@ $hero-pad-y: 1.5rem;
       }
 
       &:hover {
-        color: $g6;
+        color: $hero-ink;
       }
     }
   }
@@ -390,12 +414,18 @@ $hero-pad-y: 1.5rem;
         display: none;
       }
 
-      // The button takes its own row under the links. No top margin: the
-      // links' 44px boxes already carry the space.
-      &__cta-item {
-        flex-basis: 100%;
-        margin-top: 0;
-      }
+    }
+
+    // The button keeps its row under the links on a phone (the bottom of the
+    // first screen is the cookie banner's on a first visit). `order` puts it
+    // there; the negative margin takes back the column gap, since the links'
+    // 44px boxes already carry the space.
+    .hero-cta {
+      position: relative;
+      inset: auto;
+      order: 1;
+      z-index: 1;
+      margin-top: -1.25rem;
     }
   }
 }

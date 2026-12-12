@@ -960,13 +960,24 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
       top: $pp-top;
       height: calc(100vh - #{$pp-top});
       height: calc(100svh - #{$pp-top});
-      // 10px of room on each side: on a short screen this box scrolls, so
-      // it clips, and a focus ring stands 6px off its control and is 2px wide.
+      // 10px of room on each side: this box can scroll, so it clips, and a
+      // focus ring stands 6px off its control and is 2px wide.
       padding: 1.25rem 10px 1.5rem;
       margin-inline: -10px;
+      // Only when the head leaves the pane less than its floor (`__info`
+      // below): then the panel scrolls the difference. No bar: the pane's
+      // own bar is the one a reader uses.
+      overflow-y: auto;
+      scrollbar-width: none;
+      // Focus scrolls a control into view with room for its ring (8px).
+      scroll-padding-block: 12px;
+
+      &::-webkit-scrollbar {
+        display: none;
+      }
     }
 
-    // The head never moves. The open pane takes the height that is left and
+    // The head stays put. The open pane takes the height that is left and
     // scrolls inside it when its text is longer (Scope on a 900px screen).
     &__head {
       flex: 0 0 auto;
@@ -995,46 +1006,70 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
       padding: 0;
     }
 
+    // The head is sized so the pane under it keeps room on a laptop (owner,
+    // 2026-12-11: at 1254 x 765 Unhurried's head, eight hashtags and six
+    // buttons, took 560 of the panel's 687px and the text was one cut line).
     &__hero {
-      margin-top: 1.25rem;
+      margin-top: 0.5rem;
     }
 
     // Half a screen wide: the title steps down so two-word names hold a line.
     &__title {
       font-size: clamp(2rem, 3.5vw, 5.5rem);
-      margin-bottom: 1rem;
+      margin-bottom: 0.6rem;
     }
 
     &__lede {
       font-size: clamp(1rem, 1.25vw, 1.25rem);
-      margin-bottom: 1.25rem;
+      margin-bottom: 0.9rem;
     }
 
     &__lead-figure {
-      margin: -0.25rem 0 1.25rem;
+      margin: -0.25rem 0 0.75rem;
+    }
+
+    &__lead-value {
+      font-size: clamp(1.35rem, 2vw, 2rem);
     }
 
     &__tags {
       max-width: 44rem;
-      gap: 0.15rem 1.1rem;
+      gap: 0 1rem;
     }
 
     &__tag {
-      font-size: 0.875rem;
+      font-size: 0.8125rem;
+      line-height: 1.5;
     }
 
     &__hero-actions {
-      margin-top: 1.25rem;
+      margin-top: 0.9rem;
+      gap: 0.5rem;
+    }
+
+    // Six links fit two rows at this size. A finger still gets 44px.
+    &__cta-button {
+      min-height: 36px;
+      padding: 0.4rem 0.95rem;
+      font-size: 0.75rem;
+
+      @media (hover: none) and (pointer: coarse) {
+        min-height: 44px;
+      }
     }
 
     &__info {
       display: flex;
       flex-direction: column;
-      flex: 1 1 auto;
+      // Fills what the head leaves, and never less than the tabs plus about
+      // six lines (owner, 2026-12-11: a 765px-tall laptop showed one cut
+      // line). This replaced a `max-height: 779px` switch that scrolled the
+      // whole panel with no bar and the pane cut off under it.
+      flex: 1 1 0;
       gap: 0; // the one-column gap between panes; here one pane shows
-      min-height: 0;
+      min-height: 15rem;
       max-width: 44rem;
-      margin-top: 1.5rem;
+      margin-top: 1rem;
     }
 
     &__tabs {
@@ -1055,9 +1090,12 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
         min-height: 0;
         overflow-y: auto;
         // 10px all round, taken back by the margin: the focus ring is drawn
-        // inside this box and stands 6px off the text.
-        padding: 10px 0.75rem 10px 10px;
+        // inside this box and stands 6px off the text. The bottom fades out
+        // so a clipped line reads as "more below"; its padding is the fade's
+        // height, so the last line clears it at the end.
+        padding: 10px 0.75rem 1.5rem 10px;
         margin: -10px 0 -10px -10px;
+        mask-image: linear-gradient(to bottom, #000 calc(100% - 1.5rem), transparent);
         scrollbar-width: thin;
         scrollbar-color: rgba(255, 255, 255, 0.28) transparent;
         animation: pp-pane 0.35s cubic-bezier(0.22, 1, 0.36, 1) backwards;
@@ -1117,27 +1155,6 @@ $pp-tile-bg: rgba(255, 255, 255, 0.02);
 
     &__metric-value {
       font-size: clamp(1.6rem, 2.3vw, 2.25rem);
-    }
-
-    // A screen too short for the head plus a readable pane: the whole panel
-    // scrolls instead (the journal's side column does the same).
-    @media (max-height: 779px) {
-      &__panel {
-        overflow-y: auto;
-        scrollbar-width: none;
-
-        &::-webkit-scrollbar {
-          display: none;
-        }
-      }
-
-      &__info {
-        flex: 0 0 auto;
-      }
-
-      &__pane.is-active {
-        overflow: visible;
-      }
     }
 
     // The column is the frame: a comparison or a diagram fits it and a click

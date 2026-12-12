@@ -347,8 +347,8 @@
     ],
     "result": "A studio tool released for everyone: the same models the paid platforms resell, on your own machine, at the price the model costs.",
     "kicker": "In depth on",
-    "ctaLabel": "Get it in the Shop",
-    "ctaUrl": "/shop",
+    "ctaLabel": "Download free on GitHub",
+    "ctaUrl": "https://github.com/switchcasestudio/directcut",
     "repos": [
       { "label": "Source (MIT)", "url": "https://github.com/switchcasestudio/directcut" }
     ]
