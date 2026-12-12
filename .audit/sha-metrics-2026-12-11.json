@@ -1,0 +1,74 @@
+{
+ "url": "https://sha-design.com/",
+ "date": "2026-12-11",
+ "tool": "Lighthouse 12.8.2 (npx), headless Chrome, default mobile and --preset=desktop, runs interleaved m1 d1 m2 d2 m3 d3",
+ "note": "Re-measured for the case-study refresh after the November changes to the site (animated look only, From sketch to shelf panel). Supersedes sha-metrics-2026-10-15.json for the published figures. SEO reads 92 on all six runs: the only failed audit is robots-txt, one error, 'Unknown directive' on the line 'Content-Signal: search=yes,ai-train=no,use=reference' that Cloudflare's managed robots.txt adds. Every run loaded sha-design.com plus static.cloudflareinsights.com.",
+ "runs": {
+  "m1": {
+   "performance": 76,
+   "accessibility": 100,
+   "bestPractices": 96,
+   "seo": 92,
+   "lcpMs": 4015,
+   "cls": 0.0089,
+   "tbtMs": 174,
+   "totalKB": 851,
+   "requests": 29
+  },
+  "m2": {
+   "performance": 73,
+   "accessibility": 100,
+   "bestPractices": 96,
+   "seo": 92,
+   "lcpMs": 4412,
+   "cls": 0.0089,
+   "tbtMs": 180,
+   "totalKB": 851,
+   "requests": 29
+  },
+  "m3": {
+   "performance": 80,
+   "accessibility": 100,
+   "bestPractices": 96,
+   "seo": 92,
+   "lcpMs": 3786,
+   "cls": 0.0089,
+   "tbtMs": 116,
+   "totalKB": 851,
+   "requests": 29
+  },
+  "d1": {
+   "performance": 91,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 92,
+   "lcpMs": 1574,
+   "cls": 0.0138,
+   "tbtMs": 21,
+   "totalKB": 851,
+   "requests": 29
+  },
+  "d2": {
+   "performance": 92,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 92,
+   "lcpMs": 1507,
+   "cls": 0.0138,
+   "tbtMs": 11,
+   "totalKB": 851,
+   "requests": 29
+  },
+  "d3": {
+   "performance": 96,
+   "accessibility": 100,
+   "bestPractices": 100,
+   "seo": 92,
+   "lcpMs": 1153,
+   "cls": 0.0138,
+   "tbtMs": 9,
+   "totalKB": 851,
+   "requests": 29
+  }
+ }
+}

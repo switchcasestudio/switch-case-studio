@@ -670,7 +670,7 @@
   {
     "id": 6,
     "slug": "sha-design-studio", "indexLine": "Toy design studio",
-    "indexMetric": { "value": "100", "label": "Lighthouse accessibility and SEO" },
+    "indexMetric": { "value": "100", "label": "Lighthouse accessibility" },
     "featured": true,
     "type": "Portfolio Site",
     "badge": "Portfolio Site",
@@ -686,14 +686,16 @@
     "year": "2026",
     "metrics": [
       { "value": "100", "label": "Lighthouse accessibility, mobile and desktop, six of six runs" },
-      { "value": "100", "label": "Lighthouse SEO, mobile and desktop, six of six runs" },
-      { "value": "97", "label": "Lighthouse performance on desktop, median of three runs (94 to 97)" },
-      { "value": "827KB", "label": "homepage on a phone, product photography included, in 28 requests" }
+      { "value": "92", "label": "Lighthouse SEO, six of six runs; one check fails, a robots.txt line Cloudflare adds" },
+      { "value": "92", "label": "Lighthouse performance on desktop, median of three runs (91 to 96)" },
+      { "value": "851KB", "label": "homepage on a phone, product photography included, in 29 requests" }
     ],
-    "description": "Sha Design Studio is the portfolio of Shiran Bar Hayon, an industrial designer of toys and baby products (Shenkar, then HAPE, then Tiny Love, now her own studio). We designed the brand and built the site, then in October 2026 rebuilt both on brand kit v3: a cream canvas, three primaries, navy text and a single typeface. She asked for a calmer, cleaner site, so every tilt and wobble went, and the products she shipped, photographed in use, now carry the page.",
+    "description": "Sha Design Studio is the portfolio of Shiran Bar Hayon, an industrial designer of toys and baby products (Shenkar, then HAPE, then Tiny Love, now her own studio). We designed the brand and built the site, and in October 2026 rebuilt both on brand kit v3: a cream canvas, three primaries, navy text and a single typeface. In November the system got its motion (type rises, blocks wipe in, the shapes can be picked up and thrown) and its rule book, 35 pages in full and 12 as essentials. The products she shipped, photographed in use, still carry the page.",
     "servicePages": ["graphic-design-brand-identity", "web-development-mobile-apps"],
     "services": [
       { "label": "#Branding" },
+      { "label": "#Brand Book" },
+      { "label": "#Motion Design" },
       { "label": "#Website Design" },
       { "label": "#Frontend Development" },
       { "label": "#Creative Direction" },
@@ -706,12 +708,12 @@
         "summary": "Cream canvas, three primaries (pool blue, yolk yellow, tomato orange) and navy text, never black. One typeface, no bold. Each headline sets one phrase on a solid block."
       },
       {
-        "title": "Calm, On Request",
-        "summary": "The client asked for a quieter site. The tilts and wobbles went; motion is a quick color swap and a 16px rise, and nothing bounces, loops or overshoots."
+        "title": "Built to Be Played With",
+        "summary": "Headlines rise word by word, the highlight block wipes in, buttons fill from below, and the shapes can be grabbed, thrown and spring home. Four springs drive all of it and everything comes to rest level. A device that asks for less motion gets the still version."
       },
       {
         "title": "The Work Leads",
-        "summary": "Shipped Tiny Love products, photographed in use, open the home page in a grid, and each one leads to its own case study."
+        "summary": "Shipped Tiny Love products, photographed in use, open the home page in a grid, each one click from its case study. One of them, the Treasure the Ocean play gym, steps from her sketches to the prototype to the shelf."
       },
       {
         "title": "One Color Per Section",
@@ -719,14 +721,27 @@
       },
       {
         "title": "Accessible Color",
-        "summary": "Every text and background pair passes WCAG AA, documented token by token. 44px touch targets, themed focus rings, and reduced motion respected on every animation."
+        "summary": "The brand book prints the contrast ratio of every text color on every ground and marks each pair any size, 24px and up, or never. 44px touch targets, a 3px focus ring, and reduced motion respected on every animation."
       },
       {
-        "title": "Story to Inquiry",
-        "summary": "About traces the road from Shenkar to her own studio, Services walks from sketch to production, and every page ends at the inquiry form."
+        "title": "One Book, Two Editions",
+        "summary": "The rules live in a brand book built from one source: 35 pages in full for a designer or a printer, 12 as essentials for a vendor. Logo, color, type, shapes, components, motion and voice, each page set in the system it describes."
       }
     ],
-    "result": "A quieter, more colorful portfolio on a full brand system: shipped products first, one color per section, every text pair at WCAG AA, and every page ending at an inquiry.",
+    "brandKitNote": "Ten pages from the 35-page brand book we wrote on kit v3 (November 2026): the mark and its colorways, color, type, the shapes, the components and motion.",
+    "brandKit": [
+      { "src": "/projects/sha-design-studio/brand/01-cover.webp", "srcSmall": "/projects/sha-design-studio/brand/01-cover-1200.webp", "width": 2400, "height": 1350, "alt": "Brand book cover on yolk yellow: Sha Design Studio, Designing thoughtful products, full edition, kit version 3, November 2026, with pool blue and tomato shapes cropped by the edge" },
+      { "src": "/projects/sha-design-studio/brand/02-mark.webp", "srcSmall": "/projects/sha-design-studio/brand/02-mark-1200.webp", "width": 2400, "height": 1350, "alt": "One mark, four parts: the Sha mark with its body in pool blue, top dot in tomato, left dot in yolk and a tomato dash, each numbered" },
+      { "src": "/projects/sha-design-studio/brand/03-colorways.webp", "srcSmall": "/projects/sha-design-studio/brand/03-colorways-1200.webp", "width": 2400, "height": 1350, "alt": "A coat for every ground: all 16 logo files on the ground each was made for, nine colorways of the mark, then the horizontal, stacked and wordmark lockups and the sticker" },
+      { "src": "/projects/sha-design-studio/brand/04-palette.webp", "srcSmall": "/projects/sha-design-studio/brand/04-palette-1200.webp", "width": 2400, "height": 1350, "alt": "Three primaries take turns: pool, yolk and tomato with hex, RGB and CMYK values, over seven neutrals from cream to night" },
+      { "src": "/projects/sha-design-studio/brand/05-pairings.webp", "srcSmall": "/projects/sha-design-studio/brand/05-pairings-1200.webp", "width": 2400, "height": 1350, "alt": "Pairings that pass: text colors against grounds with the WCAG contrast ratio in each cell, marked any size, 24 px and up, or never" },
+      { "src": "/projects/sha-design-studio/brand/06-type.webp", "srcSmall": "/projects/sha-design-studio/brand/06-type-1200.webp", "width": 2400, "height": 1350, "alt": "One family, two weights: a giant Aa in Inter Tight, medium 500 for headlines and regular 400 for running text, with the full character set" },
+      { "src": "/projects/sha-design-studio/brand/07-one-block.webp", "srcSmall": "/projects/sha-design-studio/brand/07-one-block-1200.webp", "width": 2400, "height": 1350, "alt": "One phrase, one block: split the headline, block one part, keep the face, with the examples Designed for small hands and Let's make something together" },
+      { "src": "/projects/sha-design-studio/brand/08-shapes.webp", "srcSmall": "/projects/sha-design-studio/brand/08-shapes-1200.webp", "width": 2400, "height": 1350, "alt": "Shapes you could pick up: the fourteen shapes, five in pool blue, five in tomato and four in yolk, each with its file name" },
+      { "src": "/projects/sha-design-studio/brand/09-components.webp", "srcSmall": "/projects/sha-design-studio/brand/09-components-1200.webp", "width": 2400, "height": 1350, "alt": "Built from pills and panels: the floating nav, filter pills, five button fills with their hover colors, the Start a project capsule, a project card, an email field and the focus ring" },
+      { "src": "/projects/sha-design-studio/brand/10-motion.webp", "srcSmall": "/projects/sha-design-studio/brand/10-motion-1200.webp", "width": 2400, "height": 1350, "alt": "Built to be played with: four spring curves named Snappy, Bouncy, Soft and Wobbly beside frame strips of the moves: headlines rise, the block wipes in, buttons sweep, shapes can be grabbed, words run in a band" }
+    ],
+    "result": "A portfolio on a full brand system with its own rule book: shipped products first, one color per section, motion a visitor can play with, and every page ending at an inquiry.",
     "kicker": "In depth on",
     "ctaLabel": "View Live",
     "ctaUrl": "https://sha-design.com/",
