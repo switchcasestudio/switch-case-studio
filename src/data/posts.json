@@ -1,5 +1,145 @@
 [
   {
+    "slug": "how-to-choose-brand-colors-small-business",
+    "title": "How to Choose Brand Colors Without Chasing Trends",
+    "excerpt": "A useful brand palette does more than look current. It gives each color a job, holds up in real layouts, and stays readable where customers need it.",
+    "kicker": "Brand Identity",
+    "category": "Brand Identity",
+    "author": "Moses Atia Poston",
+    "authorRole": "Founder",
+    "date": "2026-12-17",
+    "readingTime": "5 min read",
+    "coverImage": "/images/journal/how-to-choose-brand-colors-small-business.webp",
+    "imageAlt": "Colored pencil tips pointing inward around a white surface",
+    "tags": [
+      "Brand Strategy",
+      "Color",
+      "Accessibility"
+    ],
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Brand color decisions often start with a mood board and end with someone choosing their favorite shade. That can produce a pleasant palette, but not necessarily a useful one. A small business needs colors that can carry a website, a proposal, a storefront sign, social graphics, and the boring operational pieces nobody puts on Pinterest. The goal is not to find a color nobody has seen before. It is to build a color system that makes the business recognizable and the message easy to use."
+      },
+      {
+        "type": "heading",
+        "text": "Start with positioning, not color psychology"
+      },
+      {
+        "type": "paragraph",
+        "text": "Generic color psychology is too blunt to make a brand decision for you. Blue does not automatically create trust, and green does not automatically make a company sustainable. Context changes the meaning. A dark blue can feel institutional, nautical, technical, or calm depending on the typography, imagery, language, and competitors around it. Start with the position the business needs to hold, then use color to support that position."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Who needs to recognize and trust this business?",
+          "What should feel different from the obvious competitors?",
+          "Where will the palette appear most often: screens, print, packaging, signage, or uniforms?",
+          "Should the brand feel restrained, energetic, familiar, technical, warm, or precise?",
+          "Which existing assets or environmental colors must the new system work with?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Those questions create constraints. Constraints are useful. They stop a palette from becoming a collection of attractive swatches with no shared purpose."
+      },
+      {
+        "type": "heading",
+        "text": "Give every color a job"
+      },
+      {
+        "type": "paragraph",
+        "text": "A dependable palette is closer to a set of tools than a box of crayons. Each color should have a default role, even if the system allows exceptions. Without roles, every new page or graphic becomes another round of subjective color picking."
+      },
+      {
+        "type": "list",
+        "items": [
+          "A dark ink color for body copy, navigation, and high contrast details",
+          "A light paper color for backgrounds and breathing room",
+          "A primary brand color for the most recognizable moments",
+          "An accent color for emphasis, links, or selected calls to action",
+          "A small set of neutral shades for borders, panels, and secondary information",
+          "Interface colors for success, warning, and error states when the product needs them"
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "A palette becomes a brand system when it makes future decisions easier.",
+        "cite": "Switch Case Studio"
+      },
+      {
+        "type": "heading",
+        "text": "Contrast is part of brand quality"
+      },
+      {
+        "type": "paragraph",
+        "text": "A color can look excellent in a swatch and fail as soon as text sits on it. [WCAG 2.2 calls for at least 4.5:1 contrast for normal text and 3:1 for large text](https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html). Logos are exempt from that specific text rule, but the rest of the website is not. Test the combinations people will actually read: body text on the main background, button labels on button fills, muted text on panels, links inside paragraphs, form labels, and focus states."
+      },
+      {
+        "type": "paragraph",
+        "text": "Color also should not be the only way an interface communicates meaning. [W3C guidance says information needs another cue, such as text, shape, or an icon](https://www.w3.org/WAI/WCAG22/Understanding/use-of-color). An error field should not merely turn red. Add a clear message and a visible indicator. An active navigation item should not rely on a subtle hue shift that many people will miss. Accessibility here is not a separate aesthetic. It is evidence that the system was designed for use."
+      },
+      {
+        "type": "heading",
+        "text": "Test the palette on real surfaces"
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not approve brand colors from a row of equal squares. Equal squares hide hierarchy, proportion, and readability. Build a few ordinary applications before calling the palette finished. A homepage header, a mobile menu, an invoice, a social card, and a one-color logo reveal more than another hour of mood-board refinement."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Use the primary color as a large background, then as a small accent. It may work in one role and not the other.",
+          "Check the palette on a bright phone screen and an average office monitor.",
+          "Print a simple page on an ordinary printer. Some bright screen colors become dull or muddy on paper.",
+          "Reduce the design to grayscale. The hierarchy should not disappear when hue is removed.",
+          "Place the system beside competitor brands. Distinctiveness is contextual, not absolute."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Document the decisions, not just the codes"
+      },
+      {
+        "type": "paragraph",
+        "text": "A list of hex values is not a color guide. Record what each color is for, which pairings are approved, which combinations fail contrast, and how much visual weight each color should carry. Include RGB or hex values for digital work and the appropriate print values when the business produces physical material. Name colors by role as well as personality. A label such as \"primary action\" is more useful to a developer than \"electric tide.\""
+      },
+      {
+        "type": "paragraph",
+        "text": "This is where restraint earns its keep. Most small businesses do not need twelve brand colors. They need a few dependable choices that cover common situations without creating new decisions every week. If a new shade enters the system, it should solve a problem the existing palette cannot."
+      },
+      {
+        "type": "heading",
+        "text": "Use trends as references, not instructions"
+      },
+      {
+        "type": "paragraph",
+        "text": "Trend reports can help a team notice what feels current, but they should not choose the palette. A fashionable color may fit the positioning, or it may make the business look like every recent launch in its category. The better question is whether the choice will still make sense when the campaign changes, the website expands, and a new employee has to use the system without the original designer in the room."
+      },
+      {
+        "type": "heading",
+        "text": "A practical final review"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Can every color be tied to a clear role?",
+          "Do the core text and interface combinations meet contrast requirements?",
+          "Does the palette work in both large fields and small details?",
+          "Can the system survive print, mobile, and grayscale use?",
+          "Does it look meaningfully different in its competitive context?",
+          "Could someone new apply it without guessing?"
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "If the answer is yes across that list, the palette is doing real work. If the business needs a color system built around positioning and actual use, our [Graphic Design and Brand Identity service](/services/graphic-design-brand-identity) covers the strategy and the rules together. The [SHA Design Studio project](/projects/sha-design-studio) shows how those decisions can extend from a mark into a broader identity system."
+      }
+    ]
+  },
+  {
     "slug": "how-to-choose-a-cms-small-business",
     "title": "How to Choose a CMS for a Small Business Website",
     "excerpt": "Choose a CMS by the work your team needs to do, not by the longest feature list. Here is a practical way to narrow the field.",

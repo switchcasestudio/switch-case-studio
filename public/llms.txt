@@ -68,6 +68,7 @@ Reading this site: every page is available as Markdown. Request any page URL wit
 
 ## Journal
 
+- [How to Choose Brand Colors Without Chasing Trends](https://switchcasestudio.com/blog/how-to-choose-brand-colors-small-business): A useful brand palette does more than look current. It gives each color a job, holds up in real layouts, and stays readable where customers need it
 - [How to Choose a CMS for a Small Business Website](https://switchcasestudio.com/blog/how-to-choose-a-cms-small-business): Choose a CMS by the work your team needs to do, not by the longest feature list. Here is a practical way to narrow the field
 - [Small Business Automation: Start Here](https://switchcasestudio.com/blog/what-to-automate-first-small-business): A practical way to choose your first automation, score the risk, and keep human judgment where it still belongs
 - [How to Track Website Conversions for a Small Business](https://switchcasestudio.com/blog/how-to-track-website-conversions-small-business): A practical conversion tracking plan for forms, calls, bookings, and sales, without turning your website into a dashboard science project
