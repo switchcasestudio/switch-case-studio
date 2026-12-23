@@ -5,9 +5,16 @@
 export const SANS = "Inter, 'Inter Fallback', sans-serif";
 export const DISPLAY = "'SCS Display', 'SCS Display Fallback', sans-serif";
 export const MONO = "ui-monospace, SFMono-Regular, Menlo, monospace";
-export const WORDMARK = "/brand/switch-case-studio-logo-square-lilac.svg";
+// The studio's own marks (mark system v3, cut by scripts/cut-brand-marks.py).
+// A logo takes its colors from the ground it sits on: off-white lettering with
+// the orange star on ink or on a color, all orange on cream.
+export const LOGO_LIGHT = "/brand/switch-case-studio-logo-light.svg";
+export const LOGO_ORANGE = "/brand/switch-case-studio-logo.svg";
+export const BADGE = "/brand/switch-case-studio-badge.svg";
 
-export const Wordmark = (p) => <image href={WORDMARK} preserveAspectRatio="xMidYMid meet" {...p} />;
+export const Wordmark = ({ ground = "ink", ...p }) => (
+  <image href={ground === "cream" ? LOGO_ORANGE : LOGO_LIGHT} preserveAspectRatio="xMidYMid meet" {...p} />
+);
 
 // N-point star, centered on 0,0.
 export const starPoints = (outer, inner, n = 8) => {
@@ -27,18 +34,8 @@ export const Burst = ({ x, y, r, className, children }) => (
   </g>
 );
 
-// The star mark, simplified: lilac burst, terra spark, cream "switch case".
-export const Mark = ({ x, y, r }) => (
-  <Burst x={x} y={y} r={r} className="tsp-f-lilac">
-    <polygon points={starPoints(r * 0.14, r * 0.06, 4)} className="sp-f-terra" transform={`translate(${r * 0.5} ${r * 0.08})`} />
-    <text x={-r * 0.08} y={-r * 0.06} textAnchor="middle" fontFamily={SANS} fontSize={r * 0.2} fontWeight="800" className="sp-f-cream">
-      SWITCH
-    </text>
-    <text x={-r * 0.08} y={r * 0.3} textAnchor="middle" fontFamily={SANS} fontSize={r * 0.2} fontWeight="800" className="sp-f-cream">
-      CASE
-    </text>
-  </Burst>
-);
+// The badge: the wordmark in the lilac burst, r = half its width.
+export const Mark = ({ x, y, r }) => <image href={BADGE} x={x - r} y={y - r} width={r * 2} height={r * 2} />;
 
 // The four-point AI spark from Poster 03.
 export const Spark = ({ x, y, r, className = "sp-f-ink" }) => (

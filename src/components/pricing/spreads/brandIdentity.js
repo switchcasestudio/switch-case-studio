@@ -182,7 +182,7 @@ const SystemArt = () => (
     <rect x="30" y="34" width="200" height="110" rx="8" className="sp-f-ink" />
     <Wordmark x="50" y="42" width="160" height="94" />
     <rect x="30" y="156" width="200" height="110" rx="8" className="sp-f-cream" stroke="#141414" strokeWidth="3" />
-    <Wordmark x="50" y="164" width="160" height="94" />
+    <Wordmark ground="cream" x="50" y="164" width="160" height="94" />
     <rect x="242" y="34" width="128" height="232" rx="8" className="sp-f-cream" stroke="#141414" strokeWidth="3" />
     <Mark x={306} y={150} r={54} />
   </>

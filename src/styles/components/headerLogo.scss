@@ -1,8 +1,18 @@
-// HeaderLogo: fill is the brand lilac; overflow visible so a hopping letter
-// is not clipped at the viewBox edge. GSAP owns every letter's transform.
+// HeaderLogo: the logo on the site's black, in the mark system's colors for a
+// dark or colored ground (off-white lettering, orange star). The two custom
+// properties are the whole color decision. Overflow is visible so the star
+// above the lettering and a hopping letter are not clipped at the viewBox
+// edge. GSAP owns every piece's transform.
 .headerLogo {
+  --logo-ink: #fef7ed;
+  --logo-star: #f16636;
+
   display: block;
   overflow: visible;
-  fill: #daa9e0;
+  fill: var(--logo-ink);
   cursor: pointer;
+
+  &__star {
+    fill: var(--logo-star);
+  }
 }

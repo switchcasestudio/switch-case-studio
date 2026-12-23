@@ -14,7 +14,7 @@ import {
   faGithub,
 } from '@fortawesome/free-brands-svg-icons';
 import { faRss } from '@fortawesome/free-solid-svg-icons';
-import SCSLogo from '../ui/SCSLogo';
+import StudioSeal from '../ui/StudioSeal';
 import {
   SERVICE_LINKS,
   PROJECT_LINKS,
@@ -232,7 +232,7 @@ const Footer = () => {
         <div className="site-footer__grid">
           {/* Brand + tagline + socials */}
           <div className="footer-col footer-col-animate footer-brand">
-            <SCSLogo />
+            <StudioSeal />
             <p className="footer-brand__tagline">
               Websites, apps, and AI systems built to convert, designed from
               scratch, engineered for real, shipped fast.

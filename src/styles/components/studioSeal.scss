@@ -1,16 +1,13 @@
-@import '../_variables.scss';
-@import '../_mixins.scss';
-
-// SCSLogo
-// -------
-// Sizing comes from the parent (.header_logo in header.scss). This file
-// owns the inline-SVG presentation: the gentle hover scale on the wrapper
-// and the outer star spin keyframe.
+// StudioSeal
+// ----------
+// Sizing comes from the parent (it fills the footer's brand column). This file
+// owns the inline SVG: the mark system's three colors, the gentle hover scale
+// on the wrapper and the burst's turn.
 //
-// Pointer-aware: the spin only engages on devices that actually support
-// hover (skips touch). prefers-reduced-motion strips both transitions.
+// Pointer-aware: the turn only engages on devices that actually support hover
+// (skips touch). prefers-reduced-motion strips both.
 
-.scsLogo {
+.studioSeal {
   display: inline-block;
   line-height: 0; // prevent baseline space below inline SVG
 
@@ -18,16 +15,20 @@
     display: block;
     width: 100%;
     height: 100%;
-    // padding: 1rem;
   }
 
-  &__outerStar {
-    transform-box: fill-box; // rotate around the outer star's own bounding box
+  &__burst {
+    fill: #daa9e0;
+    transform-box: fill-box; // turn around the burst's own bounding box
     transform-origin: center;
   }
 
-  &__innerStar {
-    transform: none;
+  &__ink {
+    fill: #fef7ed;
+  }
+
+  &__star {
+    fill: #f16636;
   }
 
   @media (hover: hover) and (pointer: fine) {
@@ -38,18 +39,18 @@
       transform: scale(1.03);
     }
 
-    &:hover &__outerStar {
-      animation: scsLogo-starSpin 13s linear infinite;
+    &:hover &__burst {
+      animation: studioSeal-turn 13s linear infinite;
     }
   }
 
-  // Touch (mobile audit M6): tap = one 360° turn. SCSLogo.js sets
+  // Touch (mobile audit M6): tap = one 360° turn. StudioSeal.js sets
   // .is-spinning on touchstart and clears it on this animation's end event
   // (name must stay in sync with the component's animationName check).
   // Scoped to hover:none so a desktop tap-capable trackpad doesn't get both.
   @media (hover: none) {
-    &.is-spinning &__outerStar {
-      animation: scsLogo-starSpinOnce 0.9s var(--ease-out, ease-out) 1;
+    &.is-spinning &__burst {
+      animation: studioSeal-turnOnce 0.9s var(--ease-out, ease-out) 1;
     }
   }
 
@@ -60,15 +61,15 @@
       transform: none;
     }
 
-    &__outerStar,
-    &:hover &__outerStar,
-    &.is-spinning &__outerStar {
+    &__burst,
+    &:hover &__burst,
+    &.is-spinning &__burst {
       animation: none;
     }
   }
 }
 
-@keyframes scsLogo-starSpin {
+@keyframes studioSeal-turn {
   from {
     transform: rotate(0deg);
   }
@@ -77,7 +78,7 @@
   }
 }
 
-@keyframes scsLogo-starSpinOnce {
+@keyframes studioSeal-turnOnce {
   from {
     transform: rotate(0deg);
   }

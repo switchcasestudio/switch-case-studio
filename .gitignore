@@ -71,3 +71,6 @@ deno.lock
 
 # Studio sample orders (paper, stickers, signage, Cricut...) — planning notes, not site code
 studio-samples/
+
+# Retired files kept on this machine only (old logo system, old promo art): see archive/README.md
+/archive/
