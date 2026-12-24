@@ -1,5 +1,109 @@
 [
   {
+    "slug": "mobile-website-design-small-business",
+    "title": "Your Website on a Phone: Mobile Design That Keeps Customers",
+    "excerpt": "Most of your customers meet your website on a phone first. Here is where small business sites lose mobile visitors, and how to fix it.",
+    "kicker": "Web Design",
+    "category": "Web Design",
+    "author": "Moses Atia Poston",
+    "authorRole": "Founder",
+    "date": "2026-12-24",
+    "readingTime": "4 min read",
+    "coverImage": "/images/journal/mobile-website-design-small-business.webp",
+    "imageAlt": "A smartphone lying on a light desk, its screen showing a clean, minimal website layout.",
+    "tags": [
+      "Mobile Design",
+      "UX",
+      "Conversion"
+    ],
+    "featured": false,
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Pull up your own website on your phone. That view, the small screen, the thumb, the cellular connection, is how most of your customers first meet your business. Mobile devices have carried the majority of global web traffic for years, according to [StatCounter's platform data](https://gs.statcounter.com/platform-market-share/desktop-mobile-tablet), and for local service businesses the phone share usually runs even higher. If your site was designed on a big monitor and merely fits on a phone, you are greeting most visitors with your weakest version."
+      },
+      {
+        "type": "paragraph",
+        "text": "Google treats it the same way. With [mobile-first indexing](https://developers.google.com/search/docs/crawling-indexing/mobile-first-indexing), Google predominantly crawls and indexes the mobile version of your pages. The phone layout is not a compressed copy of your real site. As far as search engines and most customers are concerned, it is your site."
+      },
+      {
+        "type": "heading",
+        "text": "Design for the thumb, not the cursor"
+      },
+      {
+        "type": "paragraph",
+        "text": "On a phone there is no hover, no right click, and no pixel-perfect pointer. Interactive elements have to be reachable with a thumb and big enough to hit on the first try. The current accessibility standard, [WCAG 2.2 Success Criterion 2.5.8](https://www.w3.org/TR/WCAG22/#target-size-minimum), sets a minimum target size of 24 by 24 CSS pixels, and in practice we aim well above that for primary actions like Call, Book, or Get a Quote. A row of tiny text links might pass on a desktop monitor. On a phone it is a wall."
+      },
+      {
+        "type": "paragraph",
+        "text": "The patterns that quietly lose mobile visitors are consistent from site to site:"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Navigation that depends on hover menus, or a hamburger that hides the two pages people actually want",
+          "Buttons and links smaller than a fingertip, stacked so close together that taps land on the wrong one",
+          "A phone number as plain text instead of a tappable call link",
+          "Forms with a dozen fields where three would do"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Speed is a design decision"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mobile performance is usually framed as an engineering problem, but most of the weight is chosen at the design stage: full-screen autoplay video, uncompressed hero photos, image sliders, five font weights, a chat widget that loads before the page does. Each one looks harmless on office Wi-Fi and costs real seconds on a phone over cellular. Design is where the budget gets spent, so design is where it gets saved."
+      },
+      {
+        "type": "paragraph",
+        "text": "When we rebuilt the site for [Renewed Bodyworks](/projects/renewed-bodyworks), a massage therapy studio, the redesign cut the homepage's weight on mobile by 79 percent. Nothing about the brand got quieter. The page just stopped asking a phone to download things it did not need."
+      },
+      {
+        "type": "heading",
+        "text": "Small screen, shorter patience"
+      },
+      {
+        "type": "paragraph",
+        "text": "On a phone, everything becomes one long column, so order is the whole game. Visitors decide within the first screen or two whether to keep scrolling. The top of your mobile homepage should answer three questions without any scrolling: what you do, where you do it, and what to do next. Reviews, credentials, and photos of real work carry more weight here than a mission statement. If your first screen is a full-height image behind a vague slogan, the most valuable real estate you own is empty."
+      },
+      {
+        "type": "heading",
+        "text": "The call is the conversion"
+      },
+      {
+        "type": "paragraph",
+        "text": "On desktop a visitor might browse, compare, and eventually fill out a long form. On a phone the pattern is different: scan, decide, call. For most small businesses the highest-value mobile action is a phone call or a very short form, so the mobile layout should make that action impossible to miss. A visible call button, a short form that respects autofill, and your hours and service area stated near the top will do more for mobile conversion than any clever layout."
+      },
+      {
+        "type": "heading",
+        "text": "Test on a real phone, on real signal"
+      },
+      {
+        "type": "paragraph",
+        "text": "Browser developer tools are useful for quick checks, but they run on your fast machine and your fast connection. Before you sign off on any change, open the site on an actual mid-range phone over a cellular connection and do the three things a customer would do: find what you offer, find where you are, and contact you. If any of those takes effort, the design is not done."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Open your homepage on cellular, not Wi-Fi, and count the seconds before something useful appears",
+          "Call your own number from the site using one thumb",
+          "Fill out your own contact form and notice every annoying field",
+          "Check that buttons and menu items are easy to hit without zooming"
+        ]
+      },
+      {
+        "type": "quote",
+        "text": "The phone version of your website is not a smaller copy of the real site. For most of your customers, it is the real site.",
+        "cite": "Switch Case Studio"
+      },
+      {
+        "type": "paragraph",
+        "text": "If your current site was built desktop-first, the fix is rarely a full rebuild. It is a focused list: real tap targets, a tappable phone number, lighter images, a shorter form, and honest testing on a real device. That is the kind of work we do under [Web Development & Mobile Apps](/services/web-development-mobile-apps), and it usually pays for itself in the calls that stop bouncing."
+      }
+    ]
+  },
+  {
     "slug": "how-to-choose-brand-colors-small-business",
     "title": "How to Choose Brand Colors Without Chasing Trends",
     "excerpt": "A useful brand palette does more than look current. It gives each color a job, holds up in real layouts, and stays readable where customers need it.",
